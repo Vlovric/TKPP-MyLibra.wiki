@@ -105,7 +105,72 @@
 
 ## Uvod
 ## Rezultati testiranja
-Tablice
+
+<!-- Tablica za rezultat testiranja za 1 TESTNI SLUČAJ - ponoviti za svaki F i svaki S -->
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Ovaj dio se copy pastea odavde do idućeg komentara -->
+            <td>S01_C01</td>
+            <td>Opis ovog</td>
+            <td>Ime i prezime</td>
+            <td>Status (Prošao/pao)</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr>
+            <td>S01_C02</td>
+            <td>Opis ovog drugog</td>
+            <td>Ime i prezime</td>
+            <td>Status (Prošao/pao)</td>
+        </tr>
+        <!-- UMJESTO OVOG zalijepiti ostale... -->
+    </tbody>
+</table>
+
 ## Pronađeni nedostaci
-Tablica
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>ID testnog slučaja</th>
+            <th>Opis</th>
+            <th>Koraci za reprodukciju</th>
+            <th>Pronašao</th>
+            <th>Ozbiljnost</th>
+            <th>Prioritet</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Ovavde do idućeg komentara je jedan red koji se copy pastea odavde do idućeg komentara -->
+            <td>#1</td>
+            <td>npr. F03_S02_C04</td>
+            <td>Opis što ne radi</td>
+            <td>Numerirani koraci</td>
+            <td>Ime i prezime</td>
+            <td>Visoka/srednja/niska</td>
+            <td>Visok/srednji/nizak</td>
+        </tr> <!-- Od prošlog do odavde se copy pastea -->
+        <tr>
+            <td>#2</td>
+            <td>F03_S02_C05</td>
+            <td>Opis što ne radi</td>
+            <td>Numerirani koraci</td>
+            <td>Ime i prezime</td>
+            <td>Srednja</td>
+            <td>Visok</td>
+        </tr>
+        <!-- OVDJE copy pasteati nove -->
+    </tbody>
+</table>
+
 ## Zaključak
