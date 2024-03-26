@@ -1,0 +1,2 @@
+[Sistemsko testiranje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Sistemsko-testiranje) <br>
+[Nefunkcionalno testiranje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Nefunkcionalno-testiranje)
