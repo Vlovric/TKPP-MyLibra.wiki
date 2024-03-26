@@ -9,7 +9,6 @@
    - [Rezultati testiranja](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Sistemsko-testiranje#rezultati-testiranja)
    - [Pronađeni nedostaci](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Sistemsko-testiranje#prona%C4%91eni-nedostaci)
    - [Zaključak](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Sistemsko-testiranje#zaklju%C4%8Dak)
-<br>
 
 # [Nefunkcionalno testiranje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Nefunkcionalno-testiranje)
 ### [1. Plan testiranja](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Nefunkcionalno-testiranje#plan-testiranja)
