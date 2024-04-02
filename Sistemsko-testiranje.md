@@ -16,7 +16,11 @@
 ### Kriteriji uspjeha
 
 ## Testovi
+
+
 ### F01
+
+### F02
 
 <!-- Cijeli ovaj dokument predstavlja JEDAN SCENARIJ (svaki FZ ima nekoliko scenarija!) -->
 <table> <!-- Tablica za scenarije 1-->
@@ -257,6 +261,11 @@
 <br>
 <br>
 <br>
+
+
+### F06
+
+### F07
 
 # Izvještaj o provedenom testiranju
 
