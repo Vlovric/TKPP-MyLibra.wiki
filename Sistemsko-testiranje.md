@@ -32,7 +32,7 @@
     <tbody>
         <tr>
             <td>NASLOV</td>
-            <td>F01_S01</td>
+            <td>F02_S01</td>
         </tr>
         <tr>
             <td>SVRHA</td>
@@ -54,7 +54,7 @@
     <thead><!-- Novi testni slučaj 1 -->
         <tr>
             <th>ID</th>
-            <th>F01_S01_C01</th>
+            <th>F02_S01_C01</th>
         </tr>
     </thead>
     <tbody>
@@ -84,7 +84,7 @@
     <thead> <!--Novi testni slučaj 2-->
         <tr>
             <th>ID</th>
-            <th>F01_S01_C02</th>
+            <th>F02_S01_C02</th>
         </tr>
     </thead>
     <tbody>
@@ -114,7 +114,7 @@
     <thead> <!--Novi testni slučaj 3-->
         <tr>
             <th>ID</th>
-            <th>F01_S01_C03</th>
+            <th>F02_S01_C03</th>
         </tr>
     </thead>
     <tbody>
@@ -144,7 +144,7 @@
     <thead> <!--Novi testni slučaj 4-->
         <tr>
             <th>ID</th>
-            <th>F01_S01_C04</th>
+            <th>F02_S01_C04</th>
         </tr>
     </thead>
     <tbody>
@@ -172,7 +172,7 @@
     <thead> <!--Novi testni slučaj 5-->
         <tr>
             <th>ID</th>
-            <th>F01_S01_C05</th>
+            <th>F02_S01_C05</th>
         </tr>
     </thead>
     <tbody>
@@ -214,7 +214,7 @@
     <tbody>
         <tr>
             <td>NASLOV</td>
-            <td>F01_S02</td>
+            <td>F02_S02</td>
         </tr>
         <tr>
             <td>SVRHA</td>
@@ -231,7 +231,7 @@
     <thead> <!--Novi testni slučaj 1-->
         <tr>
             <th>ID</th>
-            <th>F01_S02_C01</th>
+            <th>F02_S02_C01</th>
         </tr>
     </thead>
     <tbody>
@@ -272,11 +272,13 @@
 ## Uvod
 ## Rezultati testiranja
 
+### F02
+
 <!-- Tablica za rezultat testiranja za 1 TESTNI SLUČAJ - ponoviti za svaki F i svaki S -->
 <table>
     <thead>
         <tr>
-            <th colspan="4">F01_S01</th>
+            <th colspan="4">F02_S01</th>
         </tr>
         <tr>
             <th>ID</th>
@@ -286,19 +288,58 @@
         </tr>
     </thead>
     <tbody>
-        <tr> <!-- Ovaj dio se copy pastea odavde do idućeg komentara -->
+        <tr> <!-- Novi red 1 -->
             <td>S01_C01</td>
-            <td>Opis ovog</td>
-            <td>Ime i prezime</td>
-            <td>Status (Prošao/pao)</td>
+            <td>Neispravno korisničko ime</td>
+            <td>Magdalena Markovinović</td>
+            <td>Pao</td>
         </tr> <!-- Od prošlog do ovdje se ponavlja -->
-        <tr>
+        <tr> <!-- Novi red 2 -->
             <td>S01_C02</td>
-            <td>Opis ovog drugog</td>
-            <td>Ime i prezime</td>
-            <td>Status (Prošao/pao)</td>
+            <td>Neispravna korisnička lozinka</td>
+            <td>Magdalena Markovinović</td>
+            <td>Pao</td>
         </tr>
-        <!-- UMJESTO OVOG zalijepiti ostale... -->
+        <tr> <!-- Novi red 3 -->
+            <td>S01_C03</td>
+            <td>Neispravni korisnički podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 4 -->
+            <td>S01_C04</td>
+            <td>Prazni korisnički podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Pao</td>
+        </tr>
+        <tr> <!-- Novi red 5 -->
+            <td>S01_C05</td>
+            <td>Ispravni korisnički podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F02_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Odjava korisnika iz aplikacije</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
     </tbody>
 </table>
 
@@ -319,24 +360,47 @@
     <tbody>
         <tr> <!-- Ovavde do idućeg komentara je jedan red koji se copy pastea odavde do idućeg komentara -->
             <td>#1</td>
-            <td>npr. F03_S02_C04</td>
-            <td>Opis što ne radi</td>
-            <td>Numerirani koraci</td>
-            <td>Ime i prezime</td>
-            <td>Visoka/srednja/niska</td>
-            <td>Visok/srednji/nizak</td>
+            <td>F02_S01_C01</td>
+            <td>Na skočnom prozoru se ne prijavljuje odgoarajuća poruka. Ispisuje se "Unešeni krivi korisnički podaci" umjesto "Unijeli ste krivo korisničko ime!"</td>
+            <td>
+                <ol>
+                    <li>Uneseno "noUsername" u polje za unos korisničkog imena</li>
+                    <li>Uneseno "cindricka123" u polje za unos lozinke.</li>
+                    <li>Pritisnut gumb "Prijava"</li>
+                </ol>
+            </td>
+            <td>Magdalena Markovinović</td>
+            <td>Niska</td>
+            <td>Nizak</td>
         </tr> <!-- Od prošlog do odavde se copy pastea -->
         <tr>
             <td>#2</td>
-            <td>F03_S02_C05</td>
-            <td>Opis što ne radi</td>
-            <td>Numerirani koraci</td>
-            <td>Ime i prezime</td>
-            <td>Srednja</td>
-            <td>Visok</td>
+            <td>F02_S01_C02</td>
+            <td>Na skočnom prozoru se ne prijavljuje odgoarajuća poruka. Ispisuje se "Unešeni krivi korisnički podaci" umjesto "Unijeli ste krivu lozinku!"</td>
+            <td>
+                <ol>
+                    <li>Uneseno "pcindric89" u polje za unos korisničkog imena</li>
+                    <li>Uneseno "noPass" u polje za unos lozinke.</li>
+                    <li>Pritisnut gumb "Prijava"</li>
+                </ol>
+            </td>
+            <td>Magdalena Markovinović</td>
+            <td>Niska</td>
+            <td>Nizak</td>
         </tr>
-        <!-- OVDJE copy pasteati nove -->
+        <tr>
+            <td>#3</td>
+            <td>F02_S01_C04</td>
+            <td>Na skočnom prozoru se ne prijavljuje odgoarajuća poruka. Ispisuje se "Unešeni krivi korisnički podaci" umjesto "Niste Unijeli sve korisničke podatke!"</td>
+            <td>
+                <ol>
+                    <li>Pritisnut gumb "Prijava"</li>
+                </ol>
+            </td>
+            <td>Magdalena Markovinović</td>
+            <td>Niska</td>
+            <td>Nizak</td>
+        </tr>
     </tbody>
-</table>
 
 ## Zaključak
