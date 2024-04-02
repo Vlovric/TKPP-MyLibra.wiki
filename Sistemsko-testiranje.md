@@ -19,10 +19,10 @@
 ### F01
 
 <!-- Cijeli ovaj dokument predstavlja JEDAN SCENARIJ (svaki FZ ima nekoliko scenarija!) -->
-<table> <!-- Tablica za scenarije -->
+<table> <!-- Tablica za scenarije 1-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -32,11 +32,11 @@
         </tr>
         <tr>
             <td>SVRHA</td>
-            <td>Testirati radi li ovo kako treba.</td>
+            <td>Provjeriti ispravno funkcioniranje prijave korisnika tako da prijavljeni korisnik vidi ispravan početni panel ovisno o tome koju ulogu ima.</td>
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Npr. da postoji račun u sustavu</td>
+            <td>Korisnik ima valjani korisnički račun u sustavu. Korisnik ima pristup internetu.</td>
         </tr>
     </tbody>
 </table>
@@ -47,7 +47,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- Novi testni slučaj 1 -->
         <tr>
             <th>ID</th>
             <th>F01_S01_C01</th>
@@ -56,43 +56,200 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Neispravno korisničko ime</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Korisnik je otvorio aplikaciju i nalazi se na formi za prijavu.Korisnik nije prijavljen na sustav.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi "noUsername" u polje za unos korisničkog imena</li>
+                    <li>Korisnik unosi "cindricka123" u polje za unos lozinke.</li>
+                    <li>Korisnik pritišće gumb "Prijava"</li>
+                </ol>
+            </td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krivo korisničko ime!"</td>
         </tr>
     </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
-    <thead>
+    <thead> <!--Novi testni slučaj 2-->
         <tr>
             <th>ID</th>
-            <th>F01_S01_C01</th>
+            <th>F01_S01_C02</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Neispravna korisnička lozinka</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Korisnik je otvorio aplikaciju i nalazi se na formi za prijavu.Korisnik nije prijavljen na sustav.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi "pcindric89" u polje za unos korisničkog imena</li>
+                    <li>Korisnik unosi "noPass" u polje za unos lozinke.</li>
+                    <li>Korisnik pritišće gumb "Prijava"</li>
+                </ol>
+            </td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krivu lozinku!"</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 3-->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Neispravni korisnički podaci</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je otvorio aplikaciju i nalazi se na formi za prijavu. Korisnik nije prijavljen na sustav.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi "noUsername" u polje za unos korisničkog imena</li>
+                    <li>Korisnik unosi "noPass" u polje za unos lozinke.</li>
+                    <li>Korisnik pritišće gumb "Prijava"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krive korisničke podatke!"</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 4-->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazni korisnički podaci</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je otvorio aplikaciju i nalazi se na formi za prijavu. Korisnik nije prijavljen na sustav.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Prijava"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Niste Unijeli sve korisničke podatke!"</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 5-->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravni korisnički podaci</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je otvorio aplikaciju i nalazi se na formi za prijavu. Korisnik nije prijavljen na sustav.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi "pcindric89" u polje za unos korisničkog imena</li>
+                    <li>Korisnik unosi "cindricka123" u polje za unos lozinke.</li>
+                    <li>Korisnik pritišće gumb "Prijava"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija otvara pripadajući panel ovisno koji je korisnik prijavljen i svim funkcionalnostima koje taj korisnik ima (npr. ako se prijavi zaposlenik prikazat će se admin panel, a za zaposlenika će se prikazati zaposlenički panel).</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti ispravno funkcioniranje odjave svih vrsta korisnika.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima valjani korisnički račun u sustavu. Korisnik je prijavljen u sustav. Korisnik ima pristup internetu.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead> <!--Novi testni slučaj 1-->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td> Odjava korisnika iz aplikacije</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je prijavljen u aplikaciju i nalazi se na panelu svojstven njegovoj ulozi (admin, zaposlenik. član).</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Odjava" u donjem lijevom kutu prozora.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija vraća korisnika na prozor za prijavu.</td>
         </tr>
     </tbody>
 </table>
