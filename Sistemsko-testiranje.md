@@ -4134,6 +4134,382 @@
 ## Uvod
 ## Rezultati testiranja
 
+### F01
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S01_C01</td>
+            <td>Nema knjižnica</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S01_C02</td>
+            <td>Knjižnice se prikazuju</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S02_C01</td>
+            <td>Prikazivanje forme za dodavanje nove knjižnice</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S02_C02</td>
+            <td>ID knjižnice nije unesen</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S02_C03</td>
+            <td>Unesen je ID knjižnice koja već postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S02_C04</td>
+            <td>OIB knjižnice nije unesen</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S02_C05</td>
+            <td>Unesen je OIB knjižnice koja već postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S02_C06</td>
+            <td>Naziv knjižnice nije unesen</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S02_C07</td>
+            <td>Uspješan unos nove knjižnice</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S03_C01</td>
+            <td>Neuspješno otvaranje forme</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C02</td>
+            <td>Prikazivanje forme za izmjenu knjižnice</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C03</td>
+            <td>Ime knjižnice nije uneseno</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S03_C04</td>
+            <td>OIB knjižnice nije unesen</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S03_C05</td>
+            <td>OIB koji već postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C06</td>
+            <td>Cijena kašnjenja vraćanja po danu nije unesena</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C07</td>
+            <td>Trajanje članarine nije uneseno</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C08</td>
+            <td>Uspješna izmjena (ništa nije mijenjano)</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C08</td>
+            <td>Uspješna izmjena</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S04</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S04_C01</td>
+            <td>Nije odabrana niti jedna knjižnica</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S04_C02</td>
+            <td>Odabrana jedna knjižnica</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S04_C03</td>
+            <td>Odabrano više knjižnica</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S05</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S05_C01</td>
+            <td>Nema zaposlenika</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S05_C02</td>
+            <td>Prikaz zaposlenika odabrane knjižnice</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S06</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S06_C01</td>
+            <td>Knjižnica nije odabrana</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S06_C02</td>
+            <td>OIB nije unesen</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S06_C03</td>
+            <td>Unesen OIB koji već postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S06_C04</td>
+            <td>Korisničko ime nije uneseno</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S06_C05</td>
+            <td>Uneseno korisničko ime koje već postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S06_C06</td>
+            <td>Lozinka nije unesena</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S06_C07</td>
+            <td>Uspješan unos novog zaposlenika</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S07</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S07_C01</td>
+            <td>Neuspješno otvaranje forme</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S07_C02</td>
+            <td>Prikazivanje forme za izmjenu zaposlenika</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S07_C03</td>
+            <td>Ime zaposlenika nije uneseno</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S07_C04</td>
+            <td>Prezime zaposlenika nije uneseno</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S07_C05</td>
+            <td>Korisničko ime zaposlenika nije uneseno</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S07_C06</td>
+            <td>Korisničko ime koje već postoji</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S07_C07</td>
+            <td>Lozinka zaposlenika nije unesena</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S07_C08</td>
+            <td>Uspješna izmjena zaposlenika</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F01_S08</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S08_C01</td>
+            <td>Nije odabran niti jedan zaposlenik</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S08_C02</td>
+            <td>Odabran jedan zaposlenik</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S08_C03</td>
+            <td>Odabrano više zaposlenika</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
 ### F02
 
 <!-- Tablica za rezultat testiranja za 1 TESTNI SLUČAJ - ponoviti za svaki F i svaki S -->
