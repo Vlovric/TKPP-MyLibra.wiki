@@ -1446,36 +1446,6 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Knjiga nije odabrana.</td>
-        </tr>
-        <tr>
-            <td>Preduvjet</td>
-            <td>Korisnik je na ekranu za unos novih primjeraka knjige.</td>
-        </tr>
-        <tr>
-            <td>Koraci</td>
-            <td>
-                <ol>
-                    <li>Korisnik ne odabire knjigu sa popisa.</li>
-                    <li>Korisnik unosi broj novih primjeraka knjige.</li>
-                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
-                </ol>
-            </td>
-        </tr>
-        <tr>
-            <td>Očekivani rezultat</td>
-            <td>Aplikacija ostaje na ekranu za unos novih primjeraka knjige i pokazuje poruku da knjiga mora biti odabrana.</td>
-        </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
-        <tr>
-            <th>ID</th>
-            <th>F03_S02_C05</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Opis</td>
             <td>Korisnik uspješno dodaje nove primjerke knjige.</td>
         </tr>
         <tr>
@@ -1500,7 +1470,7 @@
     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
         <tr>
             <th>ID</th>
-            <th>F03_S02_C06</th>
+            <th>F03_S02_C05</th>
         </tr>
     </thead>
     <tbody>
@@ -1528,7 +1498,7 @@
     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
         <tr>
             <th>ID</th>
-            <th>F03_S02_C07</th>
+            <th>F03_S02_C06</th>
         </tr>
     </thead>
     <tbody>
