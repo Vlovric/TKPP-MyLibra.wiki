@@ -20,6 +20,438 @@
 
 ### F01
 
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator vidjeti sve knjižnice u sustavu.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator dodati novu knjižnicu.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S03</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator izmijeniti podatke knjižnice.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav. Postoji knjižnica.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S04</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator ukloniti knjižnicu.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav. Postoji knjižnica.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S04_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S05</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator vidjeti sve zaposlenike neke knjižnice.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav. Postoji knjižnica.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S05_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S06</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator dodati novog zaposlenika za neku knjižnicu.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav. Postoji knjižnica.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S07</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator izmijeniti određene podatke zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav. Postoji knjižnica. Postoji zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F01_S08</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li administrator ukloniti određenog zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Administrator je prijavljen u sustav. Postoji knjižnica. Postoji zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S08_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
 ### F02
 
 <!-- Cijeli ovaj dokument predstavlja JEDAN SCENARIJ (svaki FZ ima nekoliko scenarija!) -->
