@@ -48,7 +48,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PAO - nema "loadera" ni informacije -->
         <tr>
             <th>ID</th>
             <th>F01_S01_C01</th>
@@ -57,21 +57,45 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Nema knjižnica</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Administratoru je na zaslonu "Sve knjižnice". U sustavu ne postoje knjižnice.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Administrator na lijevom izborniku odabire gumb "Sve knjižnice".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav, dok se odvija čitanje knjižnica iz baze, prikazuje "loader", odnosno informaciju da se knjižnice učitavaju. Aplikacija prikazuje informaciju da ne postoje knjižnice u obliku teksta: "Nema knjižnica!"</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PAO - nema "loadera" -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Knjižnice se prikazuju</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je na zaslonu "Sve knjižnice". U sustavu postoje knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator na lijevom izborniku odabire gumb "Sve knjižnice".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav, dok se odvija čitanje knjižnica iz baze, prikazuje "loader", odnosno informaciju da se knjižnice učitavaju. Nakon toga, sustav prikazuje pomoću DataGrid popis svih knjižnica te su vidljive informacije svih knjižnica, što uključuje naziv, OIB, telefon, e-poštu, adresu i ostale informacije.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -102,7 +126,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F01_S02_C01</th>
@@ -111,21 +135,165 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Prikazivanje forme za dodavanje nove knjižnice</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Administrator je odabrao opciju "Nova knjižnica" na lijevom izborniku ili je odabrao opciju "Dodaj novu" na prikazu svih knjižnica.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Administrator odabire opciju "Nova knjižnica" na lijevom izborniku.</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav otvara prikaz za dodavanje nove knjižnice. Na prikazu su vidljiva sljedeća polja: "ID knjižnice", "Naziv knjižnice", "OIB knjižnice", "Telefonski broj", "Elektronička pošta", Cijena kašnjenja vraćanja po danu", "Adresa knjižnice" i "Trajanje članarine". Obavezna polja su označena sa "*".</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>ID knjižnice nije unesen</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Nova knjižnica" na lijevom izborniku ili je odabrao opciju "Dodaj novu" na prikazu svih knjižnica.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator ne unosi ništa u polje "ID knjižnice".</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku da nije unesen ID knjižnice. Sustav ne dodaje novu knjižnicu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Unesen je ID knjižnice koja već postoji.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Nova knjižnica" na lijevom izborniku ili je odabrao opciju "Dodaj novu" na prikazu svih knjižnica.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator u polje "ID knjižnice" unosi ID "123".</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku knjižnica s tim ID-om već postoji. Sustav ne dodaje novu knjižnicu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>OIB knjižnice nije unesen</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Nova knjižnica" na lijevom izborniku ili je odabrao opciju "Dodaj novu" na prikazu svih knjižnica.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator ne unosi ništa u polje "OIB knjižnice".</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku da nije unesen OIB knjižnice. Sustav ne dodaje novu knjižnicu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Unesen je OIB knjižnice koja već postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Nova knjižnica" na lijevom izborniku ili je odabrao opciju "Dodaj novu" na prikazu svih knjižnica.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator u polje "OIB knjižnice" unosi OIB "19283758473".</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku knjižnica s tim OIB-om već postoji. Sustav ne dodaje novu knjižnicu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Naziv knjižnice nije unesen</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Nova knjižnica" na lijevom izborniku ili je odabrao opciju "Dodaj novu" na prikazu svih knjižnica.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator ne unosi ništa u polje "Naziv knjižnice".</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku da nije unesen naziv knjižnice. Sustav ne dodaje novu knjižnicu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješan unos nove knjižnice</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Nova knjižnica" na lijevom izborniku ili je odabrao opciju "Dodaj novu" na prikazu svih knjižnica. Ispunjena su polja "ID knjižice", "Naziv knjižnice", "OIB knjižnice" te "Cijena kašnjenja vraćanja po danu" i "Trajanje članarine".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator unosi ID knjižnice koji je broj i knjižnica s takvim ID-om ne postoji.</li><li>Administrator unosi proizvoljan naziv knjižnice.</li><li>Administrator unosi OIB knjižnice koji već ne postoji.</li><li>Administrator unosi cijenu kašnjenja vraćanja po danu (decimalan broj).</li><li>Administrator unosi trajanje članarine (pozitivna cjelobrojna vrijednost).</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav dodaje novu knjižnicu u sustav. Knjižnica je vidljiva na popisu knjižnica.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -156,7 +324,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F01_S03_C01</th>
@@ -165,21 +333,213 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Neuspješno otvaranje forme</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Administrator NIJE odabrao knjižnicu na popisu knjižnica. Administrator je pritisao gumb "Izmijeni".</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Administrator ne odabire niti jednu knjižnicu na popisu knjižnica.</li><li>Administrator pritišće gumb "Izmijeni".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav ne otvara formu za izmjenu knjižnice. Sustav ispisuje poruku "Odaberite jednu knjižnicu!".</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prikazivanje forme za izmjenu knjižnice</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao knjižnicu na popisu knjižnica. Administrator je zatim pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator odabire knjižnicu na popisu knjižnica.</li><li>Administrator pritišće gumb "Izmijeni".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav otvara formu za izmjenu knjižnice. Forma je popunjena sa podacima odabrane knjižnice. Podaci su točni. Polje "ID knjižnice" je onemogućeno za izmjenu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO - ruši se -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ime knjižnice nije uneseno</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator se nalazi na formi za izmjenu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše naziv knjižnice.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne mijenja podatke o knjižnici. Sustav ispisuje poruku o neuspješnoj izmjeni jer je ime prazno.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO - ruši se -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>OIB knjižnice nije unesen</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator se nalazi na formi za izmjenu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše OIB knjižnice.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne mijenja podatke o knjižnici. Sustav ispisuje poruku o neuspješnoj izmjeni jer OIB nije unesen.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>OIB koji već postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator se nalazi na formi za izmjenu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator mijenja OIB knjižnice na već postojeći (19283758473).</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne mijenja podatke o knjižnici. Sustav ispisuje poruku o neuspješnoj izmjeni jer druga knjižnica već ima taj OIB.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Cijena kašnjenja vraćanja po danu nije unesena</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator se nalazi na formi za izmjenu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše cijenu kašnjenja vraćanja po danu.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne mijenja podatke o knjižnici. Sustav ispisuje poruku o neuspješnoj izmjeni jer nije unesena cijena kašnjenja po danu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Trajanje članarine nije uneseno</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator se nalazi na formi za izmjenu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše trajanje članarine.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne mijenja podatke o knjižnici. Sustav ispisuje poruku o neuspješnoj izmjeni jer nije uneseno trajanje članarine.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješna izmjena (ništa nije mijenjano)</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator se nalazi na formi za izmjenu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator ne mijenja nikakve podatke.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav mijenja podatke o prethodno odabranoj knjižnici. Podaci knjižnice se nisu promijenili.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C08</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješna izmjena</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator se nalazi na formi za izmjenu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator mijenja ime knjižnice.</li><li>Administrator mijenja po želji telefonski broj, elektroničku poštu i/ili adresu.</li><li>Administrator mijenja OIB knjižnice tako da taj oib već ne postoji na nekoj od knjižnica.</li><li>Administrator mijenja cijenu kašnjenja vraćanja po danu tako da je pozitivna decimalna vrijednost.</li><li>Administrator mijenja trajanje članarine tako da je pozitivna cjelobrojna vrijednost.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav mijenja podatke o prethodno odabranoj knjižnici. Novi podaci o knjižnici vidljivi su na popisu svih knjižnica.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -210,7 +570,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F01_S04_C01</th>
@@ -219,21 +579,69 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Nije odabrana niti jedna knjižnica</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Administrator je odabrao knjižnicu na popisu knjižnica.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Administrator ne odabire niti jednu knjižnicu.</li><li>Administrator pritišće gumb "Ukloni".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav ne uklanja knjižnicu. Sustav ispisuje poruku da treba odabrati jednu knjižnicu.</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PAO - ne ispisuje da/ne -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S04_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odabrana jedna knjižnica</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao knjižnicu na popisu knjižnica.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator odabire samo jednu knjižnicu.</li><li>Administrator pritišće gumb "Ukloni".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku upozorenja te pitanje želi li korisnik izbrisati knjižnicu. Sustav pri potvrdnom odgovoru briše knjižnicu. Knjižnica više nije vidljiva u popisu svih knjižnica.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S04_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odabrano više knjižnica</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao knjižnicu na popisu knjižnica.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator odabire više knjižnica.</li><li>Administrator pritišće gumb "Ukloni".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne uklanja knjižnicu. Sustav ispisuje poruku da treba odabrati samo jednu knjižnicu.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
