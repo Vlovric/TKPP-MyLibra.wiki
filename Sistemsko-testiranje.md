@@ -4839,6 +4839,224 @@
     </tbody>
 </table>
 
+### F04
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F04_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S01_C01</td>
+            <td>Postoje posudbe</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+        <tr>
+            <td>S01_C02</td>
+            <td>Ne postoje posudbe</td>
+            <td>David Matijanić</td>
+            <td>Pao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F04_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S02_C01</td>
+            <td>Posudbe su poredane po statusu</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F04_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S03_C01</td>
+            <td>Označavanje posudbe kao "Posuđena" odabirom posudbe</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C02</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - nije unesen barkod knjige</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C03</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - nije unesen barkod člana</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C04</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - nije uneseno trajanje posudbe</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C05</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - barkod knjige koji ne postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C06</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - barkod člana koji ne postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C07</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - postojeća posudba</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S03_C08</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F04_S04</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S04_C01</td>
+            <td>Posudba mijenja status</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S04_C02</td>
+            <td>Posudba ne mijenja status</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+### F05
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F05_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>S05_C01</td>
+            <td>Vraćanje posudbe odabirom</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C02</td>
+            <td>Vraćanje posudbe koja kasni odabirom</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C03</td>
+            <td>Vraćanje posudbe unosom barkoda - nije unesen barkod knjige</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C04</td>
+            <td>Vraćanje posudbe unosom barkoda - nije unesen barkod člana</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C05</td>
+            <td>Vraćanje posudbe unosom barkoda - barkod člana koji ne postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C06</td>
+            <td>Vraćanje posudbe unosom barkoda - barkod knjige koji ne postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C07</td>
+            <td>Vraćanje posudbe unosom barkoda - posudba ne postoji</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C08</td>
+            <td>Vraćanje posudbe unosom barkoda - posudba je na čekanju ili je prethodna</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td>S05_C09</td>
+            <td>Vraćanje posudbe unosom barkoda</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+
+
 ### F08 - Pretraživanje i filtriranje knjiga
 
 <table>
