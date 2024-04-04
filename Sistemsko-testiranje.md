@@ -1515,6 +1515,8 @@
 ## Uvod
 ## Rezultati testiranja
 
+### F02 - Prijava i odjava
+
 <!-- Tablica za rezultat testiranja za 1 TESTNI SLUČAJ - ponoviti za svaki F i svaki S -->
 <table>
     <thead>
