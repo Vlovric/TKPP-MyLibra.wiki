@@ -2619,7 +2619,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PAO - nema "loadera" -->
         <tr>
             <th>ID</th>
             <th>F04_S01_C01</th>
@@ -2628,21 +2628,45 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Postoje posudbe</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku. Knjižnica prijavljenog zaposlenika ima posudbe.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudbe" na lijevom izborniku.</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Dok se učitavaju posudbe, ne prikazuje se "loader". Sustav prikazuje sve posudbe za knjižnicu prijavljenog zaposlenika. Za posudbe su ispisane sve potrebne informacije.</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PAO - nema poruke o nedostatku posudbi -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S01_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ne postoje posudbe</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku. Knjižnica prijavljenog zaposlenika NEMA posudbe.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudbe" na lijevom izborniku.</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne prikazuje posudbe. Sustav ispisuje poruku o tome da nema posudbi.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -2673,7 +2697,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F04_S02_C01</th>
@@ -2682,21 +2706,21 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Posudbe su poredane po statusu</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku. Knjižnica prijavljenog zaposlenika ima posudbe.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudbe" na lijevom izborniku.</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sve su posudbe poredane prema statusu te se mogu pregledati posudbe određenog statusa.</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
 </table>
 
 <table>
@@ -2727,7 +2751,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F04_S03_C01</th>
@@ -2736,21 +2760,189 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Označavanje posudbe kao "Posuđena" odabirom posudbe</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku. Knjižnica prijavljenog zaposlenika ima posudbe.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Zaposlenik ide na karticu "Na čekanju".</li><li>Zaposlenik odabire jednu posudbu.</li><li>Zaposlenik odabire gumb "Posudi knjigu".</li><li>Zaposlenik odabire gumb "Posudi".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav mijenja status posudbe na "Posuđena". Posudba više nije vidljiva na kartici "Na čekanju". Posudba je vidljiva na kartici "Trenutno posuđene".</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - nije unesen barkod knjige</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudi knjigu".</li><li>Zaposlenik unosi ostale ispravne informacije po izboru.</li><li>Zaposlenik NE unosi barkod knjige.</li><li>Zaposlenik pritišće gumb "Posudi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne dodaje novu posudbu sa statusom "Posuđena". Sustav ispisuje poruku greške o tome da treba unijeti barkod knjige.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - nije unesen barkod člana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudi knjigu".</li><li>Zaposlenik unosi ostale ispravne informacije po izboru.</li><li>Zaposlenik NE unosi barkod člana.</li><li>Zaposlenik pritišće gumb "Posudi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne dodaje novu posudbu sa statusom "Posuđena". Sustav ispisuje poruku greške o tome da treba unijeti barkod člana.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - nije uneseno trajanje posudbe</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudi knjigu".</li><li>Zaposlenik unosi ostale ispravne informacije po izboru.</li><li>Zaposlenik NE unosi trajanje posudbe.</li><li>Zaposlenik pritišće gumb "Posudi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne dodaje novu posudbu sa statusom "Posuđena". Sustav ispisuje poruku greške o tome da treba unijeti trajanje posudbe.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - barkod knjige koji ne postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudi knjigu".</li><li>Zaposlenik unosi ostale ispravne informacije po izboru.</li><li>Zaposlenik unosi barkod knjige koji ne postoji ili ne postoji u toj knjižnici.</li><li>Zaposlenik pritišće gumb "Posudi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne dodaje novu posudbu sa statusom "Posuđena". Sustav ispisuje poruku greške o tome da knjiga s tim barkodom ne postoji.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - barkod člana koji ne postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudi knjigu".</li><li>Zaposlenik unosi ostale ispravne informacije po izboru.</li><li>Zaposlenik unosi barkod člana koji ne postoji ili nije učlanjen u tu knjižnicu.</li><li>Zaposlenik pritišće gumb "Posudi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne dodaje novu posudbu sa statusom "Posuđena". Sustav ispisuje poruku greške o tome da član s tim barkodom ne postoji.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda - postojeća posudba</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudi knjigu".</li><li>Zaposlenik unosi barkod knjige i člana za postojeću posudbu koja ima status "Posuđena" ili "Kasni".</li><li>Zaposlenik pritišće gumb "Posudi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne dodaje novu posudbu sa statusom "Posuđena". Sustav ispisuje poruku greške o tome da već postoji ta posudba.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C08</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Označavanje posudbe kao "Posuđena" unosom barkoda</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao opciju "Posudbe" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire opciju "Posudi knjigu".</li><li>Zaposlenik unosi barkod knjige i člana za posudbu koja ne postoji ili ima status "Na čekanju" ili je prethodna, vraćena posudba.</li><li>Zaposlenik pritišće gumb "Posudi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav dodaje novu posudbu sa statusom "Posuđena". Ako je postojala ista posudba sa statusom "Na čekanju", njoj se mijenja status u "Posuđena" i zapisuje se datum posudbe i trajanje. Posudba je vidljiva na kartici "Trenutno posuđene".</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -2770,7 +2962,7 @@
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Zaposlenik je prijavljen u sustav. Postoji posudba sa statusom "trenutno posuđena" i treba biti datum koji je rok za vraćanje.</td>
+            <td>Zaposlenik je prijavljen u sustav. Postoji posudba sa statusom "trenutno posuđena".</td>
         </tr>
     </tbody>
 </table>
@@ -2781,7 +2973,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F04_S04_C01</th>
@@ -2790,21 +2982,45 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Posudba mijenja status</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Postoji posudba za knjižnicu zaposlenika. Posudba ima trenutni datum.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li></li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav automatski mijenja status posudbe iz "Trenutno posuđena" u "Kasni".</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S04_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Posudba ne mijenja status</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Postoji posudba za knjižnicu zaposlenika. Posudba ima datum posudbe nakon sadašnjeg (još ne kasni).</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li></li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne mijenja status posudbe.</td>
+        </tr>
+    </tbody>
 </table>
 
 
@@ -2839,7 +3055,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F05_S01_C01</th>
@@ -2848,75 +3064,237 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Vraćanje posudbe odabirom</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Zaposlenik je na kartici "Trenutno posuđene". Postoji posudba sa statusom "Trenutno posuđena".</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Zaposlenik odabire posudbu.</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li><li>Zaposlenik pritišće gumb "Provjeri".</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
-        </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
-</table>
-
-<table>
-    <thead>
-        <tr>
-            <th colspan="2">SCENARIJ</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>NASLOV</td>
-            <td>F05_S02</td>
-        </tr>
-        <tr>
-            <td>SVRHA</td>
-            <td>Provjeriti hoće li sustav razlikovati vraćanje knjige koja kasni od knjige koja ne kasni.</td>
-        </tr>
-        <tr>
-            <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Zaposlenik je prijavljen u sustav. Postoji posudba sa statusom "trenutno posuđena" i posudba sa statusom "kasni".</td>
+            <td>Sustav prvo ispisuje informacije o posudbi. Sustav NE ispisuje informacije o kašnjenju, odnosno ispisuje da posudba ne kasni. Sustav mijenja status posudbe iz "Posuđena" u "Vraćena".</td>
         </tr>
     </tbody>
-</table>
-
-<table> <!-- Tablica za testne slučajeve scenarija iznad -->
-    <thead>
-        <tr>
-            <th colspan="2">Testni slučajevi</th>
-        </tr>
-    </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
-            <th>F05_S02_C01</th>
+            <th>F05_S01_C02</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Vraćanje posudbe koja kasni odabirom</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Zaposlenik je na kartici "Kasne". Postoji posudba sa statusom "Kasni".</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Zaposlenik odabire posudbu.</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li><li>Zaposlenik pritišće gumb "Provjeri".</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav prvo ispisuje informacije o posudbi te informacije o kašnjenju. Sustav mijenja status posudbe iz "Posuđena" u "Vraćena".</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe unosom barkoda - nije unesen barkod knjige</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik NE unosi barkod knjige.</li><li>Zaposlenik unosi barkod člana.</li><li>Zaposlenik pritišće gumb "Provjeri".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku greške o tome da barkod knjige mora biti unesen.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe unosom barkoda - nije unesen barkod člana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik NE unosi barkod člana.</li><li>Zaposlenik unosi barkod knjige.</li><li>Zaposlenik pritišće gumb "Provjeri".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku greške o tome da barkod člana mora biti unesen.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe unosom barkoda - barkod člana koji ne postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik unosi barkod člana koji ne postoji.</li><li>Zaposlenik unosi barkod knjige.</li><li>Zaposlenik pritišće gumb "Provjeri".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku greške o tome da član s tim barkodom ne postoji.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe unosom barkoda - barkod knjige koji ne postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik unosi barkod knjige koji ne postoji.</li><li>Zaposlenik unosi barkod člana.</li><li>Zaposlenik pritišće gumb "Provjeri".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku greške o tome da knjiga s tim barkodom ne postoji.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe unosom barkoda - posudba ne postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe. Ne postoji posudba s tim barkodom knjige i člana.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik unosi barkod knjige koji postoji za posudbu koja ne postoji.</li><li>Zaposlenik unosi barkod člana koji postoji za posudbu koja ne postoji.</li><li>Zaposlenik pritišće gumb "Provjeri".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku greške da trenutna posudba ne postoji.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C08</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe unosom barkoda - posudba je na čekanju ili je prethodna</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe. Postoji posudba s tim barkodom člana i knjige, no ili ima status "Na čekanju", ili "Prethodna".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik unosi barkod knjige.</li><li>Zaposlenik unosi barkod člana.</li><li>Zaposlenik pritišće gumb "Provjeri".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku greške da trenutna posudba ne postoji.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C09</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe unosom barkoda</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe. Postoji posudba s tim barkodom člana i knjige i ima status "Posuđena".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire posudbu.</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li><li>Zaposlenik unosi barkod knjige.</li><li>Zaposlenik unosi barkod člana.</li><li>Zaposlenik pritišće gumb "Provjeri".</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav prvo ispisuje informacije o posudbi. Sustav NE ispisuje informacije o kašnjenju, odnosno ispisuje da posudba ne kasni. Sustav mijenja status posudbe iz "Posuđena" u "Vraćena".</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C10</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vraćanje posudbe koja kasni unosom barkoda</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je na zaslonu za vraćanje posudbe. Postoji posudba s tim barkodom člana i knjige i ima status "Kasni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Zaposlenik odabire posudbu.</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li><li>Zaposlenik unosi barkod knjige.</li><li>Zaposlenik unosi barkod člana.</li><li>Zaposlenik pritišće gumb "Provjeri".</li><li>Zaposlenik pritišće gumb "Vrati knjigu".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav prvo ispisuje informacije o posudbi te informacije o kašnjenju. Sustav mijenja status posudbe iz "Posuđena" u "Vraćena".</td>
+        </tr>
+    </tbody>
 </table>
 
 
