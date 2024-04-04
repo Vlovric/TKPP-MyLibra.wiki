@@ -183,7 +183,7 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Unesen je ID knjižnice koja već postoji.</td>
+            <td>Unesen je ID knjižnice koja već postoji</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
@@ -423,7 +423,7 @@
     <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
-            <th>F01_S03_C04</th>
+            <th>F01_S03_C05</th>
         </tr>
     </thead>
     <tbody>
@@ -447,7 +447,7 @@
     <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
-            <th>F01_S03_C05</th>
+            <th>F01_S03_C06</th>
         </tr>
     </thead>
     <tbody>
@@ -471,7 +471,7 @@
     <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
-            <th>F01_S03_C06</th>
+            <th>F01_S03_C07</th>
         </tr>
     </thead>
     <tbody>
@@ -495,7 +495,7 @@
     <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
-            <th>F01_S03_C07</th>
+            <th>F01_S03_C08</th>
         </tr>
     </thead>
     <tbody>
@@ -519,7 +519,7 @@
     <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
-            <th>F01_S03_C08</th>
+            <th>F01_S03_C09</th>
         </tr>
     </thead>
     <tbody>
