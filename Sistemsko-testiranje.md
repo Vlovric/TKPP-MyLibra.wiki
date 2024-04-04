@@ -912,6 +912,1110 @@
     </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
 </table>
 
+### F03 - Upravljanje katalogom knjiga
+
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F03_S01 - Unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano pri unošenju nove knjige..</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao zaposlenik knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazno polje za ime knjige</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ostavlja ime knjige prazno.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da se mora unijeti ime knjige.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Krivi format datuma izdavanja.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja i odabire prije sljedeće navedenog.</li>
+                    <li>Korisnik upisuje datum u formatu koji je različit od dd-MM-yyyy.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da se za datum izdavanja mora koristiti format dd-MM-yyyy.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ne numerički unos za broj stranica.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja i odabire prije sljedeće navedenog.</li>
+                    <li>Korisnik za broj stranica unosi ne numerički unos ili negativan broj.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da se za broj stranica može unijeti samo validna brojčana vrijednost.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Radio gumb za odabir je li knjiga digitalna nije odabran.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja i odabire prije sljedeće navedenog.</li>
+                    <li>Korisnik ne odabire nijedan radio gumb.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da mora odabrati jedan od dva radio gumba.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazno polje za broj primjeraka.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja i odabire prije sljedeće navedenog.</li>
+                    <li>Korisnik ostavlja broj primjeraka prazno.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da se mora unijeti broj primjeraka.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ne numerički unos za broj primjeraka.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja i odabire prije sljedeće navedenog.</li>
+                    <li>Korisnik unosi ne numerički unos ili negativan broj za broj primjeraka.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da se za broj primjeraka može unijeti samo validna brojčana vrijednost.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazan odabir za žanr.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja i odabire prije sljedeće navedenog.</li>
+                    <li>Korisnik ostavlja žanr prazan.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da se mora odabrati žanr.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C08</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazan odabir za autora.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja i odabire prije sljedeće navedenog.</li>
+                    <li>Korisnik ostavlja odabir autora prazno.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da se mora odabrati autor.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C09</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazno polje za ime žanra.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi žanr"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ostavlja ime žanra prazno.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novog žanra i pokazuje poruku da se mora upisati ime žanra.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C10</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazno polje za ime autora.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi autor"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ostavlja ime autora prazno.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novog autora i pokazuje poruku da se mora upisati ime autora.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C11</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazno polje za prezime autora.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi autor"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi ime autora.</li>
+                    <li>Korisnik ostavlja prezime autora prazno.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novog autora i pokazuje poruku da se mora upisati prezime autora.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C12</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Krivi format datuma rođenja.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi autor"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi sva obavezna polja prije sljedeće navedenog.</li>
+                    <li>Korisnik upisuje datum u formatu koji je različit od dd-MM-yyyy.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novog autora i pokazuje poruku da se za datum rođenja mora koristiti format dd-MM-yyyy.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C13</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisnik uspješno unosi novu knjigu ostavljajući sva neobavezna polja prazna.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik upisuje pravilne unose u polja i odabire: <b>ime, radio dugme digitalna, broj primjeraka, žanr i autora</b>.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da je unos uspješan.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C14</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisnik uspješno unosi novu knjigu popunjavajući i neobavezna polja.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik upisuje pravilne unose u sva polja i pravilno odabire sve odabire.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos nove knjige i pokazuje poruku da je unos uspješan.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C15</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisnik uspješno unosi novi žanr.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi žanr"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik upisuje ime žanra.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novog žanra i pokazuje poruku da je unos uspješan te vraća korisnika na ekran za unos nove knjige.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C16</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisnik uspješno unosi novog autora ostavljajući datum rođenja prazno.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi autor"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik upisuje informacije u obavezna polja.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novog autora i pokazuje poruku da je unos uspješan te vraća korisnika na ekran za unos nove knjige.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C17</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisnik uspješno unosi novog autora popunjavajući sva polja.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi autor"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik upisuje validne unose u sva polja.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novog autora i pokazuje poruku da je unos uspješan te vraća korisnika na ekran za unos nove knjige.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C18</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Gumb "Odustani" od ekrana "Unos nove knjige" vodi na ekran "Odabir radnje".</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Odustani"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija korisnika vraća na ekran "Odabir radnje".</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C19</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Gumb "Odustani" od ekrana "Unos novog žanra" vodi na ekran "Unos nove knjige".</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi žanr"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Odustani"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija korisnika vraća na ekran "Odabir radnje" gdje su pohranjeni dotadašnji unosi i odabiri.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S01_C20</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Gumb "Odustani" od ekrana "Unos novog autora" vodi na ekran "Unos nove knjige".</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos nove knjige pritisnuo <b>"Novi autor"</b>.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Odustani"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija korisnika vraća na ekran "Odabir radnje" gdje su pohranjeni dotadašnji unosi i odabiri.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<br>
+<br>
+<br>
+
+
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F03_S02 - Dodavanje primjeraka knjige</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao zaposlenik knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prazno polje za broj novih primjeraka.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos novih primjeraka knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu sa popisa.</li>
+                    <li>Korisnik ostavlja broj novih primjeraka prazno.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novih primjeraka knjige i pokazuje poruku da se mora unijeti broj novih primjeraka.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ne numerički unos za broj novih primjeraka.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos novih primjeraka knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu sa popisa.</li>
+                    <li>Korisnik unosi ne numerički unos ili negativan broj u polje za broj novih primjeraka knjige.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novih primjeraka knjige i pokazuje poruku da broj novih primjeraka mora biti validna numerička vrijednost.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Knjiga nije odabrana.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos novih primjeraka knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ne odabire knjigu sa popisa.</li>
+                    <li>Korisnik unosi broj novih primjeraka knjige.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novih primjeraka knjige i pokazuje poruku da knjiga mora biti odabrana.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Knjiga nije odabrana.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos novih primjeraka knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ne odabire knjigu sa popisa.</li>
+                    <li>Korisnik unosi broj novih primjeraka knjige.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novih primjeraka knjige i pokazuje poruku da knjiga mora biti odabrana.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisnik uspješno dodaje nove primjerke knjige.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za unos novih primjeraka knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu sa popisa.</li>
+                    <li>Korisnik unosi validan broj novih primjeraka knjige.</li>
+                    <li>Korisnik pritišće gumb <b>"Unesi"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za unos novih primjeraka knjige i pokazuje poruku da su primjerci knjige uspješno dodani i osvježava ekran.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Gumb "Odustani" od ekrana "Dodajte nove primjerke knjige" vodi na ekran "Odabir radnje".</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za dodavanje novih primjeraka knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Odustani"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija korisnika vraća na ekran "Odabir radnje".</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S02_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Pretraživanje knjiga.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za dodavanje novih primjeraka knjige. U bazi se nalaze knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik upisuje postojeća i nepostojeća imena knjiga u tražilicu.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>U listi knjiga se tražena knjiga pokazuje ili nepokazuje ovisno o postojanju u bazi.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+
+<br>
+<br>
+<br>
+
+
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F03_S03 - Arhiviranje knjige</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao zaposlenik knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Knjiga nije odabrana.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za arhiviranje knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ne odabire knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Arhiviraj"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za arhiviranje knjige i pokazuje poruku da se mora odabrati knjiga.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Pretraživanje knjiga.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za arhiviranje knjige. U bazi se nalaze knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik upisuje postojeća i nepostojeća imena knjiga u tražilicu.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>U listi knjiga se tražena knjiga pokazuje ili nepokazuje ovisno o postojanju u bazi.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Gumb "Odustani" od ekrana "Arhivirajte knjige" vodi na ekran "Odabir radnje".</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za arhiviranje knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Odustani"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija korisnika vraća na ekran "Odabir radnje".</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S03_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisnik uspješno arhivira odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za arhiviranje knjige. U bazi se nalaze knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Arhiviraj"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na ekranu za arhiviranje knjige i pokazuje poruku da je knjiga arhivirana i osvježava ekran.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+
+<br>
+<br>
+<br>
+
+
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F03_S04 - Pregled arhive</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao zaposlenik knjižnice. Postoje arhivirane knjige.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S04_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Arhivirane knjige se prikazuju.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pregled arhive.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik gleda je li popis arhive ispravan.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ispravno pokazuje popis arhiviranih knjiga.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S04_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Gumb "Natrag" od ekrana "Arhiva" vodi na ekran "Odabir radnje".</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pregled arhive.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Natrag"</b>.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija korisnika vraća na ekran "Odabir radnje".</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
 
 
 ### F05
