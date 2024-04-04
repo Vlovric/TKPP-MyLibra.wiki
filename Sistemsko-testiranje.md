@@ -583,7 +583,7 @@
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Administrator je odabrao knjižnicu na popisu knjižnica.</td>
+            <td>Administrator je odabrao popis svih knjižnica.</td>
         </tr>
         <tr>
             <td>Koraci</td>
@@ -607,7 +607,7 @@
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Administrator je odabrao knjižnicu na popisu knjižnica.</td>
+            <td>Administrator je odabrao popis svih knjižnica.</td>
         </tr>
         <tr>
             <td>Koraci</td>
@@ -631,7 +631,7 @@
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Administrator je odabrao knjižnicu na popisu knjižnica.</td>
+            <td>Administrator je odabrao popis svih knjižnica.</td>
         </tr>
         <tr>
             <td>Koraci</td>
@@ -672,7 +672,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PAO - ne ispisuje informaciju da nema zaposlenika -->
         <tr>
             <th>ID</th>
             <th>F01_S05_C01</th>
@@ -681,21 +681,45 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Nema zaposlenika</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Administrator je odabrao opciju "Svi zaposlenici" na lijevom izborniku.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Administrator odabire opciju "Svi zaposlenici" na lijevom izborniku.</li><li>Administrator odabire knjižnicu koja nema zaposlenike.</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav ne prikazuje niti jednog zaposlenika za odabranu knjižnicu. Sustav ispisuje informaciju o tome da odabrana knjižnica još nema zaposlenika.</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S05_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prikaz zaposlenika odabrane knjižnice</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Svi zaposlenici" na lijevom izborniku.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator odabire opciju "Svi zaposlenici" na lijevom izborniku.</li><li>Administrator odabire knjižnicu koja ima zaposlenike (kao što je knjižnica s ID 123 - Gradska knjižnica i čitaonica Varaždin).</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav prikazuje zaposlenike odabrane knjižnice.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -726,7 +750,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F01_S06_C01</th>
@@ -735,21 +759,189 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Knjižnica nije odabrana</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol>Administrator ne odabire knjižnicu.</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav ispisuje poruku da OIB nije unesen. Sustav ne dodaje novog zaposlenika.</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Knjižnica nije odabrana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol>Administrator ne odabire knjižnicu.</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku da knjižnica nije odabrana. Sustav ne dodaje novog zaposlenika.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>OIB nije unesen</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol>Administrator odabire knjižnicu.</ol><ol>Administrator unosi ostale podatke po želji.</ol><ol>Administrator ne unosi OIB zaposlenika.</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku da OIB nije unesen. Sustav ne dodaje novog zaposlenika.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Unesen OIB koji već postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol>Administrator odabire knjižnicu.</ol><ol>Administrator unosi OIB zaposlenika koji već postoji, npr. "38948392341".</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku već postoji zaposlenik sa tim OIB-om. Sustav ne dodaje novog zaposlenika.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO - program se ruši -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisničko ime nije uneseno</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol>Administrator odabire knjižnicu.</ol><ol>Administrator unosi ostale podatke po želji.</ol><ol>Administrator ne unosi korisničko ime.</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku da korisničko ime nije uneseno. Sustav ne dodaje novog zaposlenika.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uneseno korisničko ime koje već postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol>Administrator odabire knjižnicu "123 - Gradska knjižnica i čitaonica Varaždin".</ol><ol>Administrator unosi korisničko ime zaposlenika koji već postoji, npr. "pcindric89".</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku već postoji zaposlenik sa tim korisničkim imenom. Sustav ne dodaje novog zaposlenika.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO - program se ruši -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Lozinka nije unesena</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol>Administrator odabire knjižnicu.</ol><ol>Administrator unosi ostale podatke po želji.</ol><ol>Administrator ne unosi lozinku.</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku da lozinka nije unesena. Sustav ne dodaje novog zaposlenika.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S06_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješan unos novog zaposlenika</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol>Administrator odabire knjižnicu.</ol><ol>Administrator unosi ostale podatke po želji.</ol><ol>Uneseno korisničko ime i OIB ne postoje takvi kod ostalih zaposlenika.</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav dodaje novog zaposlenika u sustav. Novi zaposlenik je vidljiv na popisu svih zaposlenika odabrane knjižnice.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -780,7 +972,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F01_S07_C01</th>
@@ -789,21 +981,189 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Neuspješno otvaranje forme</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Administrator NIJE odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Administrator ne odabire niti jednog zaposlenika.</li><li>Administrator pritišće gumb "Izmijeni".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav ne otvara formu za izmjenu zaposlenika. Sustav ispisuje poruku "Odaberite jednog zaposlenika!".</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prikazivanje forme za izmjenu zaposlenika</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator odabire jednog zaposlenika na popisu svih zaposlenika.</li><li>Administrator pritišće gumb "Izmijeni".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav otvara formu za izmjenu zaposlenika. Forma je popunjena sa podacima odabranog zaposlenika. Podaci su točni. OIB i knjižnicu nije moguće mijenjati.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ime zaposlenika nije uneseno</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše ime zaposlenika.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav pohranjuje promjene jer ime nije obavezno. Na popisu svih zaposlenika, izmijenjen zaposlenik prikazan je bez imena.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Prezime zaposlenika nije uneseno</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše prezime zaposlenika.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav pohranjuje promjene jer prezime nije obavezno. Na popisu svih zaposlenika, izmijenjen zaposlenik prikazan je bez prezimena.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO - ruši se program -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisničko ime zaposlenika nije uneseno</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše korisničko ime zaposlenika.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne pohranjuje promjene. Sustav ispisuje poruku o tome da je korisničko ime obavezno polje.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO - ruši se program -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Korisničko ime koje već postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator mijenja korisničko ime na ono koje već postoji od zaposlenika, npr. "hmihovic".</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne pohranjuje promjene. Sustav ispisuje poruku o tome da korisničko ime već postoji.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PAO - ruši se program -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Lozinka zaposlenika nije unesena</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator briše lozinku zaposlenika.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne pohranjuje promjene. Sustav ispisuje poruku o tome da je lozinka obavezno polje.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S07_C08</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješna izmjena zaposlenika</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Administrator je odabrao zaposlenika na popisu zaposlenika za odabranu knjižnicu. Administrator je pritisao gumb "Izmijeni".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator mijenja ime i prezime po želji.</li><li>Administrator mijenja korisničko ime odabranog zaposlenika na jedno koje ne postoji kod drugih zaposlenika.</li><li>Administrator mijenja lozinku po želji.</li><li>Administrator pritišće gumb "Spremi".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav mijenja podatke o odabranom zaposleniku. Novi podaci o zaposleniku vidljivi su na popisu svih zaposlenika te knjižnice.</td>
+        </tr>
+    </tbody>
 </table>
 
 <table>
@@ -834,7 +1194,7 @@
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+    <thead><!-- PROŠAO -->
         <tr>
             <th>ID</th>
             <th>F01_S08_C01</th>
@@ -843,21 +1203,69 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Nije odabran niti jedan zaposlenik</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>Zaposlenik je odabrao knjižnicu za prikaz zaposlenika te knjižnice.</td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td><ol><li>Administrator ne odabire niti jednog zaposlenika.</li><li>Administrator pritišće gumb "Ukloni".</li></ol></td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Sustav ne uklanja zaposlenika. Sustav ispisuje poruku da treba odabrati jednog zaposlenika.</td>
         </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    </tbody>
+    <thead><!-- PAO - ne ispisuje da/ne -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S08_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odabran jedan zaposlenik</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao knjižnicu za prikaz zaposlenika te knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator odabire samo jednog zaposlenika.</li><li>Administrator pritišće gumb "Ukloni".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ispisuje poruku upozorenja te pitanje želi li korisnik izbrisati zaposlenika. Sustav pri potvrdnom odgovoru briše zaposlenika. Zaposlenik više nije vidljiv u popisu svih zaposlenika.</td>
+        </tr>
+    </tbody>
+    <thead><!-- PROŠAO -->
+        <tr>
+            <th>ID</th>
+            <th>F01_S08_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odabrano više zaposlenika</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik je odabrao knjižnicu za prikaz zaposlenika te knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td><ol><li>Administrator odabire više zaposlenika.</li><li>Administrator pritišće gumb "Ukloni".</li></ol></td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav ne uklanja zaposlenika. Sustav ispisuje poruku da treba odabrati samo jednog zaposlenika.</td>
+        </tr>
+    </tbody>
 </table>
 
 ### F02
