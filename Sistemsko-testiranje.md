@@ -2138,6 +2138,857 @@
 
 ### F07
 
+### F08 - Pretraživanje i filtriranje knjiga
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F08_S01 - Pretraživanje i filtriranje kataloga knjižnice</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano pri pretraživanju i filtriranju kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao član knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravan rad tražilice.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice. Postoje unesene knjige u bazi.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi razne podatke u tražilicu poput imena knjige, godine, imena ili prezimena pisca.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Na listi se prikazuju knjige koje odgovaraju unesenom sadržaju.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S01_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravan rad odabira uključenosti digitalnih knjiga.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice. Postoje unesene i digitalne i ne digitalne knjige u bazi.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi podatke u tražilicu.</li>
+                    <li>Korisnik odabire uključene digitalne knjige.</li>
+                    <li>Korisnik unosi podatke u tražilicu.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Na listi se prikazuju knjige koje odgovaraju unesenom sadržaju ovisno o tome jesu li digitalne ili ne.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S01_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravan rad odabira kriterija pretraživanja.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice. Postoje unesene knjige u bazi.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik za svaki odabir kriterija pretaživanja unosi odgovarajuće podatke u tražilicu.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Na listi se prikazuju knjige koje odgovaraju unesenom sadržaju ovisno o odabranom kriteriju pretraživanja.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S01_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Čišćenje filtera.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire kriterij pretraživanja.</li>
+                    <li>Korisnik odabire uključenost digitalne knjige.</li>
+                    <li>Korisnik unosi vrijednosti u tražilicu.</li>
+                    <li>Korisnik pritišće gumb <b>"Očisti filtere"</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Odabir kriterija pretraživanja, uključenost digitalne knjige i tražilica se vraćaju na svoje inicijalne postavke.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S01_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Otvaranje detalja knjige.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Pogledaj detalje"</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija otvara ekran sa detaljima odabrane knjige.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S01_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Otvaranje detalja knjige bez odabira knjige.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ne odabire knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Pogledaj detalje"</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom ekranu i prikazuje poruku da se mora odabrati knjiga.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F08_S02 - Pregled informacija o knjizi</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano pri pregledavanju informacija o knjizi.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao ćlan knjižnice. Korisnik je odabrao knjigu i pritisnuo na pregled njenih informacija.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Otvaranje detalja knjige sa svim informacijama.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu koja je pri unosu knjige imala upisane sve njene atribute.</li>
+                    <li>Korisnik pritišće gumb <b>"Pogledaj detalje"</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija otvara ekran sa informacijama o odabranoj knjizi. Sve informacije o knjizi se pravilno prikazuju.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S02_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Otvaranje detalja knjige sa samo obaveznim informacijama.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu koja je pri unosu knjige imala upisane samo obavezne atribute.</li>
+                    <li>Korisnik pritišće gumb <b>"Pogledaj detalje"</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija otvara ekran sa informacijama o odabranoj knjizi. Sve prazne informacije o knjizi su prazne ili je naznačeno da nije upisana informacija.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S02_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravan rad gumba za natrag.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Pogledaj detalje"</b></li>
+                    <li>Korisnik pritišće gumb <b>"Natrag"</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija korisnika vraća na ekran za pretraživanje kataloga knjižnice.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F08_S03 - Popis "Želim pročitati"</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano pri radu s popisom "Želim pročitati".</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao ćlan knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S03_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješno dodavanje knjige na popis.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu o detaljima odabrane ne digitalne knjige. Korisnik ima 2 ili manje knjiga dodano na popis "Želim pročitati".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Spremi u popis "Želim pročitati".</b></li>
+                    <li>Korisnik odlazi na ekran "Želim pročitati".</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Nakon dodavanja knjige na popis korisnika se obaviještava o dodavanju. Knjiga se nalazi na popisu.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S03_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Dodavanje knjige na popis sa maksimalnim brojem dodanih knjiga.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu o detaljima odabrane ne digitalne knjige. Korisnik ima 3 knjige dodano na popis "Želim pročitati".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Spremi u popis "Želim pročitati".</b></li>
+                    <li>Korisnik odlazi na ekran "Želim pročitati".</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom ekranu i korisniku se prikazuje poruka da knjiga nije dodana jer već postoji maksimalan broj rezervacija. Knjiga nije dodana na popis.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S03_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Dodavanje već dodane knjige na popis.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu o detaljima odabrane ne digitalne knjige. Korisnik odabranu knjigu ima na popisu "Želim pročitati".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Spremi u popis "Želim pročitati".</b></li>
+                    <li>Korisnik odlazi na ekran "Želim pročitati".</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom ekranu i korisniku se prikazuje poruka da je knjiga već na popisu. Knjiga nije dva puta dodana na popis.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S03_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Brisanje knjige sa popisa.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu "Želim pročitati" Korisnik ima dodanu knjigu na popis.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Makni knjigu sa popisa".</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija osvježava ekran i knjiga se više ne nalazi na popisu.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F08_S03_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Brisanje ne odabrne knjige sa popisa.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu "Želim pročitati".</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik ne odabire knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Makni knjigu sa popisa".</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom ekranu i korisnika obaviještava da se mora odabrati knjiga.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<br>
+<br>
+<br>
+
+### F09 - Rezervacija knjiga
+
+<table> <!-- Tablica za scenarije -->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F09_S01 - Rezerviranje knjiga</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Osigurati da aplikacija ne prestaje s radom i da se ne ponaša neočekivano pri rezerviranju knjiga.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik je prijavljen kao član knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<table>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Digitalne knjige.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu za pretraživanje kataloga knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire digitalnu knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Pogledaj detalje"</b></li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Na ekranu sa informacijama o knjizi se ne nalazi gumb za rezerviranje knjige.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Rezerviranje knjige.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu o detaljima ne digitalne knjige. Korisnik ima 2 ili manje rezervacija.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Rezerviraj".</b></li>
+                    <li>Korisnik potvrđuje rezervaciju.</li>
+                    <li>Korisnik odlazi na popis rezervacija.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Nakon klika na gumb <b>"Rezerviraj"</b></li> se prikazuje okvir koji traži potvrdu. Na ekranu sa informacijama o knjizi se umjesto gumba <b>"Rezerviraj"</b> prikazuje položaj na listi rezervacije za tu knjigu. Knjiga se nalazi na popisu rezervacija.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odbijanje rezerviranja knjige.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu o detaljima ne digitalne knjige. Korisnik ima 2 ili manje rezervacija.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Rezerviraj".</b></li>
+                    <li>Korisnik ne potvrđuje rezervaciju.</li>
+                    <li>Korisnik odlazi na popis rezervacija.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Nakon klika na gumb <b>"Rezerviraj"</b></li> se prikazuje okvir koji traži potvrdu. Na ekranu sa informacijama o knjizi ostaje gumb <b>"Rezerviraj"</b>. Knjiga se ne nalazi na popisu rezervacija.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Doseg granice broja rezervacija.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu o detaljima ne digitalne knjige. Korisnik ima 3 rezervirane knjige.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb <b>"Rezerviraj"</b></li>
+                    <li>Korisnik odlazi na popis rezervacija.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Nakon klika na gumb <b>"Rezerviraj"</b></li> se prikazuje upozorenje da je dosegnut maksimalan broj rezervacija. Na ekranu sa informacijama o knjizi ostaje gumb <b>"Rezerviraj"</b>. Knjiga se ne nalazi na popisu rezervacija.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uklanjanje rezervacije.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je na ekranu sa popisom svojih rezervacija. Korisnik ima rezerviranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire rezerviranu knjigu sa popisa.</li>
+                    <li>Korisnik pritišće gumb <b>"Makni rezervaciju".</b></li>
+                    <li>Korisnik odlazi na informacije o knjizi koju je maknuo iz rezervacije.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Nakon uklanjanja knjige iz rezervacija potvrđuje se uspješnost uklanjanja rezervacije i knjiga više nije u popisu. Na informacijama o knjizi se nalazi gumb <b>"Rezerviraj</b>, a ne pozicija korisnika.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Dobivanje notifikacije o podizanju rezervacije.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik ima rezerviranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik knjižnice unosi novi primjerak knjige na stanje.</li>
+                    <li>Korisnik se prijavljuje u aplikaciju.</li>
+                    <li>Korisnik odlazi na popis rezervacija.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Korisnik dobiva notifikaciju da može doći po svoju rezerviranu knjigu i kada mu rezervacija istječe. Na popisu rezervacija za tu rezervaciju ima upisan datum isteka rezervacije.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Dobivanje notifikacije o podizanju više rezervacija.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik ima rezervirano više knjiga.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik knjižnice unosi nove primjerke knjiga na stanje.</li>
+                    <li>Korisnik se prijavljuje u aplikaciju.</li>
+                    <li>Korisnik odlazi na popis rezervacija.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Korisnik dobiva notifikaciju da može doći po svoje rezervirane knjige i kada mu rezervacije istječu. Na popisu rezervacija za te rezervacije ima upisan datum isteka rezervacije.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C08</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Istek vremena samostalne rezervacije.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik ima rezerviranu knjigu. Nijedan drugi korisnik nema rezerviranu tu knjigu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik knjižnice unosi novi primjerak knjige na stanje.</li>
+                    <li>Korisnik se prijavljuje u aplikaciju.</li>
+                    <li>Korisnik se ponovno prijavljuje u aplikaciju nakon isteka roka rezervacije.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Korisnik nema rezerviranu knjigu na popisu rezervacije. Na informacijama o toj knjizi je stanje knjige sa 1 veće od onoga što je bilo.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C09</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Istek vremena rezervacije.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik ima rezerviranu knjigu. Drugi korisnik ima rezerviranu tu knjigu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik knjižnice unosi novi primjerak knjige na stanje.</li>
+                    <li>Korisnik se prijavljuje u aplikaciju.</li>
+                    <li>Korisnik se ponovno prijavljuje u aplikaciju nakon isteka roka rezervacije.</li>
+                    <li>Drugi korisnik se prijavljuje u aplikaciju.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Prvi korisnik nema rezerviranu knjigu na popisu rezervacije. Drugi korisnik dobiva notifikaciju da treba podići rezerviranu knjigu. Broj raspoloživih primjeraka knjige je na informacijama o knjizi 0.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C10</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uklanjanje potvrđene samostalne rezervacije.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik jedini ima rezerviranu knjigu. Određen je datum do kojeg mora podići rezervaciju.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire rezervaciju i pritišće gumb <b>"Ukloni rezervaciju"</b>.</li>
+                    <li>Korisnik odlazi na informacije o knjizi.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Korisnik više nema rezerviranu knjigu. Raspoloživost knjige je povećana za 1.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C11</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uklanjanje potvrđene rezervacije.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik ima rezerviranu knjigu. Drugi korisnik ima rezerviranu tu knjigu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik knjižnice unosi novi primjerak knjige na stanje.</li>
+                    <li>Korisnik se prijavljuje u aplikaciju.</li>
+                    <li>Korisnik odabire rezervaciju i pritišće gumb <b>"Ukloni rezervaciju"</b>.</li>
+                    <li>Drugi korisnik se prijavljuje u aplikaciju.</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Prvi korisnik nema rezerviranu knjigu na popisu rezervacije. Drugi korisnik dobiva notifikaciju da treba podići rezerviranu knjigu. Broj raspoloživih primjeraka knjige je na informacijama o knjizi 0.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
 # Izvještaj o provedenom testiranju
 
 ## Uvod
