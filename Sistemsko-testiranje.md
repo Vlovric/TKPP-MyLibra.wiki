@@ -694,6 +694,336 @@
 <br>
 <br>
 
+### F04
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F04_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik vidjeti sve posudbe.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Zaposlenik je prijavljen u sustav.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F04_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik vidjeti posudbe poredane po statusu.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Zaposlenik je prijavljen u sustav. Postoje posudbe s različitim statusima.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F04_S03</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik označiti posudbu na čekanju da je posuđena.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Zaposlenik je prijavljen u sustav. Postoju posudba na čekanju.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S03_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F04_S04</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti hoće li posudbe promijeniti status iz "trenutno posuđene" u "kasne" kada prođe rok.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Zaposlenik je prijavljen u sustav. Postoji posudba sa statusom "trenutno posuđena" i treba biti datum koji je rok za vraćanje.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F04_S04_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+
+
+### F05
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F05_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik vratiti knjigu.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Zaposlenik je prijavljen u sustav. Postoji posudba sa statusom "trenutno posuđena" ili "kasni".</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F05_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti hoće li sustav razlikovati vraćanje knjige koja kasni od knjige koja ne kasni.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Zaposlenik je prijavljen u sustav. Postoji posudba sa statusom "trenutno posuđena" i posudba sa statusom "kasni".</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F05_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Opis slučaja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Preduvjeti za ovaj slučaj</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>Koraci za izvršiti numerirani</td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Očekivan rezultat izvršavanja tih koraka</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+</table>
+
 
 ### F06
 
