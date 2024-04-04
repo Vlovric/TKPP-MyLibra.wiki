@@ -1268,7 +1268,7 @@
     </tbody>
 </table>
 
-### F02
+### F02 - Prijava i odjava
 
 <!-- Cijeli ovaj dokument predstavlja JEDAN SCENARIJ (svaki FZ ima nekoliko scenarija!) -->
 <table> <!-- Tablica za scenarije 1-->
@@ -1326,7 +1326,7 @@
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krivo korisničko ime!"</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krive korisničke podatke!"</td>
         </tr>
     </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
     <thead> <!--Novi testni slučaj 2-->
@@ -1356,7 +1356,7 @@
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krivu lozinku!"</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krive korisničke podatke!"</td>
         </tr>
     </tbody>
     <thead> <!--Novi testni slučaj 3-->
@@ -1414,7 +1414,7 @@
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Niste Unijeli sve korisničke podatke!"</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Niste unijeli sve korisničke podatke!"</td>
         </tr>
     </tbody>
     <thead> <!--Novi testni slučaj 5-->
@@ -1502,6 +1502,84 @@
         <tr>
             <td>Očekivani rezultat</td>
             <td>Aplikacija vraća korisnika na prozor za prijavu.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+# Izvještaj o provedenom testiranju
+
+## Uvod
+## Rezultati testiranja
+
+<!-- Tablica za rezultat testiranja za 1 TESTNI SLUČAJ - ponoviti za svaki F i svaki S -->
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F02_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>F02_S01_C01</td>
+            <td>Neispravno korisničko ime</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>F02_S01_C02</td>
+            <td>Neispravna korisnička lozinka</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>F02_S01_C03</td>
+            <td>Neispravni korisnički podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 4 -->
+            <td>F02_S01_C04</td>
+            <td>Prazni korisnički podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Pao</td>
+        </tr>
+        <tr> <!-- Novi red 5 -->
+            <td>F02_S01_C05</td>
+            <td>Ispravni korisnički podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F02_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Odjava korisnika iz aplikacije</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
         </tr>
     </tbody>
 </table>
