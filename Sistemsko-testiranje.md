@@ -3035,6 +3035,482 @@
     </tbody>
 </table>
 
+### F03 - Upravljanje katalogom knjiga
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F03_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Prazno polje za ime knjige</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C02</td>
+            <td>Krivi format datuma izdavanja.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C03</td>
+            <td>Ne numerički unos za broj stranica.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C04</td>
+            <td>Radio gumb za odabir je li knjiga digitalna nije odabran.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C05</td>
+            <td>Prazno polje za broj primjeraka.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C06</td>
+            <td>Ne numerički unos za broj primjeraka.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C07</td>
+            <td>Prazan odabir za žanr.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C08</td>
+            <td>Prazan odabir za autora.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C09</td>
+            <td>Prazno polje za ime žanra.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C10</td>
+            <td>Prazno polje za ime autora.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C11</td>
+            <td>Prazno polje za prezime autora.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C12</td>
+            <td>Krivi format datuma rođenja.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C13</td>
+            <td>Korisnik uspješno unosi novu knjigu ostavljajući sva neobavezna polja prazna.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C14</td>
+            <td>Korisnik uspješno unosi novu knjigu popunjavajući i neobavezna polja.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C15</td>
+            <td>Korisnik uspješno unosi novi žanr.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C16</td>
+            <td>Korisnik uspješno unosi novog autora ostavljajući datum rođenja prazno.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C17</td>
+            <td>Korisnik uspješno unosi novog autora popunjavajući sva polja.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C18</td>
+            <td>Gumb "Odustani" od ekrana "Unos nove knjige" vodi na ekran "Odabir radnje".</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C19</td>
+            <td>Gumb "Odustani" od ekrana "Unos novog žanra" vodi na ekran "Unos nove knjige".</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C20</td>
+            <td>Gumb "Odustani" od ekrana "Unos novog autora" vodi na ekran "Unos nove knjige".</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F03_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Prazno polje za broj novih primjeraka.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C02</td>
+            <td>Ne numerički unos za broj novih primjeraka.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C03</td>
+            <td>Knjiga nije odabrana.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C04</td>
+            <td>Korisnik uspješno dodaje nove primjerke knjige.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C05</td>
+            <td>Gumb "Odustani" od ekrana "Dodajte nove primjerke knjige" vodi na ekran "Odabir radnje".</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C06</td>
+            <td>Pretraživanje knjiga.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F03_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C01</td>
+            <td>Knjiga nije odabrana.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C02</td>
+            <td>Pretraživanje knjiga.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C03</td>
+            <td>Gumb "Odustani" od ekrana "Arhivirajte knjige" vodi na ekran "Odabir radnje".</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C04</td>
+            <td>Korisnik uspješno arhivira odabranu knjigu.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F03_S04</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S04_C01</td>
+            <td>Arhivirane knjige se prikazuju.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S04_C02</td>
+            <td>Gumb "Natrag" od ekrana "Arhiva" vodi na ekran "Odabir radnje".</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+### F08 - Pretraživanje i filtriranje knjiga
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F08_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Ispravan rad tražilice.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C02</td>
+            <td>Ispravan rad odabira uključenosti digitalnih knjiga.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C03</td>
+            <td>Ispravan rad odabira kriterija pretraživanja.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C04</td>
+            <td>Čišćenje filtera.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C05</td>
+            <td>Otvaranje detalja knjige.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C06</td>
+            <td>Otvaranje detalja knjige bez odabira knjige.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F08_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Otvaranje detalja knjige sa svim informacijama.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C02</td>
+            <td>Otvaranje detalja knjige sa samo obaveznim informacijama.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C03</td>
+            <td>Ispravan rad gumba za natrag.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F08_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C01</td>
+            <td>Uspješno dodavanje knjige na popis.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C02</td>
+            <td>Dodavanje knjige na popis sa maksimalnim brojem dodanih knjiga.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C03</td>
+            <td>Dodavanje već dodane knjige na popis.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C04</td>
+            <td>Brisanje knjige sa popisa.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C05</td>
+            <td>Brisanje ne odabrne knjige sa popisa.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+### F09 - Rezervacija knjiga
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F09_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Digitalne knjige.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C02</td>
+            <td>Rezerviranje knjige.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C03</td>
+            <td>Odbijanje rezerviranja knjige.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C04</td>
+            <td>Doseg granice broja rezervacija.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C05</td>
+            <td>Uklanjanje rezervacije.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C06</td>
+            <td>Dobivanje notifikacije o podizanju rezervacije.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C07</td>
+            <td>Dobivanje notifikacije o podizanju više rezervacija.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C08</td>
+            <td>Istek vremena samostalne rezervacije.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C09</td>
+            <td>Istek vremena rezervacije.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C10</td>
+            <td>Uklanjanje potvrđene samostalne rezervacije.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C11</td>
+            <td>Uklanjanje potvrđene rezervacije.</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
 ## Pronađeni nedostaci
 
 <table>
