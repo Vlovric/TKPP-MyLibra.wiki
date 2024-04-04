@@ -771,30 +771,6 @@
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Sustav ispisuje poruku da OIB nije unesen. Sustav ne dodaje novog zaposlenika.</td>
-        </tr>
-    </tbody>
-    <thead><!-- PROŠAO -->
-        <tr>
-            <th>ID</th>
-            <th>F01_S06_C01</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Opis</td>
-            <td>Knjižnica nije odabrana</td>
-        </tr>
-        <tr>
-            <td>Preduvjet</td>
-            <td>Administrator je odabrao opciju "Novi zaposlenik" na lijevom izborniku ili je odabrao opciju "Dodaj novog" na prikazu svih zaposlenika.</td>
-        </tr>
-        <tr>
-            <td>Koraci</td>
-            <td><ol>Administrator ne odabire knjižnicu.</ol><ol>Administrator pritišće gumb "Spremi".</ol></td>
-        </tr>
-        <tr>
-            <td>Očekivani rezultat</td>
             <td>Sustav ispisuje poruku da knjižnica nije odabrana. Sustav ne dodaje novog zaposlenika.</td>
         </tr>
     </tbody>
