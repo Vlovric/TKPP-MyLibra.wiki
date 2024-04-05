@@ -4471,6 +4471,136 @@
 <br>
 <br>
 
+
+### F10 - Čitanje digitaliziranih knjiga
+
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F12_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjera mogućnosti člana knjižnice da može pročitati knjigu u online formatu bez podizanja te knjige u knjižnici.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu člana knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F12_S01_C01</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Čitanje postojeće knjige u digitalnoj verziji</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik ima pristup internetu. Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Digitalna verzija"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se otvara in-app web browser koji prikazuje tekst knjige. Korisnik uspješno može pročitati knjigu u digitalnom obliku.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F12_S01_C02</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Pokušaj čitanja nedigitalizirane knjige</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik ima ulogu člana. Korisnik ima pristup internetu. U sustavu ne postoji digitalna verzija odabrane knjige. Korisnik se nalazi na ekranu sa popisom svih knjiga.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire knjigu</li>
+                    <li>Korisnik pritišće gumb "Detalji"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Na formi za detalje knjige ne postoji gumb za digitalnu verziju jer digitalna verzija ne postoji.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F12_S01_C03</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Pokušaj čitanja digitalizirane knjige bez pristupa internetu</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik nema pristup internetu. Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Digitalna verzija"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Otvara se in-app web browser koji prikazuje error poruku s obzirom da se ne može spojiti na internet.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
 # Izvještaj o provedenom testiranju
 
 ## Uvod
