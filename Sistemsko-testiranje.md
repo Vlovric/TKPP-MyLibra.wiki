@@ -4379,12 +4379,13 @@
 </table>
 
 <table>
-
-    <tbody>
+    <thead>
         <tr>
             <th>ID</th>
             <th>F10_S02_C06</th>
         </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>OPIS</td>
             <td>Prazna ocjena recenzije</td>
