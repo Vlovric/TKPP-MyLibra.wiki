@@ -1390,7 +1390,7 @@
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Niste unijeli sve korisničke podatke!"</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Unijeli ste krive korisničke podatke!"</td>
         </tr>
     </tbody>
     <thead> <!--Novi testni slučaj 5-->
@@ -5461,13 +5461,13 @@
             <td>S01_C01</td>
             <td>Neispravno korisničko ime</td>
             <td>Magdalena Markovinović</td>
-            <td>Pao</td>
+            <td>Prošao</td>
         </tr> <!-- Od prošlog do ovdje se ponavlja -->
         <tr> <!-- Novi red 2 -->
             <td>S01_C02</td>
             <td>Neispravna korisnička lozinka</td>
             <td>Magdalena Markovinović</td>
-            <td>Pao</td>
+            <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 3 -->
             <td>S01_C03</td>
@@ -5479,13 +5479,13 @@
             <td>S01_C04</td>
             <td>Prazni korisnički podaci</td>
             <td>Magdalena Markovinović</td>
-            <td>Pao</td>
+            <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 5 -->
             <td>S01_C05</td>
             <td>Korisniku je istekla članarina</td>
             <td>Magdalena Markovinović</td>
-            <td>Pao</td>
+            <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 6 -->
             <td>S01_C06</td>
