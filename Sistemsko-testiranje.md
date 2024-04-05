@@ -1,19 +1,66 @@
-# Plan testiranja
+## Plan testiranja
 
 ## Uvod
 ### Svrha
 ### Opseg
 ### Dionici
 
-## Pristup
+# Pristup
+
 ### Koraci provedbe
+
+1. **Priprema testnog plana:** 
+    - Definiranje ciljeva testiranja
+    - Priprema priprema testnih scenarija te opisa _test case_-ova za ručno testiranje
+2. **Izvršavanje ručni testova** 
+3. **Bilježenje uočenih nedostataka ručnog testiranja**
+4. **Izvršavanje testova nefunkcionalnih zahtjeva**
+5. **Priprema automatiziranjih testova u SpecFlow-u**
+6. **Provedba automatiziranih testova** 
+7. **Bilježenje uočenih nedostataka** 
+
 ### Raspored testiranja
+
+ - **Datum početka:** 25.4.2024.
+ -  **Datum završetka:** 16.4.2023.
+ - **Kontrolne točke:** Redoviti pregledi napretka testiranja na tjednoj bazi, s kontrolnim točkama za evaluaciju rezultata i prilagodbe strategije testiranja prema potrebi. Tjedni sastanci i dogovor oko pisanja dokumentacije.
+ - **Rokovi:** Testiranje će biti završeno do 16.4.2023.
+
 ### Testno okruženje
+
+- **Hardver:** Stolno računalo
+- **Softver:** Windows 10 ili 11 sustav
+- **Konfiguracije:** Računalo treba biti povezano a internet radi pristupa podacima sa servera.
+
 ### Alati i tehnologije
+
+- Visual studio s instaliranim SpecFlow paketom za automatizaciju testova
+- Performance Monitor za testiranje performansi
+- Accessibility Insights za testiranje korisničkog sučelja
+- OWASP ZAP za testiranje sigurnosti
+
 ### Metrike
+
+- Gustoća grešaka: Broj grešaka po liniji koda ili funkcionalnoj jedinici.
+- Pokrivenost testovima: Svaka funkcionalnos treba immati minimalno 3 testna slučaja.
+- Stopa prolaska/pada testova: tolerira se do 40% palih testova.
+
 ### Izvještavanje
+
+- **Način izvještavanja:** Redoviti pisani izvještaji o napretku testiranja, uključujući identificirane greške, uspješno izvršene testove i eventualne promjene u strategiji testiranja.
+- **Frekvencija izvještavanja:** Tjedni izvještaji tijekom trajanja testiranja, s dodatnim izvještajima prema potrebi.
+
 ### Testni tim
+ - Domagoj hegedušić
+ - Viktor Lovrić (Voditelj tima)
+ - Magdalena Markovinović
+ - David Matijanić
+
 ### Kriteriji uspjeha
+
+- Svi kritični testovi moraju proći bez grešaka.
+- Postotak prolaska nekritičnih testova mora biti veći od 40%.
+- Broj novootkrivenih grešaka mora se smanjivati tijekom vremena.
 
 ## Testovi
 
