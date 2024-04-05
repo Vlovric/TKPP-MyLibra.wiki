@@ -4379,9 +4379,7 @@
 </table>
 
 <table>
-    <thead>
 
-    </thead>
     <tbody>
         <tr>
             <th>ID</th>
