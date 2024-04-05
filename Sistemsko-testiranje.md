@@ -4377,6 +4377,80 @@
         </tr>
     </tbody>
 </table>
+
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F10_S02_C06</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Ispravno odabrana ocjena i ispunjeno polje za komentar te odustajanje od pisanja recenzije</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
+                    <li>Korisnik odabire ocjenu za recenziju</li>
+                    <li>Korisnik upisuje komentar u za to predviđeno polje</li>
+                    <li>Korisnik pritišće gumb "Odustani"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F10_S02_C07</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Ispravno odabrana ocjena i prazno polje za komentar te odustajanje od pisanja recenzije</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
+                    <li>Korisnik odabire ocjenu za recenziju</li>
+                    <li>Korisnik pritišće gumb "Odustani"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+        </tr>
+    </tbody>
+</table>
+
 <br>
 <br>
 <table>
