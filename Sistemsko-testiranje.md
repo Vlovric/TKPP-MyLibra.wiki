@@ -4472,7 +4472,7 @@
 <br>
 
 
-### F10 - Čitanje digitaliziranih knjiga
+### F12 - Čitanje digitaliziranih knjiga
 
 
 <table>
