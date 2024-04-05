@@ -4378,12 +4378,9 @@
     </tbody>
 </table>
 
-
 <table>
     <thead>
-        <tr>
-            <th colspan="2"></th>
-        </tr>
+
     </thead>
     <tbody>
         <tr>
@@ -4392,61 +4389,54 @@
         </tr>
         <tr>
             <td>OPIS</td>
-            <td>Ispravno odabrana ocjena i ispunjeno polje za komentar te odustajanje od pisanja recenzije</td>
+            <td>Prazna ocjena recenzije</td>
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik je prethodno toga posudio knjigu. Korisnik već nije napisao recenziju za odabranu knjigu.</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
                     <li>Korisnik odabire opciju "Dodaj recenziju"</li>
-                    <li>Korisnik odabire ocjenu za recenziju</li>
-                    <li>Korisnik upisuje komentar u za to predviđeno polje</li>
-                    <li>Korisnik pritišće gumb "Odustani"</li>
+                    <li>Korisnik bez odabira ocjene pritišće gumb "Dodaj"</li>
                 </ol>
             </td>
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+            <td>Aplikacija ne dodaje recenziju u bazu podataka. Na ekranu se pojavljuje prozor s greškom "Morate odabrati ocjenu prije objavljivanja recenzije!"</td>
         </tr>
     </tbody>
 </table>
 <table>
     <thead>
         <tr>
-            <th colspan="2"></th>
+            <th>ID</th>
+            <th>F10_S02_C07</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <th>ID</th>
-            <th>F10_S02_C07</th>
-        </tr>
-        <tr>
             <td>OPIS</td>
-            <td>Ispravno odabrana ocjena i prazno polje za komentar te odustajanje od pisanja recenzije</td>
+            <td>Korisnik nije podigao knjigu prije pisanja recenzije.</td>
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik prethodno nikada nije podigao tu knjigu preko sustava.</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
                     <li>Korisnik odabire opciju "Dodaj recenziju"</li>
-                    <li>Korisnik odabire ocjenu za recenziju</li>
-                    <li>Korisnik pritišće gumb "Odustani"</li>
                 </ol>
             </td>
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+            <td>U aplikaciji se ne otvara prozor za upisivanje detalja nove recenzije. Na ekranu se pojavljuje prozor s greškom "Moraš posuditi knjigu prije pisanja recenzije!"</td>
         </tr>
     </tbody>
 </table>
@@ -6186,6 +6176,86 @@
         </tr>
     </tbody>
 </table>
+
+### F10 - Pisanje i čitanje recenzija
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F10_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Pregled svih recenzija vezanih uz odabranu knjigu </td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F10_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Korisnik je prethodno već napisao recenziju za odabranu knjigu</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C02</td>
+            <td>Ispravno odabrana ocjena i popunjeno polje za komentar</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C03</td>
+            <td>Ispravno odabrana ocjena i prazno polje za komentar</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C04</td>
+            <td>Ispravno odabrana ocjena i ispunjeno polje za komentar te odustajanje od pisanja recenzije</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C05</td>
+            <td>Ispravno odabrana ocjena i prazno polje za komentar te odustajanje od pisanja recenzije</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C06</td>
+            <td>Pretraživanje knjiga.</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<br>
+<br>
 
 ## Pronađeni nedostaci
 
