@@ -8265,6 +8265,35 @@
             <td>Niska</td>
             <td>Srednji</td>
         </tr>
+<tr>
+            <td>#1</td>
+            <td>F06_S01_C01</td>
+            <td>Umjesto da se prikaže ispravan član s tim imenom nakon pritiska gumba filtiriaj ,prikazuje se drugačiji</td>
+            <td>
+                <ol>
+                    <li>upisano ime "Sebastijan" u polje u gornjem desnom kutu ekrana.</li>
+                    <li>Pritinut gumb "Filtriraj"</li>
+                </ol>
+            </td>
+            <td>Magdalena Markovinović</td>
+            <td>Srednja</td>
+            <td>Visoki</td>
+        </tr>
+        <tbody>
+        <tr>
+            <td>#2</td>
+            <td>F06_S01_C02</td>
+            <td>Umjesto da se prikaže ispravan član s tim prezimenom nakon pritiska gumba filtiriaj ,prikazuje se drugačiji</td>
+            <td>
+                <ol>
+                    <li>upisano prezime "Kralj" u polje u gornjem desnom kutu ekrana.</li>
+                    <li>Pritinut gumb "Filtriraj"</li>
+                </ol>
+            </td>
+            <td>Magdalena Markovinović</td>
+            <td>Srednja</td>
+            <td>Visoki</td>
+        </tr>
         <!-- OVDJE IDU F06 ... F12 -->
     </tbody>
 </table>
