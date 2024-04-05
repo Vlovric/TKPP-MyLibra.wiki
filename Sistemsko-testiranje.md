@@ -3304,7 +3304,774 @@
 </table>
 
 
-### F06
+### F06 - Upravljanje članstvom
+
+<table> <!-- Tablica za scenarije 1-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F06_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti ispravno pretraživanje korisnika po imenu i prezimenu za lakše pronalaženje.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik mora prijavljen u sustav kao zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Novi testni slučaj 1 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Filtriranje korisnika po imenu</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu kojoj pristupa pritiskom na gumb `Upravljanje članstvom` na navigaciji. Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik upisuje "Sebastijan" u polje u gornjem desnom kutu ekrana.</li>
+                    <li>Korisnik pritišće gumb "Filtriraj"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru te prikazuje tablicu s recima korisnika koji imaju ime "Sebastijan".</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Novi testni slučaj 2 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S01_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Filtriranje korisnika po prezimenu</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu kojoj pristupa pritiskom na gumb `Upravljanje članstvom` na navigaciji. Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik upisuje "Kralj" u polje u gornjem desnom kutu ekrana.</li>
+                    <li>Korisnik pritišće gumb "Filtriraj"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru te prikazuje tablicu s recima korisnika koji imaju prezime "Kralj".</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 3 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S01_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Filtriranje korisnika po imenu i prezimenu</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu kojoj pristupa pritiskom na gumb `Upravljanje članstvom` na navigaciji. Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik upisuje "Sebastija Kralj" u polje u gornjem desnom kutu ekrana.</li>
+                    <li>Korisnik pritišće gumb "Filtriraj"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru te prikazuje tablicu s recima korisnika koji imaju ima ime "Sebastijan" i prezime "Kralj".</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 4 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S01_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>c</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu kojoj pristupa pritiskom na gumb `Upravljanje članstvom` na navigaciji. Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik upisuje "Petra Perković" u polje u gornjem desnom kutu ekrana.</li>
+                    <li>Korisnik pritišće gumb "Filtriraj"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru te prikazuje praznu tablicu.</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 5 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S01_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Čišćenje filtera nakon pretraživanja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu kojoj pristupa pritiskom na gumb `Upravljanje članstvom` na navigaciji. Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik upisuje "Sebastijan Kralj" u polje u gornjem desnom kutu ekrana.</li>
+                    <li>Korisnik pritišće gumb "Filtriraj"</li>
+                    <li>Korisnik pritišće gumb "Očisti filter"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru te nakon pritiska gumba "Filtriraj" prikazuje tablicu  s retkom gdje su ime i prezime "Sebastijan Kralj". Nakon pritiska gumba"Očidti filter", tablica bi trebala prikazivati sve članove te knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+<table> <!-- Tablica za scenarije 2-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F06_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti funkcioniranje registracije članova knjižnice i upis u bazu podataka.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik mora prijavljen u sustav kao zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Novi testni slučaj 1 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Upisani znakovi umjesto brojeva u polje za OIB</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Registriraj člana". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik unosi "1111111mmmm" u polje za OIB.</li>
+                    <li>Zaposlenik unosi sve preostale podatke koje pored oznake imaju zvijezdicu.</li>
+                    <li>Korisnik pritišće gumb "Spremi"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za registraciju člana. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Obavezni podaci člana nisu uneseni ili su krivo uneseni!"</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 2 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S02_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Upisan OIB koji već postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Registriraj člana". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik unosi "23423455869" u polje za OIB.</li>
+                    <li>Zaposlenik unosi sve preostale podatke koje pored oznake imaju zvijezdicu.</li>
+                    <li>Korisnik pritišće gumb "Spremi"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za registraciju člana. U međuvremenu se pojavljuje prozor s greškom na kojem piše "OIB već postoji!"</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 3 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S02_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Upisano korisničko ime koje već postoji</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Registriraj člana". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik unosi "horvatkr" u polje za korisničko ime.</li>
+                    <li>Zaposlenik unosi sve preostale podatke koje pored oznake imaju zvijezdicu.</li>
+                    <li>Korisnik pritišće gumb "Spremi"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za registraciju člana. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Korisničko ime već postoji!".</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 4 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S02_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Nisu uneseni podaci u obavezna polja (označena zvjezdicom * )</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Registriraj člana". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik ne unosi podatke u jedno ili sva obavezna polja (označena zvjezdicom * ).</li>
+                    <li>Korisnik pritišće gumb "Spremi"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za registraciju člana. U međuvremenu se pojavljuje prozor s greškom na kojem piše "Obavezni podaci člana nisu uneseni ili su krivo uneseni!".</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 5 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S02_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravno upisani svi obavezni podaci</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Registriraj člana". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik unosi "45672345678" u polje za OIB.</li>
+                    <li>Zaposlenik unosi "megica08" u polje za korisničko ime.</li>
+                    <li>Zaposlenik unosi "lozinka123" u polje za lozinku.</li>
+                    <li>Zaposlenik pritišće gumb "Generiraj Barkod"</li>
+                    <li>Zaposlenik pritišće gumb "Spremi"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija zatvara prozor "Registriraj člana" te nam prikazuje prozor "Članovi knjižnice". Na tom zaslonu vidljiva je tablica koja uzadnjem retku ima vidljive samo obavezne podatke novoregistriranog člana.</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 6 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S02_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravno upisani svi obavezni i neobavezni podaci</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Registriraj člana". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik unosi "Magdalena" u polje za ime.</li>
+                    <li>Zaposlenik unosi "Markovinović" u polje za prezime.</li>
+                    <li>Zaposlenik unosi "45672345678" u polje za OIB.</li>
+                    <li>Zaposlenik unosi "megica08" u polje za korisničko ime.</li>
+                    <li>Zaposlenik unosi "lozinka123" u polje za lozinku.</li>
+                    <li>Zaposlenik pritišće gumb "Generiraj Barkod"</li>
+                    <li>Zaposlenik pritišće gumb "Spremi"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija zatvara prozor "Registriraj člana" te nam prikazuje prozor "Članovi knjižnice". Na tom zaslonu vidljiva je tablica koja uzadnjem retku ima vidljive obavezne i ne obavezne podatke novoregistriranog člana.</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 7 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S02_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odustajanje od spremanja podataka člana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Registriraj člana". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik unosi "Magdalena" u polje za ime.</li>
+                    <li>Zaposlenik unosi "Markovinović" u polje za prezime.</li>
+                    <li>Zaposlenik unosi "45672345678" u polje za OIB.</li>
+                    <li>Zaposlenik unosi "megica08" u polje za korisničko ime.</li>
+                    <li>Zaposlenik unosi "lozinka123" u polje za lozinku.</li>
+                    <li>Zaposlenik pritišće gumb "Generiraj Barkod"</li>
+                    <li>Zaposlenik pritišće gumb "Odustani"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija zatvara prozor "Registriraj člana" te nam prikazuje prozor "Članovi knjižnice". Na tom zaslonu vidljiva je tablica koja se nije promjenila tj. nema novih redaka.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+<table> <!-- Tablica za scenarije 3-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F06_S03</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti funkcioniranje uređivanja već postojećih članova knjižnice i upis promjena u bazu podataka.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik mora prijavljen u sustav kao zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Novi testni slučaj 1 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S03_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uređivanje odabranog člana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik označava člana "Kristijan Horvat" pritiskom na njegov red u tablici.</li>
+                    <li>Zaposlenik pritišće gumb "Uredi člana".</li>
+                    <li>Zaposlenik unosi "Petar" u polje za ime.</li>
+                    <li>Zaposlenik unosi "Krešimir" u polje za prezime.</li>
+                    <li>Zaposlenik pritišće gumb "Spremi"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija zatvara prozor "Uredi člana" te nam prikazuje prozor "Članovi knjižnice". Na tom zaslonu vidljiva je redak u tablici s promjenjenim imenom i prezimenom i nepromjenjenim ostalim podacima.</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 2 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S03_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uređivanje ne odabranog člana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik pritišće gumb "Uredi člana".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru "Članovi knjižnice". U međuvremenu se pojavljuje prozor s greškom na kojem piše "Odaberite člana!"</td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 3 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S03_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odustajanje od uređivanja odabranog člana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik označava člana "Kristijan Horvat" pritiskom na njegov red u tablici.</li>
+                    <li>Zaposlenik pritišće gumb "Uredi člana".</li>
+                    <li>Zaposlenik unosi "Petar" u polje za ime.</li>
+                    <li>Zaposlenik unosi "Krešimir" u polje za prezime.</li>
+                    <li>Zaposlenik pritišće gumb "Odustani"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru "Članovi knjižnice". Na tom zaslonu vidimo tablicu s ne promjenjenim recima.</td>
+        </tr>
+    </tbody>
+</table>
+</table>
+
+<br>
+<br>
+<br>
+
+<table> <!-- Tablica za scenarije 4-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F06_S04</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti funkcioniranje brisanja člana iz baze članova.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik mora prijavljen u sustav kao zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Novi testni slučaj 1 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S04_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Član nije odabran</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik pritišće gumb "Izbriši člana".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom prozoru i u međuvremenu se prikazuje prozor s greškom na kojem piše "Odaberite člana!" </td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 2 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S04_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Brisanje člana koji nije vratio knjige</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik odabire člana "Sebastijan Kralj".</li>
+                    <li>Zaposlenik pritišće gumb "Izbriši člana".</li>
+                    <li>Zaposlenik pritišće gumb "OK" na prozoru upozorenja s porukom "Jeste li sigurni da želite izbrisati člana".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom prozoru. U tablici se i dalje prikazuje ime "Sebastijan Kralj" jer član nije vratio sve knjige. </td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 3 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S04_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješno brisanje člana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik odabire člana "Larisa Kralj".</li>
+                    <li>Zaposlenik pritišće gumb "Izbriši člana".</li>
+                    <li>Zaposlenik pritišće gumb "OK" na prozoru upozorenja s porukom "Jeste li sigurni da želite izbrisati člana".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom prozoru. U tablici se više ne prikazuje član "Larisa Kralj".</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+<table> <!-- Tablica za scenarije 5-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F06_S05</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti funkcioniranje produljenja članstva.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik mora prijavljen u sustav kao zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Novi testni slučaj 1 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S05_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Član nije odabran</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik pritišće gumb "Produljnje članstva".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom prozoru i u međuvremenu se prikazuje prozor s greškom na kojem piše "Odaberite člana!" </td>
+        </tr>
+    </tbody>
+    <thead><!-- Novi testni slučaj 2 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S05_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uspješno produljenje članstva</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik odabire člana "Marin Cindric".</li>
+                    <li>Zaposlenik pritišće gumb "Produljenje članstva".</li>
+                    <li>Zaposlenik pritišće gumb "OK" na prozoru obavijesti s porukom "Članstvo produženo!".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom prozoru. U tablici see prikazuje član "Marin Cindric" sa proomjenjenim datumom članstva koji bi trebao biti današnji datum. </td>
+        </tr>
+    </tbody>
+</table>
 
 ### F07
 
@@ -5992,7 +6759,209 @@
     </tbody>
 </table>
 
+### F06 - Upravljanje članstvom
 
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F06_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Filtriranje korisnika po imenu</td>
+            <td>Magdalena Markovinović</td>
+            <td>Pao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S01_C02</td>
+            <td>Filtriranje korisnika po prezimenu</td>
+            <td>Magdalena Markovinović</td>
+            <td>Pao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>S01_C03</td>
+            <td>Filtriranje korisnika po imenu i prezimenu</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 4 -->
+            <td>S01_C04</td>
+            <td>Filtriranje osobe koje ne postoji</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 5 -->
+            <td>S01_C05</td>
+            <td>Čišćenje filtera nakon pretraživanja</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F06_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Upisani znakovi umjesto brojeva u polje za OIB</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S02_C02</td>
+            <td>Upisan OIB koji već postoji</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>S02_C03</td>
+            <td>Upisano korisničko ime koje već postoji</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 4 -->
+            <td>S02_C04</td>
+            <td>Nisu uneseni podaci u obavezna polja (označena zvjezdicom * )</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 5 -->
+            <td>S02_C05</td>
+            <td>Ispravno upisani svi obavezni podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 6 -->
+            <td>S02_C06</td>
+            <td>Ispravno upisani svi obavezni i neobavezni podaci</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 7 -->
+            <td>S02_C07</td>
+            <td>Odustajanje od spremanja podataka člana</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F06_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C01</td>
+            <td>Uređivanje odabranog člana</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S03_C02</td>
+            <td>Uređivanje ne odabranog člana</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>S03_C03</td>
+            <td>Odustajanje od uređivanja odabranog člana</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F06_S04</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S04_C01</td>
+            <td>Član nije odabran</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S04_C02</td>
+            <td>Brisanje člana koji nije vratio knjige</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>S04_C03</td>
+            <td>Uspješno brisanje člana</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F06_S05</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S05_C01</td>
+            <td>Član nije odabran</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S05_C02</td>
+            <td>Uspješno produljenje članstva</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+### F07 - Pisanje i čitanje obavijesti
 
 ### F08 - Pretraživanje i filtriranje knjiga
 
