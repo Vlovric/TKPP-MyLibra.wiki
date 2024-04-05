@@ -1402,6 +1402,36 @@
     <tbody>
         <tr>
             <td>Opis</td>
+            <td>Korisniku je istekla članarina</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je otvorio aplikaciju i nalazi se na formi za prijavu. Korisnik nije prijavljen na sustav.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik unosi "megi" u polje za unos korisničkog imena</li>
+                    <li>Korisnik unosi "megi123" u polje za unos lozinke.</li>
+                    <li>Korisnik pritišće gumb "Prijava"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za prijavu. U međuvremenu se prikazuje prozor s greškom na kojem piše "Članarina je istekla! Članarinu možete produljiti u svojoj knjižnici."</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 6-->
+        <tr>
+            <th>ID</th>
+            <th>F02_S01_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
             <td>Ispravni korisnički podaci</td>
         </tr>
         <tr>
