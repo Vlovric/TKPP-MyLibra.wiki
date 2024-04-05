@@ -150,7 +150,7 @@
             <td>Sustav otvara prikaz za dodavanje nove knjižnice. Na prikazu su vidljiva sljedeća polja: "ID knjižnice", "Naziv knjižnice", "OIB knjižnice", "Telefonski broj", "Elektronička pošta", Cijena kašnjenja vraćanja po danu", "Adresa knjižnice" i "Trajanje članarine". Obavezna polja su označena sa "*".</td>
         </tr>
     </tbody>
-    <thead><!-- PAO -->
+    <thead><!-- PROŠAO-->
         <tr>
             <th>ID</th>
             <th>F01_S02_C02</th>
@@ -5885,7 +5885,7 @@
             <td>S02_C02</td>
             <td>ID knjižnice nije unesen</td>
             <td>David Matijanić</td>
-            <td>Pao</td>
+            <td>Prošao</td>
         </tr>
         <tr>
             <td>S02_C03</td>
@@ -7458,8 +7458,229 @@
         </tr>
     </thead>
     <tbody>
-        <tr> <!-- Ovavde do idućeg komentara je jedan red koji se copy pastea odavde do idućeg komentara -->
+        <tr>
             <td>#1</td>
+            <td>F01_S01_C01</td>
+            <td>Sustav bi pri prikazu svih knjižnica, ukoliko nema knjižnica, trebao prikazati poruku da nema knjižnica u sustavu. Također, nema imformacije da se knjižnice učitavaju (nema "loadera").</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Sve knjižnice"</li>
+                <li>U bazi podataka ne bi trebalo biti knjižnica</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#2</td>
+            <td>F01_S01_C02</td>
+            <td>Sustav pri učitavanju svih knjižnica (dohvaćanje informacija iz baze) treba prikazati informaciju da se knjižnice učitavaju (nekakav "loader"), no ne prikazuje ništa</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Sve knjižnice"</li>
+                <li>U bazi podataka mora postojati barem jedna knjižnica</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#3</td>
+            <td>F01_S02_C04</td>
+            <td>Sustav bi pri ne unošenju OIB-a kod dodavanja nove knjižnice, ako su ostali potrebni podaci uneseni (ispravan ID, naziv knjižnice, trajanje članarine i cijena kašnjenja po danu) trebao ispisati poruku da nije unesen OIB. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Nova knjižnica"</li>
+                <li>Administrator u polje "ID knjižnice" unosi "111"</li>
+                <li>Administrator u polje "Naziv knjižnice" unosi "Test knjižnica"</li>
+                <li>Administrator u polje "Cijena kašnjenja vraćanja po danu" unosi "5"</li>
+                <li>Administrator u polje "Trajanje članarine" unosi "5"</li>
+                <li>Administrator u polje "OIB knjižnice" ne unosi ništa</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#4</td>
+            <td>F01_S02_C06</td>
+            <td>Sustav bi pri ne unošenju naziva kod dodavanja nove knjižnice, ako su ostali potrebni podaci uneseni (ispravan ID, trajanje članarine, cijena kašnjenja po danu i OIB) trebao ispisati poruku da nije unesen naziv knjižnice. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Nova knjižnica"</li>
+                <li>Administrator u polje "ID knjižnice" unosi "111"</li>
+                <li>Administrator u polje "OIB knjižnice" unosi "11223322112"</li>
+                <li>Administrator u polje "Cijena kašnjenja vraćanja po danu" unosi "5"</li>
+                <li>Administrator u polje "Trajanje članarine" unosi "5"</li>
+                <li>Administrator u polje "Naziv knjižnice" ne unosi ništa</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#5</td>
+            <td>F01_S03_C03</td>
+            <td>Sustav bi pri brisanju imena kod uređivanja već postojeće knjižnice trebao ispisati poruku da ime nije uneseno i ne dopustiti izmjenjivanje podataka o knjižnici. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Sve knjižnice"</li>
+                <li>Administrator odabire knjižnicu 456 - Gradska knjižnica Slatina</li>
+                <li>Administrator odabire opciju "Izmijeni"</li>
+                <li>Administrator briše zapis u polju "Naziv knjižnice"</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#6</td>
+            <td>F01_S03_C04</td>
+            <td>Sustav bi pri brisanju OIB-a kod uređivanja već postojeće knjižnice trebao ispisati poruku da OIB nije unesen i ne dopustiti izmjenjivanje podataka o knjižnici. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Sve knjižnice"</li>
+                <li>Administrator odabire knjižnicu 456 - Gradska knjižnica Slatina</li>
+                <li>Administrator odabire opciju "Izmijeni"</li>
+                <li>Administrator briše zapis u polju "OIB knjižnice"</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#7</td>
+            <td>F01_S04_C02</td>
+            <td>Radi sprječavanja slučajnog brisanja bitnih podataka, sustav bi trebao kod brisanja odabrane knjižnice prvo ispisati poruku upozorenja te pitanje želi li korisnik izbrisati odabranu knjižnicu. Sustav ne ispisuje ništa i odmah briše knjižnicu i vezane podatke.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Sve knjižnice"</li>
+                <li>Administrator odabire knjižnicu 456 - Gradska knjižnica Slatina</li>
+                <li>Administrator odabire opciju "Ukloni"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Visoka</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#8</td>
+            <td>F01_S05_C01</td>
+            <td>Sustav bi kod pregleda svih zaposlenika trebao, ukoliko nema zaposlenika za odabranu knjižnicu, ispisati poruku da nema zaposlenika. Sustav trenutno ne ispisuje ništa.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Svi zaposlenici"</li>
+                <li>U bazi podataka ne smije postojati niti jedan zaposlenik</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#9</td>
+            <td>F01_S06_C04</td>
+            <td>Sustav bi pri ne unošenju korisničkog imena kod dodavanja novog zaposlenika (iako su svi ostali potrebni podaci uneseni) trebao ispisati poruku da korisničko ime nije uneseno. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Novi zaposlenik"</li>
+                <li>Administrator odabire knjižnicu kojoj zaposlenik pripada "123 - Gradska knjižnica i čitaonica Varaždin"</li>
+                <li>Administrator unosi OIB zaposlenika "19191911999"</li>
+                <li>Administrator unosi lozinku zaposlenika "11111"</li>
+                <li>Administrator ne unosi korisničko ime</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#10</td>
+            <td>F01_S06_C06</td>
+            <td>Sustav bi pri ne unošenju lozinke kod dodavanja novog zaposlenika (iako su svi ostali potrebni podaci uneseni) trebao ispisati poruku da lozinka nije unesena. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Novi zaposlenik"</li>
+                <li>Administrator odabire knjižnicu kojoj zaposlenik pripada "123 - Gradska knjižnica i čitaonica Varaždin"</li>
+                <li>Administrator unosi OIB zaposlenika "19191911999"</li>
+                <li>Administrator unosi korisničko ime zaposlenika "nzaposlenik"</li>
+                <li>Administrator ne unosi lozinku</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#11</td>
+            <td>F01_S07_C05</td>
+            <td>Sustav bi kod izmjene postojećeg zaposlenika, ukoliko je korisničko ime izbrisano, trebao ispisati poruku da je korisničko ime obavezno polje. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Svi zaposlenici"</li>
+                <li>Administrator odabire knjižnicu 123 - Gradska knjižnica i čitaonica Varaždin</li>
+                <li>Administrator odabire zaposlenika s ID-om 16 i korisničkim imenom "nzoric21</li>
+                <li>Administrator odabire opciju "Izmijeni"</li>
+                <li>Administrator briše korisničko ime</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#12</td>
+            <td>F01_S07_C06</td>
+            <td>Sustav bi kod izmjene postojećeg zaposlenika, ukoliko je uneseno novo korisničko ime koje već postoji kod drugog zaposlenika, trebao ispisati poruku da se to korisničko ime već koristi. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Svi zaposlenici"</li>
+                <li>Administrator odabire knjižnicu 123 - Gradska knjižnica i čitaonica Varaždin</li>
+                <li>Administrator odabire zaposlenika s ID-om 16 i korisničkim imenom "nzoric21</li>
+                <li>Administrator odabire opciju "Izmijeni"</li>
+                <li>Administrator unosi korisničko ime "pcindric89" (već postoji kod jednog zaposlenika)</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#13</td>
+            <td>F01_S07_C07</td>
+            <td>Sustav bi kod izmjene postojećeg zaposlenika, ukoliko je lozinka izbrisana, trebao ispisati poruku da je lozinka obavezno polje. Umjesto toga, sustav se ruši.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Svi zaposlenici"</li>
+                <li>Administrator odabire knjižnicu 123 - Gradska knjižnica i čitaonica Varaždin</li>
+                <li>Administrator odabire zaposlenika s ID-om 16 i korisničkim imenom "nzoric21</li>
+                <li>Administrator odabire opciju "Izmijeni"</li>
+                <li>Administrator briše lozinku zaposlenika</li>
+                <li>Administrator odabire opciju "Spremi"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Kritična</td>
+            <td>Visok</td>
+        </tr>
+        <tr>
+            <td>#14</td>
+            <td>F01_S08_C02</td>
+            <td>Radi sprječavanja slučajnog brisanja bitnih podataka, sustav bi trebao kod brisanja odabranog zaposlenika prvo ispisati poruku upozorenja te pitanje želi li korisnik stvarno izbrisati odabranog zaposlenika. Sustav ne ispisuje ništa i odmah briše zaposlenika i vezane podatke.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao administrator</li>
+                <li>Administrator na lijevom izborniku odabire opciju "Svi zaposlenici"</li>
+                <li>Administrator odabire knjižnicu 123 - Gradska knjižnica i čitaonica Varaždin</li>
+                <li>Administrator odabire zaposlenika s ID-om 16 i korisničkim imenom "nzoric21</li>
+                <li>Administrator odabire opciju "Ukloni"</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Visoka</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#15</td>
             <td>F02_S01_C01</td>
             <td>Na skočnom prozoru se ne prijavljuje odgoarajuća poruka. Ispisuje se "Unešeni krivi korisnički podaci" umjesto "Unijeli ste krivo korisničko ime!"</td>
             <td>
@@ -7472,7 +7693,34 @@
             <td>Magdalena Markovinović</td>
             <td>Niska</td>
             <td>Nizak</td>
-        </tr> <!-- Od prošlog do odavde se copy pastea -->
+        </tr>
+        <tr>
+            <td>#16</td>
+            <td>F04_S01_C01</td>
+            <td>Kod pregleda posudbi, sustav bi trebao prikazati "loader", ili poruku o učitavanju, dok se podaci o posudbama čitaju iz baze kako bi korisnik znao što se događa. Trenutno, sustav ne prikazuje ništa.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao zaposlenik knjižnice 456 - Gradska knjižnica Slatina</li>
+                <li>Zaposlenik na lijevom izborniku odabire opciju "Posudbe"</li>
+                <li>U bazi mora postojati barem jedna posudba</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#17</td>
+            <td>F04_S01_C02</td>
+            <td>Sustav bi pri nepostojanju posudbi za knjižnicu prijavljenog zaposlenika trebao prikazati informaciju o tome da nema posudbi. U protivnom, korisnik bi mogao misliti da je nešto pošlo po zlu sa učitavanjem posudbi. Umjesto toga, sustav ne ispisuje ništa, nit prikazuje "loader" kod učitavanja posudbi.</td>
+            <td><ol>
+                <li>Korisnik je prijavljen u sustav kao zaposlenik knjižnice 456 - Gradska knjižnica Slatina</li>
+                <li>Zaposlenik na lijevom izborniku odabire opciju "Posudbe"</li>
+                <li>U bazi ne smije postojati niti jedna posudba</li>
+            </ol></td>
+            <td>David Matijanić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <!-- OVDJE IDU F06 ... F12 -->
     </tbody>
 </table>
 
