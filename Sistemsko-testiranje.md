@@ -4472,6 +4472,372 @@
 <br>
 
 
+### F11 - Statistika poslovanja
+
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F11_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik knjižnice pregledati cjelokupnu statistiku poslovanja prema kriteriju "Najposuđenije knjige".</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S01_C01</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Pregled najposuđenijih knjiga</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Postoje zapisi barem jedne posuđene knjige u bazi podataka.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Najposuđenije knjige" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Zaposleniku se pojavljuju detalji najposuđenijih knjiga sortiranih od najviše posuđenih do najmanje.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S01_C02</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Nema posuđenih knjiga u sustavu</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>U sustavu nikada nije posuđena niti jedna knjiga.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Najposuđenije knjige" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se ne prikazuju nikakvi detalji niti jedne knjige.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F11_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik knjižnice pregledati cjelokupnu statistiku poslovanja prema kriteriju "Posudbe po žanrovima".</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S02_C01</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Pregled posudbi po žanrovima</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>U bazi podataka postoje zapisi barem jedne posuđene knjige koja ima definiran žanr.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Posudbe po žanrovima" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se pojavljuje lista žanrova te broj posuđenih knjiga iz pripadajućeg žanra.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S02_C02</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Nema posuđenog žanra</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>U sustavu nikada nije posuđena knjiga koja ima definiran žanr.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Posudbe po žanrovima" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se ne prikazuje niti jedan žanr na formi.</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F11_S03</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik knjižnice pregledati cjelokupnu statistiku poslovanja prema kriteriju "Statistika recenzija".</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S03_C01</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Pregled statistike recenzija</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>U bazi podataka postoje zapisi barem jedne napisane recenzije od strane člana.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Statistika recenzija" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se pojavljuje lista sa svim ocjenama te koliko je svaka ocjena puta upotrebljena od strane članova.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S03_C02</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Nema napisane niti jedne recenzije</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>U sustavu nikada nije napisana niti jedna recenzija od strane člana.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Statistika recenzija" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se ne prikazuje niti jedna recenzija na formi.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F11_S04</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li zaposlenik knjižnice pregledati cjelokupnu statistiku poslovanja prema kriteriju "Prihodi".</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S04_C01</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Pregled statistike prihoda</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>U bazi podataka postoje zapisi o barem jednom članu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Prihodi" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se pojavljuju 2 detalja: Broj registriranih članova te ukupni prihod od članarine.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F11_S04_C02</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Ne postoji član u knjižnici</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>U bazi podataka postoje zapisi o barem jednom članu knjižnice.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
+                    <li>Korisnik odabire opciju "Prihodi" u listi kriterija</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se ne prikazuje niti jedan detalj o prihodima.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
 ### F12 - Čitanje digitaliziranih knjiga
 
 
