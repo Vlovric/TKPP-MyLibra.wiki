@@ -6497,5 +6497,6 @@
             <td>Nizak</td>
         </tr>
     </tbody>
+</table>
 
 ## Zaključak
