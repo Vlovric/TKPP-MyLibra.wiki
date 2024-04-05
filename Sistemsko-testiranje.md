@@ -5483,6 +5483,12 @@
         </tr>
         <tr> <!-- Novi red 5 -->
             <td>S01_C05</td>
+            <td>Korisniku je istekla članarina</td>
+            <td>Magdalena Markovinović</td>
+            <td>Pao</td>
+        </tr>
+        <tr> <!-- Novi red 6 -->
+            <td>S01_C06</td>
             <td>Ispravni korisnički podaci</td>
             <td>Magdalena Markovinović</td>
             <td>Prošao</td>
@@ -6498,34 +6504,6 @@
             <td>Niska</td>
             <td>Nizak</td>
         </tr> <!-- Od prošlog do odavde se copy pastea -->
-        <tr>
-            <td>#2</td>
-            <td>F02_S01_C02</td>
-            <td>Na skočnom prozoru se ne prijavljuje odgoarajuća poruka. Ispisuje se "Unešeni krivi korisnički podaci" umjesto "Unijeli ste krivu lozinku!"</td>
-            <td>
-                <ol>
-                    <li>Uneseno "pcindric89" u polje za unos korisničkog imena</li>
-                    <li>Uneseno "noPass" u polje za unos lozinke.</li>
-                    <li>Pritisnut gumb "Prijava"</li>
-                </ol>
-            </td>
-            <td>Magdalena Markovinović</td>
-            <td>Niska</td>
-            <td>Nizak</td>
-        </tr>
-        <tr>
-            <td>#3</td>
-            <td>F02_S01_C04</td>
-            <td>Na skočnom prozoru se ne prijavljuje odgoarajuća poruka. Ispisuje se "Unešeni krivi korisnički podaci" umjesto "Niste Unijeli sve korisničke podatke!"</td>
-            <td>
-                <ol>
-                    <li>Pritisnut gumb "Prijava"</li>
-                </ol>
-            </td>
-            <td>Magdalena Markovinović</td>
-            <td>Niska</td>
-            <td>Nizak</td>
-        </tr>
     </tbody>
 </table>
 
