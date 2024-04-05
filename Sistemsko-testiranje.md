@@ -4129,6 +4129,196 @@
     </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
 </table>
 
+
+### F010 - Pisanje i pregled recenzija
+
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F10_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjera ispravne objave recenzija od strane članova tako da se napisana recenzija pohrani u bazu podataka i prikaže na popisu svih recenzija</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu člana knjižnice. Korisnik je odabrao knjigu te se nalazi na formi za pregled svih recenzija.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F10_S02_C03</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Korisnik je prethodno već napisao recenziju za odabranu knjigu</td>
+        </tr>
+        <tr>
+            <td>PREDUVJET</td>
+            <td>Korisnik je već napisao recenziju za odabranu knjigu. Korisnik je prethodno posudio knjigu preko sustava.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Aplikacija ne dopušta korisniku da ponovno piše recenziju za istu knjigu. Na ekranu se pojavljuje prozor s greškom "Već si napisao recenziju za ovu knjigu!"</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>F10_S02_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OPIS</td>
+            <td>Ispravno odabrana ocjena i popunjeno polje za komentar</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
+                    <li>Korisnik odabire ocjenu za recenziju</li>
+                    <li>Korisnik upisuje dodatni komentar</li>
+                    <li>Korisnik pritišće gumb "Dodaj"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Recenzija je pohranjena u bazu podataka. Korisniku se prikazuje ekran sa svim recenzijama uključujući njegovu.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>F10_S02_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OPIS</td>
+            <td>Ispravno odabrana ocjena i prazno polje za komentar</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
+                    <li>Korisnik odabire ocjenu za recenziju</li>
+                    <li>Korisnik bez ispunjavanja polja za komentar pritišće gumb "Dodaj"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Recenzija je pohranjena u bazu podataka. Korisniku se prikazuje ekran sa svim recenzijama uključujući njegovu.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>F10_S02_C06</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OPIS</td>
+            <td>Ispravno odabrana ocjena i ispunjeno polje za komentar te odustajanje od pisanja recenzije</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
+                    <li>Korisnik odabire ocjenu za recenziju</li>
+                    <li>Korisnik upisuje komentar u za to predviđeno polje</li>
+                    <li>Korisnik pritišće gumb "Odustani"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>F10_S02_C07</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OPIS</td>
+            <td>Ispravno odabrana ocjena i prazno polje za komentar te odustajanje od pisanja recenzije</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
+                    <li>Korisnik odabire ocjenu za recenziju</li>
+                    <li>Korisnik pritišće gumb "Odustani"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+        </tr>
+    </tbody>
+</table>
+
+
 # Izvještaj o provedenom testiranju
 
 ## Uvod
