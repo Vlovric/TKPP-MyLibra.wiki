@@ -4129,9 +4129,69 @@
     </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
 </table>
 
+<br>
+<br>
+<br>
 
 ### F010 - Pisanje i pregled recenzija
 
+<br>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F10_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjera ispravne objave recenzija od strane članova tako da se napisana recenzija pohrani u bazu podataka i prikaže na popisu svih recenzija</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu člana knjižnice.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F10_S01_C02</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Pregled svih recenzija vezanih uz odabranu knjigu</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je odabrao knjigu te se nalazi na formi za prikaz detalja te knjige.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Recenzije"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se otvara forma sa svim napisanim recenzijama za odabranu knjigu.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
 
 <table>
     <thead>
@@ -4318,6 +4378,12 @@
     </tbody>
 </table>
 
+<br>
+
+
+<br>
+<br>
+<br>
 
 # Izvještaj o provedenom testiranju
 
