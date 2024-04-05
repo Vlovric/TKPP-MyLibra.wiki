@@ -4073,7 +4073,7 @@
     </tbody>
 </table>
 
-### F07
+### F07 - Pisanje i čitanje obavijesti
 
 ### F08 - Pretraživanje i filtriranje knjiga
 
@@ -6962,6 +6962,117 @@
 </table>
 
 ### F07 - Pisanje i čitanje obavijesti
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F07_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Unos nove obavijesti bez unosa teksta</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S01_C02</td>
+            <td>Ispravno unesena obavijest</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>S01_C03</td>
+            <td>Odustajanje od spremanja obavijest</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F07_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Objava nije odabrana</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S02_C02</td>
+            <td>Ispravno izmjenjivanje obavijesti</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>S02_C03</td>
+            <td>Odustajanje od izmjene objave</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F07_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C01</td>
+            <td>Pregledavanje svih obavijesti knjižnice</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        <tr> <!-- Novi red 2 -->
+            <td>S03_C02</td>
+            <td>Pregledavanje pročitanih obavijesti</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 3 -->
+            <td>S03_C03</td>
+            <td>Pregledavanje ne pročitanih obavijesti</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 4 -->
+            <td>S03_C04</td>
+            <td>Pregled detalja ne odabrane obavijesti</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 5 -->
+            <td>S03_C05</td>
+            <td>Pregled detalja ispravno odabrane obavijesti</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+</table>
 
 ### F08 - Pretraživanje i filtriranje knjiga
 
