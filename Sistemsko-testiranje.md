@@ -6399,6 +6399,43 @@
     </tbody>
 </table>
 
+
+### F12 - Čitanje digitaliziranih knjiga
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F12_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Čitanje postojeće knjige u digitalnoj verziji</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Pokušaj čitanja nedigitalizirane knjige</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Pokušaj čitanja digitalizirane knjige bez pristupa internetu</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
 <br>
 <br>
 
