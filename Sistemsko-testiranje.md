@@ -4133,7 +4133,7 @@
 <br>
 <br>
 
-### F010 - Pisanje i pregled recenzija
+### F10 - Pisanje i pregled recenzija
 
 <br>
 <table>
@@ -4166,7 +4166,7 @@
     <tbody>
         <tr>
             <th>ID</th>
-            <th>F10_S01_C02</th>
+            <th>F10_S01_C01</th>
         </tr>
         <tr>
             <td>OPIS</td>
@@ -4223,7 +4223,7 @@
     <tbody>
         <tr>
             <th>ID</th>
-            <th>F10_S02_C03</th>
+            <th>F10_S02_C01</th>
         </tr>
         <tr>
             <td>OPIS</td>
@@ -4251,7 +4251,7 @@
     <thead>
         <tr>
             <th>ID</th>
-            <th>F10_S02_C04</th>
+            <th>F10_S02_C02</th>
         </tr>
     </thead>
     <tbody>
@@ -4284,7 +4284,7 @@
     <thead>
         <tr>
             <th>ID</th>
-            <th>F10_S02_C05</th>
+            <th>F10_S02_C03</th>
         </tr>
     </thead>
     <tbody>
@@ -4316,7 +4316,7 @@
     <thead>
         <tr>
             <th>ID</th>
-            <th>F10_S02_C06</th>
+            <th>F10_S02_C04</th>
         </tr>
     </thead>
     <tbody>
@@ -4349,7 +4349,7 @@
     <thead>
         <tr>
             <th>ID</th>
-            <th>F10_S02_C07</th>
+            <th>F10_S02_C05</th>
         </tr>
     </thead>
     <tbody>
@@ -4380,6 +4380,93 @@
 
 <br>
 
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F10_S03</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti može li korisnik uspješno obrisati recenziju te briše li se recenzija pravilno iz baze podataka i popisa svih recenzija.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima ulogu člana knjižnice. Korisnik je odabrao knjigu te se nalazi na formi za pregled svih recenzija.</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F10_S03_C01</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Brisanje postojeće recenzije</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik je prethodno napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Obriši recenziju"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Recenzija se briše iz baze podataka. Korisniku se prikazuje prozor s porukom "Vaša recenzija je uspješno obrisana".</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F10_S03_C02</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Brisanje nepostojeće recenzije</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Obriši recenziju"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se prikazuje prozor s greškom "Niste napisali recenziju za ovu knjigu!"</td>
+        </tr>
+    </tbody>
+</table>
 
 <br>
 <br>
