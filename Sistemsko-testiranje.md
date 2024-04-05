@@ -4696,7 +4696,7 @@
         </tr>
         <tr>
             <td>OPIS</td>
-            <td>Nema posuđenog žanra</td>
+            <td>Nema posuđenog žanra u sustavu</td>
         </tr>
         <tr>
             <td>PREDUVJETI</td>
@@ -6246,13 +6246,158 @@
         </tr>
         <tr> <!-- Novi red 1 -->
             <td>S02_C06</td>
-            <td>Pretraživanje knjiga.</td>
+            <td>Prazna ocjena recenzije</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C06</td>
+            <td>Korisnik nije podigao knjigu prije pisanja recenzije</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
         </tr>
     </tbody>
 </table>
 
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F10_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C01</td>
+            <td>Brisanje postojeće recenzije</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C02</td>
+            <td>Brisanje nepostojeće recenzije</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+### F11 - Statistika poslovanja
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F11_S01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Pregled najposuđenijih knjiga</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C01</td>
+            <td>Nema posuđenih knjiga u sustavu</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F11_S02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Pregled posudbi po žanrovima</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S02_C01</td>
+            <td>Nema posuđenog žanra u sustavu</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F11_S03</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C01</td>
+            <td>Pregled statistike recenzija</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S03_C01</td>
+            <td>Nema napisane niti jedne recenzije</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">F11_S04</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr> <!-- Novi red 1 -->
+            <td>S04_C01</td>
+            <td>Pregled statistike prihoda</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S04_C01</td>
+            <td>Ne postoji član u knjižnici</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+    </tbody>
+</table>
 
 <br>
 <br>
