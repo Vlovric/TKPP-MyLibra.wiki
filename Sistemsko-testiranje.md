@@ -15,7 +15,7 @@
 2. **Izvršavanje ručni testova** 
 3. **Bilježenje uočenih nedostataka ručnog testiranja**
 4. **Izvršavanje testova nefunkcionalnih zahtjeva**
-5. **Priprema automatiziranjih testova u SpecFlow-u**
+5. **Priprema automatiziranih testova u SpecFlow-u**
 6. **Provedba automatiziranih testova** 
 7. **Bilježenje uočenih nedostataka** 
 
@@ -42,7 +42,7 @@
 ### Metrike
 
 - Gustoća grešaka: Broj grešaka po liniji koda ili funkcionalnoj jedinici.
-- Pokrivenost testovima: Svaka funkcionalnos treba immati minimalno 3 testna slučaja.
+- Pokrivenost testovima: Svaka funkcionalnosT treba imati minimalno 3 testna slučaja.
 - Stopa prolaska/pada testova: tolerira se do 40% palih testova.
 
 ### Izvještavanje
