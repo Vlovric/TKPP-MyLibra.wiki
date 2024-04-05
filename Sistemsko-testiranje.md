@@ -4073,7 +4073,441 @@
     </tbody>
 </table>
 
+<br>
+<br>
+<br>
+
 ### F07 - Pisanje i čitanje obavijesti
+
+<table> <!-- Tablica za scenarije 1-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F07_S01</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti ispravno funkcioniranje pisanja nove obavijesti na strani zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik mora biti prijavljen kao zaposlenik.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!-- Novi testni slučaj 1 -->
+        <tr>
+            <th>ID</th>
+            <th>F07_S01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Unos nove obavijesti bez unosa teksta</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Sve obavijesti". Zaposlenk mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenk pritišće gumb "Nova obavijest".</li>
+                    <li>Otvara se zaslon "Nova obavijest".</li>
+                    <li>Zaposlenk pritišće gumb "Spremi".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na prozoru za sve obavijesti. Na dnu tablice svih obavijesti biti će vidljiva još jedna obavijest bez naslova i opisa.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead> <!--Novi testni slučaj 2-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S01_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravno unesena obavijest</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Sve obavijesti". Zaposlenk mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenk pritišće gumb "Nova obavijest".</li>
+                    <li>Otvara se zaslon "Nova obavijest".</li>
+                    <li>Zaposlenk unosi naslov "Nova obavijest" u polje za naslov obavijesti.</li>
+                    <li>Zaposlenk unosi opis "Opis obavijesti" u polje za opis obavijesti.</li>
+                    <li>Zaposlenk pritišće gumb "Spremi".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija se vraća na prozor "Sve obavijesti". Vidljiva je tablica sa novim retkom tj. novom obavijesti koju smo sada napisali.</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 3-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S01_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odustajanje od spremanja obavijest</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Sve obavijesti". Zaposlenk mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenk pritišće gumb "Nova obavijest".</li>
+                    <li>Otvara se zaslon "Nova obavijest".</li>
+                    <li>Zaposlenk unosi naslov "Nova obavijest" u polje za naslov obavijesti.</li>
+                    <li>Zaposlenk unosi opis "Opis obavijesti" u polje za opis obavijesti.</li>
+                    <li>Zaposlenk pritišće gumb "Odustani".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija se vraća na prozor "Sve obavijesti". Vidljiva je ne promjenjena tablica s obavijestima od prije.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+<table> <!-- Tablica za scenarije 2-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F07_S02</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti ispravno funkcioniranje izmjene obavijesti na strani zaposlenika.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima valjani korisnički račun u sustavu. Korisnik je prijavljen u sustav. Korisnik ima pristup internetu.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead> <!--Novi testni slučaj 1-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Objava nije odabrana</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Sve obavijesti". Zaposlenk mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenk pritišće gumb "Izmjeni".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom zaslonu i u prikazuje se prozor s greškom "Odaberite obavijest!".</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 2-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S02_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Ispravno izmjenjivanje obavijesti</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Sve obavijesti". Zaposlenk mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenk odabire obavijest s naslovom "Novo radno vrijeme knižnice".</li>
+                    <li>Zaposlenk pritišće gumb "Izmjeni".</li>
+                    <li>Otvara se zaslon "Uredi obavijest".</li>
+                    <li>Zaposlenk mjenja naslov u "Izmjena radnog vremena".</li>
+                    <li>Zaposlenk pritišće gumb "Spermi".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija nas vraća na zaslon "Sve obavijesti". U tablici vidimo obavijest s novim naslovom i istim opisom.</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 3-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S02_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Odustajanje od izmjene objave</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Sve obavijesti". Zaposlenk mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenk odabire obavijest s naslovom "Novo radno vrijeme knižnice".</li>
+                    <li>Zaposlenk pritišće gumb "Izmjeni".</li>
+                    <li>Otvara se zaslon "Uredi obavijest".</li>
+                    <li>Zaposlenk mjenja naslov u "Izmjena radnog vremena".</li>
+                    <li>Zaposlenk pritišće gumb "Odustani".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija nas vraća na zaslon "Sve obavijesti". Na zaslonu je vidljiva tablica sa nepromjenjenim podacima o obavijesti.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+<table> <!-- Tablica za scenarije 3-->
+    <thead>
+        <tr>
+            <th colspan="2">SCENARIJ</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>F07_S03</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Provjeriti ispravno funkcioniranje čitanja obavijesti na strani člana knjižnice.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik biti prijavljen kao član knjižnice i imati funkcionalnu članarinu tj. članarina ne smije isteći.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead> <!--Novi testni slučaj 1-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S03_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Pregledavanje svih obavijesti knjižnice</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Član mora biti prijavljen u sustav i imati otvoren panel s navigacijom.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Član pritišće gumb na navigaciji nazvan "Obavijesti".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija otvara prozor "Sve obavijesti". Na prozoru je prikazana tablica sa svim obavijestima knjižnice.</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 2-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S03_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Pregledavanje pročitanih obavijesti</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Član mora imati otvorenu kontrolu "Sve obavijesti". Član mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Član pritišće gumb "Pročitane".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Na zaslonu se mjenjaju redovi tablice tako da se samo prikazuju oni koji su pročitani.</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 3-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S03_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Pregledavanje nepročitanih obavijesti</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Član mora imati otvorenu kontrolu "Sve obavijesti". Član mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Član pritišće gumb "Nepročitane".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Na zaslonu se mjenjaju redovi tablice tako da se samo prikazuju oni koji su nepročitani.</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 4-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S03_C04</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Pregled detalja ne odabrane obavijesti</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Član mora imati otvorenu kontrolu "Sve obavijesti". Član mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Član pritišće gumb "Detalji".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom zaslonu i prikazuje nam prozor s greškom "Odaberite obavijest!"</td>
+        </tr>
+    </tbody>
+    <thead> <!--Novi testni slučaj 5-->
+        <tr>
+            <th>ID</th>
+            <th>F07_S03_C05</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Pregled detalja ispravno odabrane obavijesti</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Član mora imati otvorenu kontrolu "Sve obavijesti". Član mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Član odabire obavijest s naslovom "Ljetno Citanje: Upustite se u Knjižnicnu Avanturu!".</li>
+                    <li>Član pritišće gumb "Detalji" koji otvara zaslon detalja obavijesti.</li>
+                    <li>Član pritišće gumb "Natrag".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija nakon odabira i pritiska gumba detalji prikazuje točne informavije obavijesti s odabranim naslovom. Nakon pritiska gumba natrag, vraćamo se na zaslon "Sve obavijesti".</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
 
 ### F08 - Pretraživanje i filtriranje knjiga
 
