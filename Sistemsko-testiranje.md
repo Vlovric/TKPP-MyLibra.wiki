@@ -34,8 +34,8 @@ U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra
 - **Čitanje digitaliziranih knjiga** - Knjižnica nudi članovima mogućnost čitanja određenih digitalnih knjiga unutar aplikacije.
 ---
 
-Dijelovi sustava koji neće biti pokriveni testovima sastoje se od vanjskih komponenata sustava kao što su QR Code Reader te In-App Web Browser za pregled digitaliziranih knjiga.
-Aplikacija će biti testirana u različitim vremenskim periodima gdje će biti izvršene simulacije nekih vremenskih rokova kao što su istek rezervacije knjige te istek članarine korisnika i rok za vraćanje posuđene knjige u knjižnicu. 
+Dijelovi sustava koji neće biti pokriveni testovima sastoje se od vanjskih komponenata sustava kao što su QR Code Reader te In-App Web Browser za pregled digitaliziranih knjiga. <br>
+Aplikacija će biti testirana u različitim vremenskim periodima gdje će biti izvršene simulacije nekih vremenskih rokova kao što su istek rezervacije knjige te istek članarine korisnika i rok za vraćanje posuđene knjige u knjižnicu. <br>
 Prilikom testiranja aplikacije generirat će se različiti testni podaci koji će obuhvatiti različite scenarije korištenja aplikacije, uključujući podatke o knjigama, članovima knjižnice te podatke o posudbama i rezervacijama. Testirat će se različite kategorije knjiga, članovi s različitim profilima te različiti slučajevi kao što su prekoračenje vremenskog roka za vraćanje knjiga ili korisnika kojemu je isteklo članstvo. Podaci će sadržavati primjere stvarnih scenarija koje korisnici mogu iskusiti tijekom korištenja aplikacije, čime ćemo osigurati potpunu pokrivenost funkcionalnosti te se uvjeriti da je aplikacija spremna klijentu na korištenje.
 
 
