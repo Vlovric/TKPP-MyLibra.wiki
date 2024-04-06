@@ -3,6 +3,33 @@
 ## Uvod
 ### Svrha
 ### Opseg
+
+- **Administriranje sustava** - Administratori mogu dodavati knjižnice i zaposlenike knjižnica u sustav te ažurirati zaposlenike u slučaju zapošljenja ili odlaska zaposlenika.
+---
+- **Prijava i odjava** - Svi korisnici imaju mogućnost prijave u aplikaciju sa svojim podatcima za prijavu kao i mogućnost odjave iz aplikacije.
+---
+- **Upravljanje katalogom knjiga (zaposlenik)** - Zaposlenici knjižnice imaju mogućnost dodavanja novih knjiga na zalihe, pregledavanja postojećeg kataloga knjiga i micanja knjiga iz kataloga knjižnice što ih arhivira te mogućnost pregleda arhiviranih knjiga.
+---
+- **Posudba knjiga (zaposlenik)** - Zaposlenik knjižnice vidi rezervaciju člana knjižnice ako ju je član postavio. Kada član dođe podići knjigu, zaposlenik unosi posudbu u aplikaciju. Zaposlenik ima pregled svih posudbi i njihovih informacija. Član ima pregled svoje posudbe i informacija vezanih uz nju.
+---
+- **Vraćanje knjiga** - Nakon vraćanja knjige od strane člana, zaposlenik evidentira vraćanje i eventualno rješava kašnjenje vraćanja knjige.
+---
+- **Upravljanje članstvom (zaposlenik)** - Zaposlenik knjižnice može upisati novog člana u knjižnicu te izdaje novom članu člansku iskaznicu. Postojeći članovi mogu produžiti ili prekinuti članstvo. U slučaju upisa novog člana ili produžavanja članstva zaposlenik članu izdaje račun.
+---
+- **Pisanje i čitanje obavijesti** - Na početnoj stranici će se nalaziti panel s obavijestima (eng. News feed) za članove.
+---
+- **Pretraživanje i filtriranje knjiga (član)** - Članovi knjižnice mogu pretraživati knjige i filtrirati ih po raznim kriterijima. Zatim će moći pregledati informacije o knjizi i spremiti ju u svoj popis "Želim pročitati".
+---
+- **Rezervacija knjiga (član)** - Član može rezervirati knjigu ukoliko nije trenutno dostupna te dobiva obavijest kada se pojavi na zalihi ako je prvi na listi rezervacije. 
+---
+- **Pisanje i pregled recenzija (član, zaposlenik)** - Član knjižnice nakon vraćanja knjige sa posudbe može ostaviti recenziju koja se sastoji od ocjene (1-5) i opcionalnog komentara. Recenzija je vidljiva svim ostalim zaposlenicima i članovima knjižnice. 
+---
+- **Statistika poslovanja (zaposlenik)** - Zaposlenik knjižnice može pregledati statistike poslovanja po raznim kriterijima i pogledima.
+---
+- **Čitanje digitaliziranih knjiga** - Knjižnica nudi članovima mogućnost čitanja određenih digitalnih knjiga unutar aplikacije.
+---
+
+
 ### Dionici
 
 # Pristup
