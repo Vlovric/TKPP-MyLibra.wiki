@@ -7,7 +7,7 @@ Ovaj dokument predstavlja plan testiranja za aplikaciju ELibra i dizajniran je s
 
 ### Opseg
 
-U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra, fokusirajući se na funkcionalnosti i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja. U okviru testiranja aplikacije bit će obuhvaćene sljedeće funkcionalnosti:
+U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra, fokusirajući se na funkcionalnosti i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja. U okviru testiranja aplikacije bit će obuhvaćene sljedeće funkcionalnosti: <br>
 <br>
 - **Administriranje sustava** - Administratori mogu dodavati knjižnice i zaposlenike knjižnica u sustav te ažurirati zaposlenike u slučaju zapošljenja ili odlaska zaposlenika.
 ---
