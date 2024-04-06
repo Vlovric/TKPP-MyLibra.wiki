@@ -6349,6 +6349,50 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 # Izvještaj o provedenom testiranju
 
 ## Uvod
+
+### Period provedbe
+
+Period provedbe sistemskog testiranja je od 26.3.2024. do 7.4.2024. uključujući te datume.
+
+### Uključene osobe
+
+Uključene osobe u sistemsko testiranje su: David Matijanić, Magdalena Markovinović, Domagoj Hegedušić i Viktor Lovrić.
+
+### Referenca na dokument plana testiranja na temelju kojeg se testiranje provodilo
+
+Dokument plana testiranja se nalazi [ovdje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Sistemsko-testiranje#plan-testiranja).
+
+### Opis tijeka testiranja
+
+<ol>
+    <li>Priprema za testiranje</li>
+        <ul>
+            <li>Grupno analiziranje zadatka i pripremanje predložaka tablica kako bi standardizirali dokumentaciju.</li>
+            <li>Postavljanje strukture dokumentacije i određivanje vremenskih rokova aktivnosti.</li>
+        </ul>
+    <li>Pisanje testnih slučajeva</li>
+        <ul>
+            <li>Individualno pisanje testnih slučajeva i njihovo stavljanje u dokumentaciju plana testiranja.</li>
+        </ul>
+    <li>Provedba testnih slučajeva i bilježenje rezultata</li>
+        <ul>
+            <li>Individualno provođenje testnih slučajeva i njihovo stavljanje u dokumentaciju izvještaja o provedenom testiranju.</li>
+        </ul>
+    <li>Analiza sistemskog testiranja</li>
+        <ul>
+            <li>Grupna analiza provedenih palih testnih slučajeva.</li>
+        </ul>
+    <li>Dovršavanje dokumentacije</li>
+        <ul>
+            <li>Grupni pregled napravljene dokumentacije sistemskog planiranja i popravljanje grešaka u formatiranju.</li>
+        </ul>
+</ol>
+
+### Obrazloženje eventualnih odstupanja od plana
+
+Nije bilo odstupanja od plana.
+
+
 ## Rezultati testiranja
 
 ### F01
