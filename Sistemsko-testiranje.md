@@ -1,4 +1,4 @@
-## Plan testiranja
+# Plan testiranja
 
 ## Uvod
 ### Svrha
