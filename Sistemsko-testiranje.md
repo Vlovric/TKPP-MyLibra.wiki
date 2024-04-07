@@ -8447,3 +8447,5 @@ Nije bilo odstupanja od plana.
 </table>
 
 ## Zaključak
+
+S obzirom na kriterije uspjeha navedene u planu, softver je pao na testiranju. Softver je prošao kriterije da može imati najviše 40% palih testova jer je postotak palih testova 11.2% tj. 20 od 178 testova i prošao je kriterij da svaka funkcionalnost ima minimalno 10 testnih scenarija sa iznimkom F12 funkcionalnosti koja većim dijelom koristi biblioteku treće strane koju mi ne testiramo te s toga ima manji broj testova. Softver nije prošao kriterij da svi kritični testovi moraju proći te s toga nije prošao po našim kriterijima uspjeha. U zaključku, proveli smo ekstenzivno testiranje i prepoznali greške i previde u aplikaciji, no njihovo ispravljanje neće zahtjevati veću promjenu aplikacije ili koda.
