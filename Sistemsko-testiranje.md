@@ -8463,7 +8463,7 @@ Nije bilo odstupanja od plana.
         <tr>
             <td>#20</td>
             <td>F12_S01_C04</td>
-            <td>Ukoliko je link online knjige nevažeći, umjesto da se ispiše poruka "Link knjige je nevažeći", program se ruši.</td>
+            <td>Ukoliko je link online knjige nevažeći, umjesto da se ispiše poruka "Link knjige je nevažeći", aplikacija se ruši.</td>
             <td>
                 <ol>
                     <li>Odabrana knjiga koja ima grešku u poveznici na online verziju.</li>
