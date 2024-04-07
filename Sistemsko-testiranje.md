@@ -6339,6 +6339,39 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
     </tbody>
 </table>
+<table>
+    <thead>
+        <tr>
+            <th colspan="2"></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>ID</th>
+            <th>F12_S01_C04</th>
+        </tr>
+        <tr>
+            <td>OPIS</td>
+            <td>Knjiga ima nevažeću poveznicu</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI</td>
+            <td>Korisnik ima pristup internetu. Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige s nevažećim linkom.</td>
+        </tr>
+        <tr>
+            <td>KORACI</td>
+            <td>
+                <ol>
+                    <li>Korisnik pritišće gumb "Digitalna verzija"</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>OČEKIVANI REZULTAT</td>
+            <td>Korisniku se prikazuje greška s porukom "Knjiga ima nevažeću poveznicu".</td>
+        </tr>
+    </tbody>
+</table>
 
 <br>
 <br>
@@ -8108,6 +8141,12 @@ Nije bilo odstupanja od plana.
             <td>Pokušaj čitanja digitalizirane knjige bez pristupa internetu</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
+        </tr>
+<tr> <!-- Novi red 1 -->
+            <td>S01_C04</td>
+            <td>Knjiga ima nevažeću poveznicu</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Pao</td>
         </tr>
     </tbody>
 </table>
