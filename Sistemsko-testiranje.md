@@ -8466,8 +8466,8 @@ Nije bilo odstupanja od plana.
             <td>Ukoliko je link online knjige nevažeći, umjesto da se ispiše poruka "Link knjige je nevažeći", program se ruši.</td>
             <td>
                 <ol>
-                    <li>1. Odabrana knjiga koja ima grešku u poveznici na online verziju.</li>
-                    <li>2. Pritisnut gumb "Otvori digitalnu verziju"</li>
+                    <li>Odabrana knjiga koja ima grešku u poveznici na online verziju.</li>
+                    <li>Pritisnut gumb "Otvori digitalnu verziju"</li>
                 </ol>
             </td>
             <td>Domagoj Hegedušić</td>
