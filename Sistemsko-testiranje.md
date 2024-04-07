@@ -8460,6 +8460,20 @@ Nije bilo odstupanja od plana.
             <td>Srednja</td>
             <td>Visoki</td>
         </tr>
+        <tr>
+            <td>#20</td>
+            <td>F12_S01_C04</td>
+            <td>Ukoliko je link online knjige nevažeći, umjesto da se ispiše poruka "Link knjige je nevažeći", program se ruši.</td>
+            <td>
+                <ol>
+                    <li>1. Odabrana knjiga koja ima grešku u poveznici na online verziju.</li>
+                    <li>2. Pritisnut gumb "Otvori digitalnu verziju"</li>
+                </ol>
+            </td>
+            <td>Domagoj Hegedušić</td>
+            <td>Kritična</td>
+            <td>Visoki</td>
+        </tr>
         <!-- OVDJE IDU F06 ... F12 -->
     </tbody>
 </table>
