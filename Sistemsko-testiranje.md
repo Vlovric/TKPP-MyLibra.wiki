@@ -59,10 +59,10 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 ### Raspored testiranja
 
- - **Datum početka:** 25.4.2024.
- -  **Datum završetka:** 16.4.2023.
+ - **Datum početka:** 26.3.2024.
+ -  **Datum završetka:** 7.4.2024.
  - **Kontrolne točke:** Redoviti pregledi napretka testiranja na tjednoj bazi, s kontrolnim točkama za evaluaciju rezultata i prilagodbe strategije testiranja prema potrebi. Tjedni sastanci i dogovor oko pisanja dokumentacije.
- - **Rokovi:** Testiranje će biti završeno do 16.4.2023.
+ - **Rokovi:** Testiranje će biti završeno do 7.4.2024.
 
 ### Testno okruženje
 
@@ -80,7 +80,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 ### Metrike
 
 - Gustoća grešaka: Broj grešaka po liniji koda ili funkcionalnoj jedinici.
-- Pokrivenost testovima: Svaka funkcionalnosT treba imati minimalno 3 testna slučaja.
+- Pokrivenost testovima: Svaka funkcionalnost treba imati minimalno 10 testnih slučajeva.
 - Stopa prolaska/pada testova: tolerira se do 40% palih testova.
 
 ### Izvještavanje
@@ -97,13 +97,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 ### Kriteriji uspjeha
 
 - Svi kritični testovi moraju proći bez grešaka.
-- Postotak prolaska nekritičnih testova mora biti veći od 40%.
+- Postotak prolaska nekritičnih testova mora biti veći od 60%.
 - Broj novootkrivenih grešaka mora se smanjivati tijekom vremena.
 
 ## Testovi
 
 
-### F01
+### F01 - Administriranje sustava
 
 <table>
     <thead>
@@ -1598,8 +1598,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 </table>
 
 <br>
-<br>
-<br>
 
 ### F03 - Upravljanje katalogom knjiga
 
@@ -2680,7 +2678,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <br>
 <br>
 
-### F04
+### F04 - Posudba knjiga
 
 <table>
     <thead>
@@ -3116,7 +3114,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 
 
-### F05
+### F05 - Vraćanje knjige
 
 <table>
     <thead>
@@ -6395,7 +6393,7 @@ Nije bilo odstupanja od plana.
 
 ## Rezultati testiranja
 
-### F01
+### F01 - Administriranje sustava
 
 <table>
     <thead>
@@ -6771,7 +6769,7 @@ Nije bilo odstupanja od plana.
     </tbody>
 </table>
 
-### F02
+### F02 - Prijava i odjava
 
 <!-- Tablica za rezultat testiranja za 1 TESTNI SLUČAJ - ponoviti za svaki F i svaki S -->
 <table>
@@ -7106,7 +7104,7 @@ Nije bilo odstupanja od plana.
     </tbody>
 </table>
 
-### F04
+### F04 - Posudba knjiga
 
 <table>
     <thead>
@@ -7250,7 +7248,7 @@ Nije bilo odstupanja od plana.
     </tbody>
 </table>
 
-### F05
+### F05 - Vraćanje knjige
 
 <table>
     <thead>
@@ -7929,7 +7927,7 @@ Nije bilo odstupanja od plana.
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S02_C06</td>
+            <td>S02_C07</td>
             <td>Korisnik nije podigao knjigu prije pisanja recenzije</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
@@ -7987,7 +7985,7 @@ Nije bilo odstupanja od plana.
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S01_C01</td>
+            <td>S01_C02</td>
             <td>Nema posuđenih knjiga u sustavu</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
@@ -8014,7 +8012,7 @@ Nije bilo odstupanja od plana.
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S02_C01</td>
+            <td>S02_C02</td>
             <td>Nema posuđenog žanra u sustavu</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
@@ -8042,7 +8040,7 @@ Nije bilo odstupanja od plana.
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S03_C01</td>
+            <td>S03_C02</td>
             <td>Nema napisane niti jedne recenzije</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
@@ -8069,7 +8067,7 @@ Nije bilo odstupanja od plana.
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S04_C01</td>
+            <td>S04_C02</td>
             <td>Ne postoji član u knjižnici</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
@@ -8100,13 +8098,13 @@ Nije bilo odstupanja od plana.
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S01_C01</td>
+            <td>S01_C02</td>
             <td>Pokušaj čitanja nedigitalizirane knjige</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S01_C01</td>
+            <td>S01_C03</td>
             <td>Pokušaj čitanja digitalizirane knjige bez pristupa internetu</td>
             <td>Domagoj Hegedušić</td>
             <td>Prošao</td>
