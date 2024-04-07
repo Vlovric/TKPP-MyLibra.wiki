@@ -8432,7 +8432,7 @@ Nije bilo odstupanja od plana.
             <td>Srednji</td>
         </tr>
 <tr>
-            <td>#1</td>
+            <td>#18</td>
             <td>F06_S01_C01</td>
             <td>Umjesto da se prikaže ispravan član s tim imenom nakon pritiska gumba filtiriaj ,prikazuje se drugačiji</td>
             <td>
@@ -8447,7 +8447,7 @@ Nije bilo odstupanja od plana.
         </tr>
         <tbody>
         <tr>
-            <td>#2</td>
+            <td>#19</td>
             <td>F06_S01_C02</td>
             <td>Umjesto da se prikaže ispravan član s tim prezimenom nakon pritiska gumba filtiriaj ,prikazuje se drugačiji</td>
             <td>
