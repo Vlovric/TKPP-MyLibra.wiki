@@ -102,13 +102,14 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 ## Testovi
 
+<div align="center">
 
 ### F01 - Administriranje sustava
 
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -186,7 +187,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -384,7 +385,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -630,7 +631,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 4</th>
         </tr>
     </thead>
     <tbody>
@@ -732,7 +733,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 5</th>
         </tr>
     </thead>
     <tbody>
@@ -810,7 +811,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 6</th>
         </tr>
     </thead>
     <tbody>
@@ -1008,7 +1009,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 7</th>
         </tr>
     </thead>
     <tbody>
@@ -1230,7 +1231,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 8</th>
         </tr>
     </thead>
     <tbody>
@@ -1328,6 +1329,9 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
     </tbody>
 </table>
+
+<br>
+<br>
 
 ### F02 - Prijava i odjava
 
@@ -1540,10 +1544,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
-
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
@@ -1597,15 +1597,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-
 ### F03 - Upravljanje katalogom knjiga
 
 
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -2218,16 +2216,10 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
 </table>
 
-<br>
-<br>
-<br>
-
-
-
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -2431,16 +2423,10 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 </table>
 
 
-<br>
-<br>
-<br>
-
-
-
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -2582,16 +2568,12 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 </table>
 
 
-<br>
-<br>
-<br>
-
 
 
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 4</th>
         </tr>
     </thead>
     <tbody>
@@ -2676,14 +2658,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
 
 ### F04 - Posudba knjiga
 
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -2761,7 +2742,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -2815,7 +2796,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -3037,7 +3018,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 4</th>
         </tr>
     </thead>
     <tbody>
@@ -3112,14 +3093,15 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-
+<br>
+<br>
 
 ### F05 - Vraćanje knjige
 
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -3392,7 +3374,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table> <!-- Tablica za scenarije 1-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -3565,14 +3547,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
 
 <table> <!-- Tablica za scenarije 2-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -3817,14 +3796,10 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
-
 <table> <!-- Tablica za scenarije 3-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -3943,14 +3918,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 </table>
 </table>
 
-<br>
-<br>
-<br>
 
 <table> <!-- Tablica za scenarije 4-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 4</th>
         </tr>
     </thead>
     <tbody>
@@ -4064,14 +4036,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
 
 <table> <!-- Tablica za scenarije 5-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 5</th>
         </tr>
     </thead>
     <tbody>
@@ -4158,14 +4127,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
 
 ### F07 - Pisanje i čitanje obavijesti
 
 <table> <!-- Tablica za scenarije 1-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -4286,14 +4254,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
 
 <table> <!-- Tablica za scenarije 2-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -4412,14 +4377,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
 
 <table> <!-- Tablica za scenarije 3-->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -4590,14 +4552,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
 
 ### F08 - Pretraživanje i filtriranje knjiga
 
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -4802,7 +4763,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -4822,6 +4783,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 </table>
 
 <table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
         <tr>
             <th>ID</th>
@@ -4915,7 +4881,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -4935,6 +4901,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 </table>
 
 <table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
         <tr>
             <th>ID</th>
@@ -5084,14 +5055,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
 
 ### F09 - Rezervacija knjiga
 
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -5112,6 +5082,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 
 <table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
         <tr>
             <th>ID</th>
@@ -5445,15 +5420,14 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
 
 ### F10 - Pisanje i pregled recenzija
 
-<br>
+
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -5505,12 +5479,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
+
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -5754,12 +5727,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
+
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -5846,8 +5818,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
-
 
 ### F11 - Statistika poslovanja
 
@@ -5855,7 +5825,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -5944,7 +5914,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 2</th>
         </tr>
     </thead>
     <tbody>
@@ -6035,7 +6005,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 3</th>
         </tr>
     </thead>
     <tbody>
@@ -6124,7 +6094,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 4</th>
         </tr>
     </thead>
     <tbody>
@@ -6213,7 +6183,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
 
 ### F12 - Čitanje digitaliziranih knjiga
 
@@ -6221,7 +6190,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 <table>
     <thead>
         <tr>
-            <th colspan="2">SCENARIJ</th>
+            <th colspan="2">SCENARIJ 1</th>
         </tr>
     </thead>
     <tbody>
@@ -6373,9 +6342,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
+</div>
 
 # Izvještaj o provedenom testiranju
 
@@ -6425,6 +6392,8 @@ Nije bilo odstupanja od plana.
 
 
 ## Rezultati testiranja
+
+<div align="center">
 
 ### F01 - Administriranje sustava
 
@@ -8151,8 +8120,7 @@ Nije bilo odstupanja od plana.
     </tbody>
 </table>
 
-<br>
-<br>
+</div>
 
 ## Pronađeni nedostaci
 
