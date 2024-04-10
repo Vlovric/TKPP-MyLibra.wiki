@@ -5518,7 +5518,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJET</td>
-            <td>Korisnik je već napisao recenziju za odabranu knjigu. Korisnik je prethodno posudio knjigu preko sustava.</td>
+            <td>Korisnik je već napisao recenziju za odabranu knjigu.</td>
         </tr>
         <tr>
             <td>KORACI</td>
