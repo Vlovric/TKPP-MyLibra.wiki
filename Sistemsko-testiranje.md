@@ -3495,7 +3495,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>c</td>
+            <td>Filtriranje krorisnik akoji ne postoji</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
