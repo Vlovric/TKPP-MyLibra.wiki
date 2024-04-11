@@ -6545,7 +6545,7 @@ Nije bilo odstupanja od plana.
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S03_C08</td>
+            <td>S03_C09</td>
             <td>Uspješna izmjena</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
