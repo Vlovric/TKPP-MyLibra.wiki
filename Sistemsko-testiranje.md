@@ -4123,6 +4123,35 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
             <td>Aplikacija ostaje na istom prozoru. U tablici see prikazuje član "Marin Cindric" sa proomjenjenim datumom članstva koji bi trebao biti današnji datum. </td>
         </tr>
     </tbody>
+<thead><!-- Novi testni slučaj 3 -->
+        <tr>
+            <th>ID</th>
+            <th>F06_S05_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Članu nije isteklo članstvo</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Zaposlenik mora imati otvorenu kontrolu "Članovi knjižnice". Korinsnik mora imati pristup internetu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik odabire člana "Sebastijan Kralj".</li>
+                    <li>Zaposlenik pritišće gumb "Produljenje članstva".</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Aplikacija ostaje na istom prozoru i u međuvremenu se prikazuje prozor s greškom na kojem piše "Članstvo još nije isteklo!" </td>
+        </tr>
+    </tbody>
 </table>
 
 <br>
