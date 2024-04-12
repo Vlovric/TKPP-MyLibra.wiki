@@ -4301,7 +4301,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Korisnik ima valjani korisnički račun u sustavu. Korisnik je prijavljen u sustav. Korisnik ima pristup internetu.</td>
+            <td>Korisnik mora biti prijavljen kao zaposlenik.</td>
         </tr>
     </tbody>
 </table>
