@@ -6509,6 +6509,9 @@ Nije bilo odstupanja od plana.
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
+        <tr>
+            <td colspan="4">F01_S02_C01 nije automatski testiran</td>
+        </tr>
     </tbody>
 </table>
 
@@ -6578,6 +6581,9 @@ Nije bilo odstupanja od plana.
             <td>Uspješna izmjena</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">F01_S03_C01 i F01_S03_C02 nisu automatski testirani</td>
         </tr>
     </tbody>
 </table>
@@ -6762,6 +6768,9 @@ Nije bilo odstupanja od plana.
             <td>Uspješna izmjena zaposlenika</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">F01_S07_C01 i F01_S07_C02 nisu automatski testirani</td>
         </tr>
     </tbody>
 </table>
@@ -7275,6 +7284,9 @@ Nije bilo odstupanja od plana.
             <td>Posudba ne mijenja status</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Ovaj scenarij nije automatski testiran jer ovisi o datumu izvršavanja</td>
         </tr>
     </tbody>
 </table>
@@ -8471,7 +8483,6 @@ Nije bilo odstupanja od plana.
             <td>Kritična</td>
             <td>Visoki</td>
         </tr>
-        <!-- OVDJE IDU F06 ... F12 -->
     </tbody>
 </table>
 
