@@ -7307,58 +7307,61 @@ Nije bilo odstupanja od plana.
     </thead>
     <tbody>
         <tr>
-            <td>S05_C01</td>
+            <td>S01_C01</td>
             <td>Vraćanje posudbe odabirom</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C02</td>
+            <td>S01_C02</td>
             <td>Vraćanje posudbe koja kasni odabirom</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C03</td>
+            <td>S01_C03</td>
             <td>Vraćanje posudbe unosom barkoda - nije unesen barkod knjige</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C04</td>
+            <td>S01_C04</td>
             <td>Vraćanje posudbe unosom barkoda - nije unesen barkod člana</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C05</td>
+            <td>S01_C05</td>
             <td>Vraćanje posudbe unosom barkoda - barkod člana koji ne postoji</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C06</td>
+            <td>S01_C06</td>
             <td>Vraćanje posudbe unosom barkoda - barkod knjige koji ne postoji</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C07</td>
+            <td>S01_C07</td>
             <td>Vraćanje posudbe unosom barkoda - posudba ne postoji</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C08</td>
+            <td>S01_C08</td>
             <td>Vraćanje posudbe unosom barkoda - posudba je na čekanju ili je prethodna</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
         </tr>
         <tr>
-            <td>S05_C09</td>
+            <td>S01_C09</td>
             <td>Vraćanje posudbe unosom barkoda</td>
             <td>David Matijanić</td>
             <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Scenarij F05_S01_C02 nije automatski testiran jer ovisi o konkretnoj promjeni datuma</td>
         </tr>
     </tbody>
 </table>
