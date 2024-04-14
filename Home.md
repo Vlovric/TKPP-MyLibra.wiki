@@ -1,1 +1,2 @@
-Welcome to the tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin wiki!
+### Poveznica na instalacijsku datoteku za aplikaciju MyLibra:
+https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/MyLibraSetup.msi
