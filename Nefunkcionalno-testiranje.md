@@ -17,83 +17,180 @@
 
 ## Testovi
 
-### Naslov nefunkcionalnog zahtjeva
 
-<!-- Cijeli ovaj dokument predstavlja JEDAN NFZ - kod nefunkcionalnih je to kao jedan scenarij -->
-<table> <!-- Tablica za scenarije -->
-    <thead>
-        <tr>
-            <th colspan="2">SCENARIJ</th>
-        </tr>
-    </thead>
+
+### NF03 - Performanse softvera
+
+<table>
     <tbody>
         <tr>
             <td>NASLOV</td>
-            <td>NF01_S01</td>
+            <td>NF03 - Performanse softvera</td>
         </tr>
         <tr>
             <td>SVRHA</td>
-            <td>Testirati radi li ovo kako treba.</td>
+            <td>Svrha ovog testa je utvrditi ponaša li se softver u skladu sa očekivanjima i zahtjevima u pogledu performansi, točnije praćena je brzina izvođenja određenih aktivnosti i zauzimanje memorije.</td>
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Npr. da postoji račun u sustavu</td>
+            <td><ul><li>Sustav ispunjava sve preduvjete za izvođenje softvera.</li><li>Softver je instaliran na računalo.</li></ul></td>
         </tr>
     </tbody>
 </table>
 
-<table> <!-- Tablica za testne slučajeve scenarija iznad -->
+<table>
     <thead>
         <tr>
             <th colspan="2">Testni slučajevi</th>
         </tr>
     </thead>
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
-        <tr>
-            <th>ID</th>
-            <th>NF01_S01_C01</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Opis</td>
-            <td>Opis slučaja</td>
-        </tr>
-        <tr>
-            <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
-        </tr>
-        <tr>
-            <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
-        </tr>
-        <tr>
-            <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
-        </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
     <thead>
         <tr>
             <th>ID</th>
-            <th>NF01_S01_C01</th>
+            <th>NF03_C01</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Opis slučaja</td>
+            <td>Vrijeme pokretanja aplikacije</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Preduvjeti za ovaj slučaj</td>
+            <td>
+                Na sustavu nisu upaljene druge aplikacije.
+            </td>
         </tr>
         <tr>
             <td>Koraci</td>
-            <td>Koraci za izvršiti numerirani</td>
+            <td>
+                <ol>
+                    <li>
+                        Započeti otvaranje aplikacije duplim klikom.
+                    </li>
+                    <li>
+                        Pokrenuti štopericu čim proces započne.
+                    </li>
+                    <li>
+                        Čekati da se aplikacija upali.
+                    </li>
+                    <li>
+                        Čim se otvori prvi zaslon (prijava), zaustaviti štopericu i uzeti vrijeme.
+                    </li>
+                    <li>
+                        Zatvoriti aplikaciju.
+                    </li>
+                    <li>
+                        Ponoviti postupak 1. - 5. pet puta.
+                    </li>
+                    <li>
+                        Izračunati prosječno vrijeme.
+                    </li>
+                </ol>
+            </td>
         </tr>
         <tr>
             <td>Očekivani rezultat</td>
-            <td>Očekivan rezultat izvršavanja tih koraka</td>
+            <td>Paljenje aplikacije neće trajati duže od 1 sekunde.</td>
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF03_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Vrijeme učitavanja svih knjižnica</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Na sustavu nisu upaljene druge aplikacije. U sustavu postoje administratori i knjižnice.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                        Otvoriti aplikaciju.
+                    </li>
+                    <li>
+                        Prijaviti se u sustav kao administrator.
+                    </li>
+                    <li>
+                        Odabrati gumb "Sve knjižnice."
+                    </li>
+                    <li>
+                        Pokrenuti štopericu čim se gumb pritisne.
+                    </li>
+                    <li>
+                        Čim se pojave knjižnice, zaustaviti štopericu i uzeti vrijeme.
+                    </li>
+                    <li>
+                        Ugasiti aplikaciju.
+                    </li>
+                    <li>
+                        Ponoviti postupak 1. - 6. tri puta s drugim administratorima.
+                    </li>
+                    <li>
+                        Izračunati prosječno vrijeme.
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Učitavanje knjižnica neće trajati duže od 2 sekunde.</td>
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF03_C03</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Zauzimanje radne memorije</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>U sustavu postoje računi za sve 3 uloge. Postoje knjižnice, zaposlenici, knjige i posudbe. Otvoren je Task Manager.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                        Otvoriti aplikaciju.
+                    </li>
+                    <li>
+                        Prijaviti se u sustav kao jedna uloga (administrator/zaposlenik/član).
+                    </li>
+                    <li>
+                        Odabrati nasumični gumb na lijevom izborniku (sve posudbe, zaposlenici, knjige...).
+                    </li>
+                    <li>
+                        Uzeti zauzetu memoriju iz Task Managera.
+                    </li>
+                    <li>
+                        Odjaviti se.
+                    </li>
+                    <li>
+                        Ponoviti postupak 1. - 6. 3 do 6 puta, prijavljujući se sa različitim ulogama i odabirući druge opcije na lijevom izborniku.
+                    </li>
+                    <li>
+                        Izračunati prosječnu zauzetu memoriju.
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav neće zauzimati više radne memorije od 100 MB.</td>
         </tr>
     </tbody>
 </table>
@@ -101,6 +198,8 @@
 <br>
 <br>
 <br>
+
+
 
 # Izvještaj o provedenom testiranju
 
