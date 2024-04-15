@@ -8580,8 +8580,8 @@ Nije bilo odstupanja od plana.
                 </ol>
             </td>
             <td>Viktor Lovrić</td>
-            <td></td>
-            <td></td>
+            <td>Visoka</td>
+            <td>Visoki</td>
         </tr>
     </tbody>
 </table>
