@@ -199,6 +199,121 @@
 <br>
 <br>
 
+### NF04 - Kompatibilnost softvera
+
+<table>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>NF04 - Kompatibilnost softvera</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Svrha testiranja kompatibilnosti je testirati u kojoj mjeri aplikacija radi na različitim sustavima, odnosno različitim inačicama Windowsa (pošto je to Windows aplikacija), no i koliko radi sa ograničenom memorijom.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Na računalu je instaliran Windows sustav.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF04_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Rad na Windows 10 sustavu sa 16 GB RAM.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Softver je instaliran na računalu koje ima 16 GB RAM i Windows 10.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                        Instalirati softver na računalo.
+                    </li>
+                    <li>
+                        Prijaviti se u sustav kao uloga.
+                    </li>
+                    <li>
+                        Koristiti softver odabirući opcije na lijevom izborniku te opcije na tim zaslonima.
+                    </li>
+                    <li>
+                        Ponoviti postupak za svaku ulogu.
+                    </li>
+                    <li>
+                        Zabilježiti neočekivano ponašanje.
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav se neće rušiti niti imati nepredviđene radnje, odnosno, trebao bi raditi kako i zamišljen. Neće imati grafičkih grešaka.</td>
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF04_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Rad na Windows 7 sustavu sa 2 GB RAM.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Softver je instaliran na računalu koje ima 2 GB RAM i Windows 7.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                        Instalirati softver na računalo.
+                    </li>
+                    <li>
+                        Prijaviti se u sustav kao uloga.
+                    </li>
+                    <li>
+                        Koristiti softver odabirući opcije na lijevom izborniku te opcije na tim zaslonima.
+                    </li>
+                    <li>
+                        Ponoviti postupak za svaku ulogu.
+                    </li>
+                    <li>
+                        Zabilježiti neočekivano ponašanje.
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav se neće rušiti niti imati nepredviđene radnje, odnosno, trebao bi raditi kako i zamišljen. Sitne grafičke pogreške su dopustive.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
 
 
 # Izvještaj o provedenom testiranju
@@ -206,11 +321,10 @@
 ## Uvod
 ## Rezultati testiranja
 
-<!-- Tablica za rezultat testiranja za 1 TESTNI SLUČAJ - ponoviti za svaki NF i svaki S -->
 <table>
     <thead>
         <tr>
-            <th colspan="4">NF01_S01</th>
+            <th colspan="4">NF01</th>
         </tr>
         <tr>
             <th>ID</th>
@@ -220,19 +334,24 @@
         </tr>
     </thead>
     <tbody>
-        <tr> <!-- Ovaj dio se copy pastea odavde do idućeg komentara -->
-            <td>S01_C01</td>
+        <tr>
+            <td>C01</td>
             <td>Opis ovog</td>
             <td>Ime i prezime</td>
             <td>Status (Prošao/pao)</td>
-        </tr> <!-- Od prošlog do ovdje se ponavlja -->
+        </tr>
         <tr>
-            <td>S01_C02</td>
+            <td>C02</td>
             <td>Opis ovog drugog</td>
             <td>Ime i prezime</td>
             <td>Status (Prošao/pao)</td>
         </tr>
-        <!-- UMJESTO OVOG zalijepiti ostale... -->
+        <tr>
+            <td>C03</td>
+            <td>Opis ovog drugog</td>
+            <td>Ime i prezime</td>
+            <td>Status (Prošao/pao)</td>
+        </tr>
     </tbody>
 </table>
 
