@@ -233,11 +233,11 @@
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Rad na Windows 10 sustavu sa 16 GB RAM.</td>
+            <td>Rad na Windows 10 sustavu</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
-            <td>Softver je instaliran na računalu koje ima 16 GB RAM i Windows 10.</td>
+            <td>Softver je instaliran na računalu koje ima instaliran Windows 10.</td>
         </tr>
         <tr>
             <td>Koraci</td>
@@ -266,48 +266,6 @@
             <td>Sustav se neće rušiti niti imati nepredviđene radnje, odnosno, trebao bi raditi kako i zamišljen. Neće imati grafičkih grešaka.</td>
         </tr>
     </tbody>
-    <thead>
-        <tr>
-            <th>ID</th>
-            <th>NF04_C02</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Opis</td>
-            <td>Rad na Windows 7 sustavu sa 2 GB RAM.</td>
-        </tr>
-        <tr>
-            <td>Preduvjet</td>
-            <td>Softver je instaliran na računalu koje ima 2 GB RAM i Windows 7.</td>
-        </tr>
-        <tr>
-            <td>Koraci</td>
-            <td>
-                <ol>
-                    <li>
-                        Instalirati softver na računalo.
-                    </li>
-                    <li>
-                        Prijaviti se u sustav kao uloga.
-                    </li>
-                    <li>
-                        Koristiti softver odabirući opcije na lijevom izborniku te opcije na tim zaslonima.
-                    </li>
-                    <li>
-                        Ponoviti postupak za svaku ulogu.
-                    </li>
-                    <li>
-                        Zabilježiti neočekivano ponašanje.
-                    </li>
-                </ol>
-            </td>
-        </tr>
-        <tr>
-            <td>Očekivani rezultat</td>
-            <td>Sustav se neće rušiti niti imati nepredviđene radnje, odnosno, trebao bi raditi kako i zamišljen. Sitne grafičke pogreške su dopustive.</td>
-        </tr>
-    </tbody>
 </table>
 
 <br>
@@ -324,7 +282,7 @@
 <table>
     <thead>
         <tr>
-            <th colspan="4">NF01</th>
+            <th colspan="4">NF03</th>
         </tr>
         <tr>
             <th>ID</th>
@@ -336,21 +294,55 @@
     <tbody>
         <tr>
             <td>C01</td>
-            <td>Opis ovog</td>
-            <td>Ime i prezime</td>
-            <td>Status (Prošao/pao)</td>
+            <td>Vrijeme pokretanja aplikacije</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Paljenje aplikacije na mom računalu traje u prosjeku 0.652 sekunde, što je ispod 1 sekunde, znači test prolazi. Vremena su redom: 0.75, 0.60, 0.67, 0.66, 0.58.</td>
         </tr>
         <tr>
             <td>C02</td>
-            <td>Opis ovog drugog</td>
-            <td>Ime i prezime</td>
-            <td>Status (Prošao/pao)</td>
+            <td>Vrijeme učitavanja svih knjižnica</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Učitavanje knjižnica na mom računalu traje u prosjeku 0.29 sekundi, što je značajno ispod 1 sekunde, znači test prolazi. Vremena su redom: 0.27, 0.34, 0.28, 0.27.</td>
         </tr>
         <tr>
             <td>C03</td>
-            <td>Opis ovog drugog</td>
-            <td>Ime i prezime</td>
-            <td>Status (Prošao/pao)</td>
+            <td>Zauzimanje radne memorije</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Prosjenča zauzeta memorija je 53.2 MB, što je ispod ograničenja od 100 MB, znači test prolazi. Zauzeta memorija izračunata redom (jedna za po svaku ulogu): 47.1 MB, 52.7 MB, 59.8 MB.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">NF04</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>C01</td>
+            <td>Rad na Windows 10 sustavu</td>
+            <td>David Matijanić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Sustav je izrađivan na sustavu Windows 10. Radi bez grešaka i nema nikakvih vizualnih grešaka, ni grešaka u vezi performansi.</td>
         </tr>
     </tbody>
 </table>
@@ -370,25 +362,24 @@
         </tr>
     </thead>
     <tbody>
-        <tr> <!-- Ovavde do idućeg komentara je jedan red koji se copy pastea odavde do idućeg komentara -->
+        <tr>
             <td>#1</td>
-            <td>npr. NF03_S02_C04</td>
+            <td>npr. NF03_C04</td>
             <td>Opis što ne radi</td>
             <td>Numerirani koraci</td>
             <td>Ime i prezime</td>
             <td>Visoka/srednja/niska</td>
             <td>Visok/srednji/nizak</td>
-        </tr> <!-- Od prošlog do odavde se copy pastea -->
+        </tr>
         <tr>
             <td>#2</td>
-            <td>NF03_S02_C05</td>
+            <td>NF03_C05</td>
             <td>Opis što ne radi</td>
             <td>Numerirani koraci</td>
             <td>Ime i prezime</td>
             <td>Srednja</td>
             <td>Visok</td>
         </tr>
-        <!-- OVDJE copy pasteati nove -->
     </tbody>
 </table>
 
