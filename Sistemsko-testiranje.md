@@ -4973,35 +4973,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Dodavanje knjige na popis sa maksimalnim brojem dodanih knjiga.</td>
-        </tr>
-        <tr>
-            <td>Preduvjet</td>
-            <td>Korisnik je na ekranu o detaljima odabrane ne digitalne knjige. Korisnik ima 3 knjige dodano na popis "Želim pročitati".</td>
-        </tr>
-        <tr>
-            <td>Koraci</td>
-            <td>
-                <ol>
-                    <li>Korisnik pritišće gumb <b>"Spremi u popis "Želim pročitati".</b></li>
-                    <li>Korisnik odlazi na ekran "Želim pročitati".</b></li>
-                </ol>
-            </td>
-        </tr>
-        <tr>
-            <td>Očekivani rezultat</td>
-            <td>Aplikacija ostaje na istom ekranu i korisniku se prikazuje poruka da knjiga nije dodana jer već postoji maksimalan broj rezervacija. Knjiga nije dodana na popis.</td>
-        </tr>
-    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
-    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
-        <tr>
-            <th>ID</th>
-            <th>F08_S03_C03</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Opis</td>
             <td>Dodavanje već dodane knjige na popis.</td>
         </tr>
         <tr>
@@ -5025,7 +4996,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
         <tr>
             <th>ID</th>
-            <th>F08_S03_C04</th>
+            <th>F08_S03_C03</th>
         </tr>
     </thead>
     <tbody>
@@ -5054,13 +5025,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
         <tr>
             <th>ID</th>
-            <th>F08_S03_C05</th>
+            <th>F08_S03_C04</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>Opis</td>
-            <td>Brisanje ne odabrne knjige sa popisa.</td>
+            <td>Brisanje ne odabrane knjige sa popisa.</td>
         </tr>
         <tr>
             <td>Preduvjet</td>
@@ -5443,6 +5414,36 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         <tr>
             <td>Očekivani rezultat</td>
             <td>Prvi korisnik nema rezerviranu knjigu na popisu rezervacije. Drugi korisnik dobiva notifikaciju da treba podići rezerviranu knjigu. Broj raspoloživih primjeraka knjige je na informacijama o knjizi 0.</td>
+        </tr>
+    </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
+    <thead><!-- Ovaj dio se ponavlja za svaki testni slučaj, odavde do idućeg komentara copy paste -->
+        <tr>
+            <th>ID</th>
+            <th>F09_S01_C12</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Uklanjanje nepotvrđene rezervacije i provjera stanja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik ima nepotvrđenu rezervaciju knjige. Nijedan drugi korisnik nema rezerviranu tu knjigu.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Korisnik uklanja knjigu iz rezervacija</li>
+                    <li>Zaposlenik unosi 2 nove kopije te knjige</li>
+                    <li>Korisnik odlazi na ekran o detaljima te knjige</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>U polju o dostupnosti knjige piše da je knjiga dostupna i da su dostupna 2 primjerka.</td>
         </tr>
     </tbody> <!-- Od prethodnog komentara do ovdje, u isti <table> element! -->
 </table>
@@ -6917,7 +6918,7 @@ Nije bilo odstupanja od plana.
             <td>S01_C03</td>
             <td>Ne numerički unos za broj stranica.</td>
             <td>Viktor Lovrić</td>
-            <td>Prošao</td>
+            <td>Pao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
             <td>S01_C04</td>
@@ -6935,7 +6936,7 @@ Nije bilo odstupanja od plana.
             <td>S01_C06</td>
             <td>Ne numerički unos za broj primjeraka.</td>
             <td>Viktor Lovrić</td>
-            <td>Prošao</td>
+            <td>Pao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
             <td>S01_C07</td>
@@ -6959,7 +6960,7 @@ Nije bilo odstupanja od plana.
             <td>S01_C10</td>
             <td>Prazno polje za ime autora.</td>
             <td>Viktor Lovrić</td>
-            <td>Prošao</td>
+            <td>Pao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
             <td>S01_C11</td>
@@ -7047,7 +7048,7 @@ Nije bilo odstupanja od plana.
             <td>S02_C02</td>
             <td>Ne numerički unos za broj novih primjeraka.</td>
             <td>Viktor Lovrić</td>
-            <td>Prošao</td>
+            <td>Pao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
             <td>S02_C03</td>
@@ -7111,7 +7112,7 @@ Nije bilo odstupanja od plana.
             <td>S03_C04</td>
             <td>Korisnik uspješno arhivira odabranu knjigu.</td>
             <td>Viktor Lovrić</td>
-            <td>Prošao</td>
+            <td>Pao</td>
         </tr>
     </tbody>
 </table>
@@ -7790,25 +7791,19 @@ Nije bilo odstupanja od plana.
         </tr>
         <tr> <!-- Novi red 1 -->
             <td>S03_C02</td>
-            <td>Dodavanje knjige na popis sa maksimalnim brojem dodanih knjiga.</td>
-            <td>Viktor Lovrić</td>
-            <td>Prošao</td>
-        </tr>
-        <tr> <!-- Novi red 1 -->
-            <td>S03_C03</td>
             <td>Dodavanje već dodane knjige na popis.</td>
             <td>Viktor Lovrić</td>
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S03_C04</td>
+            <td>S03_C03</td>
             <td>Brisanje knjige sa popisa.</td>
             <td>Viktor Lovrić</td>
             <td>Prošao</td>
         </tr>
         <tr> <!-- Novi red 1 -->
-            <td>S03_C05</td>
-            <td>Brisanje ne odabrne knjige sa popisa.</td>
+            <td>S03_C04</td>
+            <td>Brisanje ne odabrane knjige sa popisa.</td>
             <td>Viktor Lovrić</td>
             <td>Prošao</td>
         </tr>
@@ -7895,6 +7890,12 @@ Nije bilo odstupanja od plana.
             <td>Uklanjanje potvrđene rezervacije.</td>
             <td>Viktor Lovrić</td>
             <td>Prošao</td>
+        </tr>
+        <tr> <!-- Novi red 1 -->
+            <td>S01_C12</td>
+            <td>Uklanjanje nepotvrđene rezervacije i provjera stanja.</td>
+            <td>Viktor Lovrić</td>
+            <td>Pao</td>
         </tr>
     </tbody>
 </table>
@@ -8485,6 +8486,102 @@ Nije bilo odstupanja od plana.
             <td>Domagoj Hegedušić</td>
             <td>Kritična</td>
             <td>Visoki</td>
+        </tr>
+        <tr>
+            <td>#21</td>
+            <td>F03_S01_C03</td>
+            <td>Prihvaća se negativan broj kao unos broja stranica a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik se prijavi sa "mmarkic" i "12345"</li>
+                    <li>Zaposlenik odlazi na ekran za unos nove knjige</li>
+                    <li>Zaposlenik unosi sve informacija, a za broj stranica unosi negativan broj</li>
+                    <li>Knjiga se unosi u sustav</li>
+                </ol>
+            </td>
+            <td>Viktor Lovrić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#22</td>
+            <td>F03_S01_C06</td>
+            <td>Prihvaća se negativan broj kao unos broja stranica a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik se prijavi sa "mmarkic" i "12345"</li>
+                    <li>Zaposlenik odlazi na ekran za unos nove knjige</li>
+                    <li>Zaposlenik unosi sve informacija, a za broj primjeraka unosi negativan broj</li>
+                    <li>Knjiga se unosi u sustav</li>
+                </ol>
+            </td>
+            <td>Viktor Lovrić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#23</td>
+            <td>F03_S01_C10</td>
+            <td>Na poruci za upozorenje korisnika piše "ime knjige" umjesto "ime autora".</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik se prijavi sa "mmarkic" i "12345"</li>
+                    <li>Zaposlenik odlazi na ekran za unos novog autora</li>
+                    <li>Zaposlenik ne unosi ime autora i pritišće "Unesi"</li>
+                    <li>Ispisuje se poruka koja umjesto riječi "autora" prikazuje "knjige"</li>
+                </ol>
+            </td>
+            <td>Viktor Lovrić</td>
+            <td>Niska</td>
+            <td>Nizak</td>
+        </tr>
+        <tr>
+            <td>#24</td>
+            <td>F03_S02_C02</td>
+            <td>Prihvaća se negativan broj kao unos novih primjeraka a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik se prijavi sa "mmarkic" i "12345"</li>
+                    <li>Zaposlenik odlazi na ekran za unos novih primjeraka knjige</li>
+                    <li>Zaposlenik za broj novih primjeraka unosi negativan broj i pritišće "Unesi"</li>
+                    <li>Novi primjerci se unose u sustav</li>
+                </ol>
+            </td>
+            <td>Viktor Lovrić</td>
+            <td>Niska</td>
+            <td>Srednji</td>
+        </tr>
+        <tr>
+            <td>#25</td>
+            <td>F03_S03_C04</td>
+            <td>Ako se arhivira knjiga sa istim imenom kao već arhivirana knjiga, aplikacija se ruši.</td>
+            <td>
+                <ol>
+                    <li>Zaposlenik se prijavi sa "mmarkic" i "12345"</li>
+                    <li>Zaposlenik odlazi na ekran za arhiviranje knjiga</li>
+                    <li>Zaposlenik odabire knjigu "ImeSve 1" i pritišće "Arhiviraj"</li>
+                    <li>Aplikacija se ruši</li>
+                </ol>
+            </td>
+            <td>Viktor Lovrić</td>
+            <td>Visoka</td>
+            <td>Visoki</td>
+        </tr>
+        <tr>
+            <td>#26</td>
+            <td>F09_S01_C12</td>
+            <td>Uklanjanje nepotvrđene rezervacije ne povećava broj dostupnih knjiga</td>
+            <td>
+                <ol>
+                    <li>Korisnik se prijavljuje sa "anabol" i "123"</li>
+                    <li>Korisnik rezervira i miče iz rezervacija knjigu sa 0 dostupnih primjeraka</li>
+                    <li>Zaposlenik unosi 2 nove kopije te knjige</li>
+                    <li>Broj dostupnih kopija knjige je 1 umjesto 2</li>
+                </ol>
+            </td>
+            <td>Viktor Lovrić</td>
+            <td></td>
+            <td></td>
         </tr>
     </tbody>
 </table>
