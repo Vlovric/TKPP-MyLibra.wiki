@@ -16,9 +16,10 @@
 ### Kriteriji uspjeha
 
 ## Testovi
-### NF01
 
-<!-- Cijeli ovaj dokument predstavlja JEDAN SCENARIJ (svaki NF ima nekoliko scenarija!) -->
+### Naslov nefunkcionalnog zahtjeva
+
+<!-- Cijeli ovaj dokument predstavlja JEDAN NFZ - kod nefunkcionalnih je to kao jedan scenarij -->
 <table> <!-- Tablica za scenarije -->
     <thead>
         <tr>
