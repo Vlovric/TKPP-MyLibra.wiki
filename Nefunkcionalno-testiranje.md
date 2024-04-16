@@ -500,6 +500,135 @@
 </table>
 
 <br>
+
+### NF05 - Sigurnost i privatnost softvera
+
+<table>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>NF05 - Sigurnost i privatnost softvera</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Svrha testiranja sigurnosti i privatnosti softvera je provjeriti mogu li korisnici u sustavu pregledavati i koristiti samo one funkcije koje su pripisane njihovoj ulozi. Također se treba testirati odvojenost knjižnica u sustavu.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td>Korisnik ima račun u sustavu.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF05_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Niti jedna uloga ne može vidjeti ono što toj ulozi nije namijenjeno.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik nije prijavljen u sustav.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                        Korisnik upisuje svoje točne korisničke podatke
+                    </li>
+                    <li>
+                        Korisnik pritišće gumb "Prijava"
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Korisnik vidi Member/Employee Panel ovisno o tome koja uloga mu je pripisana u knjižnici te ne može pristupiti drugim funkcionalnostima koje nisu definirane za tu ulogu u sustavu.</td>
+        </tr>
+    </tbody>
+
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF05_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Samo admini imaju uvid u sve knjižnice u sustavu.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik je prijavljen u sustav te ima ulogu administratora sustava.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                        Korisnik odabire opciju "Sve knjižnice"
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Korisniku se prikazuje lista s detaljima od svih knjižnica.</td>
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF05_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Svi korisnici koji pripadaju određenoj knjižnici mogu pregledavati i uređivati samo one podatke vezane uz tu knjižnicu.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>Korisnik nije prijavljen u sustav.</td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                        Korisnik upisuje svoje točne korisničke podatke.
+                    </li>
+                    <li>
+                        Korisnik pritišće gumb "Prijava".
+                    </li>
+                    <li>
+                        Korisnik odabire bilo koju opciju s Member/Employee Panela.
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Korisnik vidi knjige, recenzije, posudbe i ostale atribute samo od one knjižnice kojoj je pripisan te ne može vidjeti knjige ili recenzije iz ostalih knjižnica.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
 <br>
 <br>
 
