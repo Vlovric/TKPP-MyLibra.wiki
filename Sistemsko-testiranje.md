@@ -5864,7 +5864,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice. Korisnik je na formi "Statistika".</td>
         </tr>
     </tbody>
 </table>
@@ -5891,7 +5891,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Najposuđenije knjige" u listi kriterija</li>
                 </ol>
             </td>
@@ -5925,14 +5924,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Najposuđenije knjige" u listi kriterija</li>
                 </ol>
             </td>
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Korisniku se ne prikazuju nikakvi detalji niti jedne knjige.</td>
+            <td>Korisniku se prikazuju detalji svih knjiga u sustavu, ali "Broj posudbi" tih knjiga će biti 0.</td>
         </tr>
     </tbody>
 </table>
@@ -5953,7 +5951,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice. Korisnik je na formi "Statistika".</td>
         </tr>
     </tbody>
 </table>
@@ -5980,7 +5978,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Posudbe po žanrovima" u listi kriterija</li>
                 </ol>
             </td>
@@ -6014,7 +6011,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Posudbe po žanrovima" u listi kriterija</li>
                 </ol>
             </td>
@@ -6044,7 +6040,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice. Korisnik je na formi "Statistika".</td>
         </tr>
     </tbody>
 </table>
@@ -6071,14 +6067,13 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Statistika recenzija" u listi kriterija</li>
                 </ol>
             </td>
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Korisniku se pojavljuje lista sa svim ocjenama te koliko je svaka ocjena puta upotrebljena od strane članova.</td>
+            <td>Korisniku se pojavljuje lista sa svim ocjenama te koliko je svaka ocjena puta upotrijebljena od strane članova.</td>
         </tr>
     </tbody>
 </table>
@@ -6099,13 +6094,12 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>U sustavu nikada nije napisana niti jedna recenzija od strane člana.</td>
+            <td>U sustavu nikada nije napisana niti jedna recenzija od strane člana. Korisnik je na formi "Statistika".</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Statistika recenzija" u listi kriterija</li>
                 </ol>
             </td>
@@ -6133,7 +6127,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Korisnik ima ulogu zaposlenika knjižnice.</td>
+            <td>Korisnik ima ulogu zaposlenika knjižnice. Korisnik je na formi "Statistika".</td>
         </tr>
     </tbody>
 </table>
@@ -6160,7 +6154,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Prihodi" u listi kriterija</li>
                 </ol>
             </td>
@@ -6188,13 +6181,12 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>U bazi podataka postoje zapisi o barem jednom članu knjižnice.</td>
+            <td>U bazi podataka postoje zapisi o barem jednom članu knjižnice. Korisnik je na formi "Statistika".</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik pritišće gumb "Statistika poslovanja" na panelu</li>
                     <li>Korisnik odabire opciju "Prihodi" u listi kriterija</li>
                 </ol>
             </td>
