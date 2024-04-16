@@ -17,6 +17,148 @@
 
 ## Testovi
 
+### NF01 - Grafičko sućelje aplikacije
+<table>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>NF01 - Grafičko sućelje aplikacije</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Svrha ovog testiranja je utvrditi korisničko iskustvo sa softverom s obzirom na lakoću obavljanja zadataka putem grafičkog sučelja</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td><ul>
+                <li>Sustav ispunjava sve preduvjete za izvođenje softvera.</li>
+                <li>Softver je instaliran na računalo.</li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!--Novi slučaj 1-->
+        <tr>
+            <th>ID</th>
+            <th>NF01_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Sustav će interakciju s korisnicima provoditi preko grafičkog sučelja.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>
+                Aplikacija je upaljena. Korisnik je prijavljen kao administrator, zaposlenik ili član knjižnice.
+            </td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                         Kada se prijavite pokušajte obaviti sve zadatke pomoću grafičkog sučelja.
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Svi zadaci bi se trebali odragiti preko grafičkog sućelja aplikacije</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
+### NF02 - Profesionalni izgled
+
+<table>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>NF02 - Profesionalni izgled</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Svrha ovog testiranja je utvrditi estetsk privlačnost softvera s obzirom na vrstama korisnika.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td><ul>
+                <li>Sustav ispunjava sve preduvjete za izvođenje softvera.</li>
+                <li>Softver je instaliran na računalo.</li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+<thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead><!--Novi slučaj 1-->
+        <tr>
+            <th>ID</th>
+            <th>NF02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td> Sustav će imati profesionalan izgled na strani zaposlenika i admina, a na strani člana knjižnice neće biti natrpan viškom informacija.</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>
+                Aplikacija je upaljena. Korisnik j eprijavljen kao administrator, zaposlenik ili član knjižnice.
+            </td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>
+                         Kada se prijavite sa svojom ulogom otvorite neku opciju na navigacijskoj traci.
+                    </li>
+                    <li>
+                         Provherite sve prozore koji se mogu otvoriti te ih ocijeite kao privlačne ili ne privlačne.
+                    </li>
+                    <li>
+                         Ponovite prva dva koraka za sve uloge i sve opcije navigacije.
+                    </li>
+                    <li>
+                         Izračunajte mjeru estetske privlačnosti za aplikaciju.
+                    </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Vrijednost mjere estetske privlačnosti aplikacije ne bi trebala biti ispod 0.6 tj. trebala bi iznositi 60% za pojedinog korisnika. </td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
+<br>
+
 ### NF02 - Upotrebljivost softvera
 
 <table>
@@ -367,6 +509,63 @@
 
 ## Uvod
 ## Rezultati testiranja
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">NF01</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody> <!--Novi slučaj 1-->
+        <tr>
+            <td>C01</td>
+            <td>Sustav će interakciju s korisnicima provoditi preko grafičkog sučelja.</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Za svaku vrstu korisnika,nakon prijave, prikazuju se oggovarajući zasloni. Isto tako, sve radnje je moguće obaviti preko grafičkog sučelja.</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+<thead>
+        <tr>
+            <th colspan="4">NF02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody> <!--Novi slučaj 1-->
+        <tr>
+            <td>C01</td>
+            <td>Sustav će imati profesionalan izgled na strani zaposlenika i admina, a na strani člana knjižnice neće biti natrpan viškom informacija.</td>
+            <td>Magdalena Markovinović</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Podjelivši aplikciju na 3 dijela, pošto imamo tri različite vrste korisnika, izračuni mjera za estetiku sučelja su sljedeća:
+            <ol>
+            </ol>
+            <li>Administrator -> 4/4 prozora = 100%</li>
+            <li>Zaoslenik -> 12/18 prozora = 66,67%</li>
+            <li>Član knjižnice -> 7/9 prozora = 77,78%</li>
+            Sveukupna mjera za sve zadatke je: 21/31 prozora = 67,74%.
+            </td>
+        </tr>
+    </tbody>
+</table>
 
 <table>
     <thead>
