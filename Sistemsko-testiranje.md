@@ -52,10 +52,9 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     - Priprema priprema testnih scenarija te opisa _test case_-ova za ručno testiranje
 2. **Izvršavanje ručni testova** 
 3. **Bilježenje uočenih nedostataka ručnog testiranja**
-4. **Izvršavanje testova nefunkcionalnih zahtjeva**
-5. **Priprema automatiziranih testova u SpecFlow-u**
-6. **Provedba automatiziranih testova** 
-7. **Bilježenje uočenih nedostataka** 
+4. **Priprema automatiziranih testova u SpecFlow-u**
+5. **Provedba automatiziranih testova** 
+6. **Bilježenje uočenih nedostataka** 
 
 ### Raspored testiranja
 
@@ -73,9 +72,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 ### Alati i tehnologije
 
 - Visual studio s instaliranim SpecFlow paketom za automatizaciju testova
-- Performance Monitor za testiranje performansi
-- Accessibility Insights za testiranje korisničkog sučelja
-- OWASP ZAP za testiranje sigurnosti
 
 ### Metrike
 
