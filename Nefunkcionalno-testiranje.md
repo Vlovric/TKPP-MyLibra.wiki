@@ -17,7 +17,96 @@
 
 ## Testovi
 
+### NF02 - Upotrebljivost softvera
 
+<table>
+    <tbody>
+        <tr>
+            <td>NASLOV</td>
+            <td>NF02 - Upotrebljivost softvera</td>
+        </tr>
+        <tr>
+            <td>SVRHA</td>
+            <td>Svrha ovog testa je utvrditi lakoću i učinkovitost korištenja softvera.</td>
+        </tr>
+        <tr>
+            <td>PREDUVJETI/PRETPOSTAVKE</td>
+            <td><ul><li>Sustav ispunjava sve preduvjete za izvođenje softvera.</li><li>Softver je instaliran na računalo.</li></ul></td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">Testni slučajevi</th>
+        </tr>
+    </thead>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF02_C01</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Jednostavnost korištenja</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>
+                Svaka uloga ima stvoren račun.
+            </td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Otvoriti aplikaciju</li>
+                    <li>Obaviti funkcionalnosti svih uloga</li>
+                    <li>Procjeniti lakoću korištenja</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sve funkcionalnosti sustava su lake i intuitivne za korištenje i ne zahtjevaju veliku količinu čitanja dokumentacije.</td>
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>NF02_C02</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Opis</td>
+            <td>Funkcionalnosti raspoređene po ulogama</td>
+        </tr>
+        <tr>
+            <td>Preduvjet</td>
+            <td>
+                Svaka uloga ima stvoren račun.
+            </td>
+        </tr>
+        <tr>
+            <td>Koraci</td>
+            <td>
+                <ol>
+                    <li>Otvoriti aplikaciju</li>
+                    <li>Proučiti sve funkcionalnosti svake uloge</li>
+                    <li>Analizirati jesu li sve funkcionalnosti u skladu sa ulogom</li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>Očekivani rezultat</td>
+            <td>Sustav dijeli sve funkcionalnosti po ulogama i nijedna uloga nema funkcionalnosti neke druge uloge.</td>
+        </tr>
+    </tbody>
+</table>
 
 ### NF03 - Performanse softvera
 
@@ -278,6 +367,40 @@
 
 ## Uvod
 ## Rezultati testiranja
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">NF02</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>C01</td>
+            <td>Jednostavnost korištenja</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Sve funkcionalnosti sustava su lake i intuitivne za korištenje i zahtjevaju samo inicijalno čitanje dokumentacije.</td>
+        </tr>
+        <tr>
+            <td>C02</td>
+            <td>Funkcionalnosti raspoređene po ulogama</td>
+            <td>Viktor Lovrić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Funkcionalnosti sustava su podijeljene po ulogama i nijedna uloga nema funkcionalnosti neke druge uloge.</td>
+        </tr>
+    </tbody>
+</table>
 
 <table>
     <thead>
