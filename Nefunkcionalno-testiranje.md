@@ -17,16 +17,17 @@
 
 ## Testovi
 
-### NF01 - Grafičko sućelje aplikacije
+### NF01 - Grafički izgled sučelja
+
 <table>
     <tbody>
         <tr>
             <td>NASLOV</td>
-            <td>NF01 - Grafičko sućelje aplikacije</td>
+            <td>NF01 - Grafički izgled sučelja</td>
         </tr>
         <tr>
             <td>SVRHA</td>
-            <td>Svrha ovog testiranja je utvrditi korisničko iskustvo sa softverom s obzirom na lakoću obavljanja zadataka putem grafičkog sučelja</td>
+            <td>Svrha ovog testiranja je utvrditi korisničko iskustvo sa softverom s obzirom na razumljivost, lakoću snalaženja po aplikaciji, kontinuitet boja i prilagodljivost razlićitim vrstama korisnika.</td>
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
@@ -77,45 +78,10 @@
             <td>Svi zadaci bi se trebali odragiti preko grafičkog sućelja aplikacije</td>
         </tr>
     </tbody>
-</table>
-
-<br>
-<br>
-<br>
-
-### NF02 - Profesionalni izgled
-
-<table>
-    <tbody>
-        <tr>
-            <td>NASLOV</td>
-            <td>NF02 - Profesionalni izgled</td>
-        </tr>
-        <tr>
-            <td>SVRHA</td>
-            <td>Svrha ovog testiranja je utvrditi estetsk privlačnost softvera s obzirom na vrstama korisnika.</td>
-        </tr>
-        <tr>
-            <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td><ul>
-                <li>Sustav ispunjava sve preduvjete za izvođenje softvera.</li>
-                <li>Softver je instaliran na računalo.</li>
-            </ul>
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-<table>
-<thead>
-        <tr>
-            <th colspan="2">Testni slučajevi</th>
-        </tr>
-    </thead>
-    <thead><!--Novi slučaj 1-->
+    <thead><!--Novi slučaj 2-->
         <tr>
             <th>ID</th>
-            <th>NF02_C01</th>
+            <th>NF01_C02</th>
         </tr>
     </thead>
     <tbody>
@@ -662,23 +628,9 @@
             <td colspan="4">Za svaku vrstu korisnika,nakon prijave, prikazuju se oggovarajući zasloni. Isto tako, sve radnje je moguće obaviti preko grafičkog sučelja.</td>
         </tr>
     </tbody>
-</table>
-
-<table>
-<thead>
+    <tbody> <!--Novi slučaj 2-->
         <tr>
-            <th colspan="4">NF02</th>
-        </tr>
-        <tr>
-            <th>ID</th>
-            <th>Opis</th>
-            <th>Testirao</th>
-            <th>Status</th>
-        </tr>
-    </thead>
-    <tbody> <!--Novi slučaj 1-->
-        <tr>
-            <td>C01</td>
+            <td>C02</td>
             <td>Sustav će imati profesionalan izgled na strani zaposlenika i admina, a na strani člana knjižnice neće biti natrpan viškom informacija.</td>
             <td>Magdalena Markovinović</td>
             <td>Prošao</td>
