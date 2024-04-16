@@ -5,15 +5,57 @@
 ### Opseg
 ### Dionici
 
-## Pristup
+# Pristup
+
 ### Koraci provedbe
+
+1. **Priprema testnog plana:** 
+    - Definiranje ciljeva testiranja
+    - Priprema priprema testnih scenarija ručno testiranje
+2. **Izvršavanje testova nefunkcionalnih zahtjeva**
+3. **Bilježenje uočenih nedostataka ručnog testiranja**
+
 ### Raspored testiranja
+
+ - **Datum početka:** 10.4.2024.
+ -  **Datum završetka:** 7.4.2023.
+ - **Kontrolne točke:** Redoviti pregledi napretka testiranja na tjednoj bazi, s kontrolnim točkama za evaluaciju rezultata i prilagodbe strategije testiranja prema potrebi. Tjedni sastanci i dogovor oko pisanja dokumentacije.
+ - **Rokovi:** Testiranje će biti završeno do 7.4.2023.
+
 ### Testno okruženje
+
+- **Hardver:** Stolno računalo
+- **Softver:** Windows 10 ili 11 sustav
+- **Konfiguracije:** Računalo treba biti povezano a internet radi pristupa podacima sa servera.
+
 ### Alati i tehnologije
+
+- Performance Monitor za testiranje performansi
+- Accessibility Insights za testiranje korisničkog sučelja
+- OWASP ZAP za testiranje sigurnosti
+
 ### Metrike
+
+- Gustoća grešaka: Broj palih testova.
+- Pokrivenost testovima: Svaka funkcionalnosz treba imati minimalno 1 testna+i slučajj.
+- Stopa prolaska/pada testova: tolerira se do 40% palih testova.
+
 ### Izvještavanje
+
+- **Način izvještavanja:** Redoviti pisani izvještaji o napretku testiranja, uključujući identificirane greške, uspješno izvršene testove i eventualne promjene u strategiji testiranja.
+- **Frekvencija izvještavanja:** Tjedni izvještaji tijekom trajanja testiranja, s dodatnim izvještajima prema potrebi.
+
 ### Testni tim
+ - Domagoj hegedušić
+ - Viktor Lovrić (Voditelj tima)
+ - Magdalena Markovinović
+ - David Matijanić
+
 ### Kriteriji uspjeha
+
+- Svi kritični testovi moraju proći bez grešaka.
+- Postotak prolaska nekritičnih testova mora biti veći od 60%.
+- Broj novootkrivenih grešaka mora se smanjivati tijekom vremena.
 
 ## Testovi
 
