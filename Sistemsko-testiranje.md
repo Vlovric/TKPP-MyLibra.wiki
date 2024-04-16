@@ -6242,7 +6242,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik ima pristup internetu. Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige.</td>
+            <td>Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige. Knjiga ima točan link.</td>
         </tr>
         <tr>
             <td>KORACI</td>
@@ -6254,7 +6254,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Korisniku se otvara in-app web browser koji prikazuje tekst knjige. Korisnik uspješno može pročitati knjigu u digitalnom obliku.</td>
+            <td>Korisniku se otvara in-app web browser koji prikazuje tekst knjige.</td>
         </tr>
     </tbody>
 </table>
@@ -6275,7 +6275,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik ima ulogu člana. Korisnik ima pristup internetu. U sustavu ne postoji digitalna verzija odabrane knjige. Korisnik se nalazi na ekranu sa popisom svih knjiga.</td>
+            <td> U sustavu ne postoji digitalna verzija odabrane knjige. Korisnik se nalazi na ekranu za pretraživanje knjige.</td>
         </tr>
         <tr>
             <td>KORACI</td>
@@ -6305,44 +6305,11 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>OPIS</td>
-            <td>Pokušaj čitanja digitalizirane knjige bez pristupa internetu</td>
-        </tr>
-        <tr>
-            <td>PREDUVJETI</td>
-            <td>Korisnik nema pristup internetu. Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige.</td>
-        </tr>
-        <tr>
-            <td>KORACI</td>
-            <td>
-                <ol>
-                    <li>Korisnik pritišće gumb "Digitalna verzija"</li>
-                </ol>
-            </td>
-        </tr>
-        <tr>
-            <td>OČEKIVANI REZULTAT</td>
-            <td>Otvara se in-app web browser koji prikazuje error poruku s obzirom da se ne može spojiti na internet.</td>
-        </tr>
-    </tbody>
-</table>
-<table>
-    <thead>
-        <tr>
-            <th colspan="2"></th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th>ID</th>
-            <th>F12_S01_C04</th>
-        </tr>
-        <tr>
-            <td>OPIS</td>
             <td>Knjiga ima nevažeću poveznicu</td>
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik ima pristup internetu. Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige s nevažećim linkom.</td>
+            <td>Korisnik je odabrao knjigu te se nalazi na formi za pregled detalja te knjige. U sustavu postoji digitalna verzija odabrane knjige s nevažećim linkom.</td>
         </tr>
         <tr>
             <td>KORACI</td>
