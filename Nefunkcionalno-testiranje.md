@@ -525,7 +525,6 @@
             <td>Korisnik vidi Member/Employee Panel ovisno o tome koja uloga mu je pripisana u knjižnici te ne može pristupiti drugim funkcionalnostima koje nisu definirane za tu ulogu u sustavu.</td>
         </tr>
     </tbody>
-
     <thead>
         <tr>
             <th>ID</th>
