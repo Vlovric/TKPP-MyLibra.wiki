@@ -5467,7 +5467,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>SVRHA</td>
-            <td>Provjera ispravne objave recenzija od strane članova tako da se napisana recenzija pohrani u bazu podataka i prikaže na popisu svih recenzija</td>
+            <td>Provjera ispravnog pregleda svih recenzija za odabranu knjigu od strane člana.</td>
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
@@ -5527,7 +5527,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Korisnik ima ulogu člana knjižnice. Korisnik je odabrao knjigu te se nalazi na formi za pregled svih recenzija.</td>
+            <td>Korisnik ima ulogu člana knjižnice.</td>
         </tr>
     </tbody>
 </table>
@@ -5548,7 +5548,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJET</td>
-            <td>Korisnik je već napisao recenziju za odabranu knjigu.</td>
+            <td>Korisnik je već napisao recenziju za odabranu knjigu. Korisnik je na formi za prikaz svih recenzija.</td>
         </tr>
         <tr>
             <td>KORACI</td>
@@ -5560,7 +5560,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Aplikacija ne dopušta korisniku da ponovno piše recenziju za istu knjigu. Na ekranu se pojavljuje prozor s greškom "Već si napisao recenziju za ovu knjigu!"</td>
+            <td>Aplikacija ostaje na formi za prikaz svih recenzija. Na ekranu se pojavljuje prozor s greškom "Već si napisao recenziju za ovu knjigu!"</td>
         </tr>
     </tbody>
 </table>
@@ -5578,22 +5578,21 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu. Korisnik je na formi za dodavanje nove recenzije.</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
                     <li>Korisnik odabire ocjenu za recenziju</li>
-                    <li>Korisnik upisuje dodatni komentar</li>
+                    <li>Korisnik upisuje komentar</li>
                     <li>Korisnik pritišće gumb "Dodaj"</li>
                 </ol>
             </td>
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Recenzija je pohranjena u bazu podataka. Korisniku se prikazuje ekran sa svim recenzijama uključujući njegovu.</td>
+            <td>Korisniku se prikazuje ekran sa svim recenzijama uključujući njegovu.</td>
         </tr>
     </tbody>
 </table>
@@ -5611,13 +5610,12 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu. Korisnik je na formi za dodavanje nove recenzije.</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
                     <li>Korisnik odabire ocjenu za recenziju</li>
                     <li>Korisnik bez ispunjavanja polja za komentar pritišće gumb "Dodaj"</li>
                 </ol>
@@ -5625,7 +5623,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Recenzija je pohranjena u bazu podataka. Korisniku se prikazuje ekran sa svim recenzijama uključujući njegovu.</td>
+            <td>Korisniku se prikazuje ekran sa svim recenzijama uključujući njegovu.</td>
         </tr>
     </tbody>
 </table>
@@ -5643,13 +5641,12 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu. Korisnik je na formi za dodavanje recenzije.</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
                     <li>Korisnik odabire ocjenu za recenziju</li>
                     <li>Korisnik upisuje komentar u za to predviđeno polje</li>
                     <li>Korisnik pritišće gumb "Odustani"</li>
@@ -5658,7 +5655,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+            <td>Korisnik je vraćen na prozor gdje su prikazane sve recenzije te ne može vidjeti svoju recenziju.</td>
         </tr>
     </tbody>
 </table>
@@ -5676,21 +5673,20 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu. Korisnik se nalazi na formi za dodavanje nove recenzije.</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
                     <li>Korisnik odabire ocjenu za recenziju</li>
-                    <li>Korisnik pritišće gumb "Odustani"</li>
+                    <li>Korisnik pritišće gumb "Odustani" bez upisivanja komentara</li>
                 </ol>
             </td>
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Recenzija se ne pohranjuje u bazu podataka. Korisnik je vraćen na prozor gdje su prikazane sve recenzije.</td>
+            <td>Korisnik je vraćen na prozor gdje su prikazane sve recenzije te ne može vidjeti svoju recenziju.</td>
         </tr>
     </tbody>
 </table>
@@ -5709,20 +5705,19 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno toga posudio knjigu. Korisnik već nije napisao recenziju za odabranu knjigu.</td>
+            <td>Korisnik je prethodno posudio knjigu preko sustava. Korisnik već nije napisao recenziju za odabranu knjigu. Korisnik je na formi za dodavanje nove recenzije.</td>
         </tr>
         <tr>
             <td>KORACI</td>
             <td>
                 <ol>
-                    <li>Korisnik odabire opciju "Dodaj recenziju"</li>
                     <li>Korisnik bez odabira ocjene pritišće gumb "Dodaj"</li>
                 </ol>
             </td>
         </tr>
         <tr>
             <td>OČEKIVANI REZULTAT</td>
-            <td>Aplikacija ne dodaje recenziju u bazu podataka. Na ekranu se pojavljuje prozor s greškom "Morate odabrati ocjenu prije objavljivanja recenzije!"</td>
+            <td>Aplikacija ostaje na formi za dodavanje recenzije. Na ekranu se pojavljuje prozor s greškom "Morate odabrati ocjenu prije objavljivanja recenzije!"</td>
         </tr>
     </tbody>
 </table>
@@ -5740,7 +5735,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik prethodno nikada nije podigao tu knjigu preko sustava.</td>
+            <td>Korisnik prethodno nikada nije podigao tu knjigu preko sustava. Korisnik je na formi za prikaz svih recenzija za odabranu knjigu.</td>
         </tr>
         <tr>
             <td>KORACI</td>
@@ -5775,7 +5770,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI/PRETPOSTAVKE</td>
-            <td>Korisnik ima ulogu člana knjižnice. Korisnik je odabrao knjigu te se nalazi na formi za pregled svih recenzija.</td>
+            <td>Korisnik ima ulogu člana knjižnice. Korisnik je odabrao knjigu te se nalazi na formi za pregled svih recenzija. Korisnik je prethodno podigao odabranu knjigu preko sustava. </td>
         </tr>
     </tbody>
 </table>
@@ -5796,7 +5791,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik je prethodno napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik je prethodno napisao recenziju na odabranu knjigu.</td>
         </tr>
         <tr>
             <td>KORACI</td>
@@ -5829,7 +5824,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
         <tr>
             <td>PREDUVJETI</td>
-            <td>Korisnik je prethodno podigao knjigu preko sustava. Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
+            <td>Korisnik prethodno nije napisao recenziju na odabranu knjigu.</td>
         </tr>
         <tr>
             <td>KORACI</td>
