@@ -487,20 +487,25 @@
     <tbody>
         <tr>
             <td>#1</td>
-            <td>npr. NF03_C04</td>
-            <td>Opis što ne radi</td>
-            <td>Numerirani koraci</td>
-            <td>Ime i prezime</td>
-            <td>Visoka/srednja/niska</td>
-            <td>Visok/srednji/nizak</td>
+            <td>NF01_C05</td>
+            <td>Sučelje nije prilagodljivo korisnikovim potrebama</td>
+            <td>Nema koraka</td>
+            <td>Magdalena Markovinović</td>
+            <td>Visoka</td>
+            <td>Visok</td>
         </tr>
         <tr>
             <td>#2</td>
-            <td>NF03_C05</td>
-            <td>Opis što ne radi</td>
-            <td>Numerirani koraci</td>
-            <td>Ime i prezime</td>
-            <td>Srednja</td>
+            <td>NF01_C06</td>
+            <td>Potrebno dodati automatsko učitavanje ID knjižnie radi kolizije u bazi</td>
+            <td>
+            <ol>
+            <li>Prijaviti se kao administrator</li>
+            <li>Kliknuti gumb "Nova knjižnica"</li>
+            </ol>
+            </td>
+            <td>Magdalena Markovinović</td>
+            <td>Visoka</td>
             <td>Visok</td>
         </tr>
     </tbody>
