@@ -2,9 +2,13 @@
 
 ## Uvod
 
+### Svrha
+
 Ovaj dokument predstavlja plan testiranja nefunkcionalnih zahtjeva za aplikaciju ELibra i dizajniran je s ciljem osiguravanja visoke kvalitete i pouzdanosti softvera. Dokument obuhvaća pregled testnih scenarija, definiranje testnih slučajeva i strategija testiranja te nam pruža okvir za procjenu uspješnosti testiranja sustava. Kroz definiranje ciljeva i metoda testiranja, dokument je osnova za osiguravanje kvalitete i dobrih performansi aplikacije što je ključno za zadovoljstvo korisnika.
 
-### Svrha
+<br>
+
+### Opseg
 
 U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra, fokusirajući se na nefunkcionalne zahtjeve i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja ukoliko ta ograničenja i podaci postoje. U okviru testiranja aplikacije bit će obuhvaćeni sljedeći nefunkcionalni zahtjevi:
 
@@ -14,9 +18,13 @@ U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra
 - **Kompatibilnost softvera**
 - **Sigurnost i privatnost**
 
+Svaki nefunkcionalni zahtjev će biti testiran i dokumentiran čime ćemo osigurati potpunu pokrivenost funkcionalnosti te se uvjeriti da je aplikacija spremna klijentu na korištenje.
+<br>
 
-### Opseg
 ### Dionici
+
+Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri aplikacije koji će testirati aplikaciju te se fokusirati na sve nepravilnosti i nedostatke koji budu prisutni unutar sustava. Sljedeći dionici koji će također utjecati na uspješnost aplikacije su krajnji korisnici koji će pomoću povratnih informacija i slanja sugestija osigurati visoku kvalitetu sustava. Oni se također mogu razvrstati na administratore sustava koji će biti odgovorni za administriranje sustava, zaposlenike knjižnice te članove knjižnica.
+<br>
 
 # Pristup
 
