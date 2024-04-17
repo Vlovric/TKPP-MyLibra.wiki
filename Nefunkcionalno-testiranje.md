@@ -56,7 +56,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 ### Metrike
 
 - Gustoća grešaka: Broj palih testova.
-- Pokrivenost testovima: Svaka funkcionalnosz treba imati minimalno 1 testni slučaj.
+- Pokrivenost testovima: Svaka funkcionalnost treba imati minimalno 1 testni slučaj.
 - Stopa prolaska/pada testova: tolerira se do 40% palih testova.
 
 ### Izvještavanje
