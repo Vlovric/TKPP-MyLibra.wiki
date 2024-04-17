@@ -5,9 +5,7 @@
 ### Svrha
 
 Ovaj dokument predstavlja plan testiranja nefunkcionalnih zahtjeva za aplikaciju ELibra i dizajniran je s ciljem osiguravanja visoke kvalitete i pouzdanosti softvera. Dokument obuhvaća pregled testnih scenarija, definiranje testnih slučajeva i strategija testiranja te nam pruža okvir za procjenu uspješnosti testiranja sustava. Kroz definiranje ciljeva i metoda testiranja, dokument je osnova za osiguravanje kvalitete i dobrih performansi aplikacije što je ključno za zadovoljstvo korisnika.
-
 <br>
-
 ### Opseg
 
 U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra, fokusirajući se na nefunkcionalne zahtjeve i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja ukoliko ta ograničenja i podaci postoje. U okviru testiranja aplikacije bit će obuhvaćeni sljedeći nefunkcionalni zahtjevi:
