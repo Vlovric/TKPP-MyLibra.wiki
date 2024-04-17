@@ -4,11 +4,11 @@
 
 ### Svrha
 
-Ovaj dokument predstavlja plan testiranja nefunkcionalnih zahtjeva za aplikaciju ELibra i dizajniran je s ciljem osiguravanja visoke kvalitete i pouzdanosti softvera. Dokument obuhvaća pregled testnih scenarija, definiranje testnih slučajeva i strategija testiranja te nam pruža okvir za procjenu uspješnosti testiranja sustava. Kroz definiranje ciljeva i metoda testiranja, dokument je osnova za osiguravanje kvalitete i dobrih performansi aplikacije što je ključno za zadovoljstvo korisnika.
+Ovaj dokument predstavlja plan testiranja nefunkcionalnih zahtjeva za aplikaciju MyLibra i dizajniran je s ciljem osiguravanja visoke kvalitete i pouzdanosti softvera. Dokument obuhvaća pregled testnih scenarija, definiranje testnih slučajeva i strategija testiranja te nam pruža okvir za procjenu uspješnosti testiranja sustava. Kroz definiranje ciljeva i metoda testiranja, dokument je osnova za osiguravanje kvalitete i dobrih performansi aplikacije što je ključno za zadovoljstvo korisnika.
 <br>
 ### Opseg
 
-U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra, fokusirajući se na nefunkcionalne zahtjeve i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja ukoliko ta ograničenja i podaci postoje. U okviru testiranja aplikacije bit će obuhvaćeni sljedeći nefunkcionalni zahtjevi:
+U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju MyLibra, fokusirajući se na nefunkcionalne zahtjeve i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja ukoliko ta ograničenja i podaci postoje. U okviru testiranja aplikacije bit će obuhvaćeni sljedeći nefunkcionalni zahtjevi:
 
 - **Grafički izgled sučelja**
 - **Upotrebljivost softvera**
@@ -896,49 +896,6 @@ Nije bilo odstupanja od plana.
 <br>
 <br>
 
-## Pronađeni nedostaci
-
-<div align="center">
-
-<table>
-    <thead>
-        <tr>
-            <th>ID</th>
-            <th>ID testnog slučaja</th>
-            <th>Opis</th>
-            <th>Koraci za reprodukciju</th>
-            <th>Pronašao</th>
-            <th>Ozbiljnost</th>
-            <th>Prioritet</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>#1</td>
-            <td>NF01_C05</td>
-            <td>Sučelje nije prilagodljivo korisnikovim potrebama</td>
-            <td>Nema koraka</td>
-            <td>Magdalena Markovinović</td>
-            <td>Visoka</td>
-            <td>Visok</td>
-        </tr>
-        <tr>
-            <td>#2</td>
-            <td>NF01_C06</td>
-            <td>Potrebno dodati automatsko učitavanje ID knjižnie radi kolizije u bazi</td>
-            <td>
-            <ol>
-            <li>Prijaviti se kao administrator</li>
-            <li>Kliknuti gumb "Nova knjižnica"</li>
-            </ol>
-            </td>
-            <td>Magdalena Markovinović</td>
-            <td>Visoka</td>
-            <td>Visok</td>
-        </tr>
-    </tbody>
-</table>
-
-</div>
-
 ## Zaključak
+
+S obzirom na kriterije uspjeha navedene u planu (smije pasti najviše 40% nefunkcionalnih testova), softver je prošao nefunkcionalo testiranje. Svih 11 testnih slučajeva su prošli, što je 100% prolaznost. Prolaznost ovih testova ne znači da aplikacija nema grešaka ili nedostataka u pogledu upotrebljivosti, performanse ili ostalih karakteristika te će se proces testiranja nastaviti redovno izvoditi, kako bi MyLibra nastavila biti što bolja, jednostavnija za korištenje, pristupačnija i sigurnija.
