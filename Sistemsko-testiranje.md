@@ -3,11 +3,11 @@
 ## Uvod
 ### Svrha
 
-Ovaj dokument predstavlja plan testiranja za aplikaciju ELibra i dizajniran je s ciljem osiguravanja visoke kvalitete i pouzdanosti softvera. Dokument obuhvaća pregled testnih scenarija, definiranje testnih slučajeva i strategija testiranja te nam pruža okvir za procjenu uspješnosti testiranja sustava. Kroz definiranje ciljeva i metoda testiranja, dokument je osnova za osiguravanje kvalitete i dobrih performansi aplikacije što je ključno za zadovoljstvo korisnika. 
+Ovaj dokument predstavlja plan testiranja za aplikaciju MyLibra i dizajniran je s ciljem osiguravanja visoke kvalitete i pouzdanosti softvera. Dokument obuhvaća pregled testnih scenarija, definiranje testnih slučajeva i strategija testiranja te nam pruža okvir za procjenu uspješnosti testiranja sustava. Kroz definiranje ciljeva i metoda testiranja, dokument je osnova za osiguravanje kvalitete i dobrih performansi aplikacije što je ključno za zadovoljstvo korisnika. 
 
 ### Opseg
 
-U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra, fokusirajući se na funkcionalnosti i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja. U okviru testiranja aplikacije bit će obuhvaćene sljedeće funkcionalnosti: <br>
+U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju MyLibra, fokusirajući se na funkcionalnosti i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja. U okviru testiranja aplikacije bit će obuhvaćene sljedeće funkcionalnosti: <br>
 <br>
 - **Administriranje sustava** - Administratori mogu dodavati knjižnice i zaposlenike knjižnica u sustav te ažurirati zaposlenike u slučaju zapošljenja ili odlaska zaposlenika.
 ---
