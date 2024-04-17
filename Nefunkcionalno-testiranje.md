@@ -8,10 +8,10 @@ Ovaj dokument predstavlja plan testiranja nefunkcionalnih zahtjeva za aplikaciju
 
 U ovom dijelu dokumenta će biti razmotren opseg testiranja za aplikaciju ELibra, fokusirajući se na nefunkcionalne zahtjeve i dijelove sustava koji će biti obuhvaćeni testiranjem te će biti definirana neka ograničenja i podaci koji će biti korišteni ili mogu utjecati na proces testiranja ukoliko ta ograničenja i podaci postoje. U okviru testiranja aplikacije bit će obuhvaćeni sljedeći nefunkcionalni zahtjevi:
 
-- **Izgled softvera**
+- **Grafički izgled sučelja**
 - **Upotrebljivost softvera**
 - **Performanse softvera**
-- **Izvođenje softvera i okruženje**
+- **Kompatibilnost softvera**
 - **Sigurnost i privatnost**
 
 
