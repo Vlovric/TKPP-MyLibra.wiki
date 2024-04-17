@@ -761,7 +761,7 @@
             <td>Prošao</td>
         </tr>
         <tr>
-            <td colspan="4">Prosjenča zauzeta memorija je 53.2 MB, što je ispod ograničenja od 100 MB, znači test prolazi. Zauzeta memorija izračunata redom (jedna za po svaku ulogu): 47.1 MB, 52.7 MB, 59.8 MB.</td>
+            <td colspan="4">Prosječna zauzeta memorija je 53.2 MB, što je ispod ograničenja od 100 MB, znači test prolazi. Zauzeta memorija izračunata redom (jedna za po svaku ulogu): 47.1 MB, 52.7 MB, 59.8 MB.</td>
         </tr>
     </tbody>
 </table>
@@ -790,6 +790,53 @@
         </tr>
     </tbody>
 </table>
+
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">NF05</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Opis</th>
+            <th>Testirao</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>C01</td>
+            <td>Niti jedna uloga ne može vidjeti ono što toj ulozi nije namijenjeno</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Prilikom prijave u aplikaciju korisnik će vidjeti samo onaj panel koji je definiran za njegovu ulogu (Member/Employee Panel) te će moći koristiti samo one funkcionalnosti pripisane njegovoj ulozi.</td>
+        </tr>
+        <tr>
+            <td>C02</td>
+            <td>Samo admini imaju uvid u sve knjižnice u sustavu</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Ukoliko se korisnik prijavi kao administrator, imat će panel s različitim opcijama od kojih je jedna opcija "Sve knjižnice" gdje admin može vidjeti listu i detalje svih knjižnica u sustavu.</td>
+        </tr>
+        <tr>
+            <td>C03</td>
+            <td>Svi korisnici koji pripadaju određenoj knjižnici mogu pregledavati i uređivati samo one podatke vezane uz tu knjižnicu</td>
+            <td>Domagoj Hegedušić</td>
+            <td>Prošao</td>
+        </tr>
+        <tr>
+            <td colspan="4">Korisnik vidi knjige, recenzije, posudbe i ostale atribute samo od one knjižnice kojoj je pripisan te ne može vidjeti knjige ili recenzije iz ostalih knjižnica.</td>
+        </tr>
+    </tbody>
+</table>
+
+<br>
+<br>
 
 ## Pronađeni nedostaci
 
