@@ -78,6 +78,8 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 ## Testovi
 
+<div align="center">
+
 ### NF01 - Grafički izgled sučelja
 
 <table>
@@ -181,10 +183,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
     </tbody>
 </table>
-
-<br>
-<br>
-<br>
 
 ### NF02 - Upotrebljivost softvera
 
@@ -453,10 +451,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
     </tbody>
 </table>
 
-<br>
-<br>
-<br>
-
 ### NF04 - Kompatibilnost softvera
 
 <table>
@@ -525,8 +519,6 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
         </tr>
     </tbody>
 </table>
-
-<br>
 
 ### NF05 - Sigurnost i privatnost softvera
 
@@ -656,8 +648,7 @@ Početni dionici u procesu testiranja aplikacije će biti razvojni tim i testeri
 
 <br>
 <br>
-<br>
-
+</div>
 
 
 # Izvještaj o provedenom testiranju
@@ -708,6 +699,8 @@ Nije bilo odstupanja od plana.
 
 
 ## Rezultati testiranja
+
+<div align="center">
 
 <table>
     <thead>
@@ -898,10 +891,14 @@ Nije bilo odstupanja od plana.
     </tbody>
 </table>
 
+</div>
+
 <br>
 <br>
 
 ## Pronađeni nedostaci
+
+<div align="center">
 
 <table>
     <thead>
@@ -941,5 +938,7 @@ Nije bilo odstupanja od plana.
         </tr>
     </tbody>
 </table>
+
+</div>
 
 ## Zaključak
