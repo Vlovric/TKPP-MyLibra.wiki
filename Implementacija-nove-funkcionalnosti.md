@@ -8,12 +8,12 @@
 ## Github Copilot
 ## ChatGPT/Drugi AI
 
-# F14 - Ime funkcionalnosti
+# F15 - Ime funkcionalnosti
 ## Iskustvo sa TDD/TED/kombinacijom pristupom
 ## Github Copilot
 ## ChatGPT/Drugi AI
 
-# F14 - Ime funkcionalnosti
+# F16 - Ime funkcionalnosti
 ## Iskustvo sa TDD/TED/kombinacijom pristupom
 ## Github Copilot
 ## ChatGPT/Drugi AI
