@@ -45,3 +45,10 @@
    - [Rezultati testiranja](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Nefunkcionalno-testiranje#rezultati-testiranja)
    - [Pronađeni nedostaci](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Nefunkcionalno-testiranje#prona%C4%91eni-nedostaci)
    - [Zaključak](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Nefunkcionalno-testiranje#zaklju%C4%8Dak)
+
+# [Analiza programskog koda](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Analiza-programskog-koda)
+### [1. Izračun metrika programskog koda](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Analiza-programskog-koda#izra%C4%8Dun-metrika-programskog-koda)
+### [2. Automatizirana recenzija programskog koda](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Analiza-programskog-koda#automatizirana-recenzija-programskog-koda)
+# [Jedinično testiranje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Jedini%C4%8Dno-testiranje)
+# [Integracijsko testiranje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Integracijsko-testiranje)
+# [Implementacija nova funkcionalnosti](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Implementacija-nove-funkcionalnosti)
