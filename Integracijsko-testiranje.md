@@ -1,0 +1,1 @@
+Svako svoju funkcionalnost
