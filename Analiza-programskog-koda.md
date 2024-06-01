@@ -32,3 +32,30 @@ Vidljivo je kako metode u BookRepository klasi zahtjevaju refaktoriranje jer ima
 
 
 # Automatizirana recenzija programskog koda
+
+## F03, F08, F09
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+Rezultati za DataAccessLayer
+
+[![DataAccessLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorBookRepositoryAnalysis.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorBookRepositoryAnalysis.png)
+
+Rezultati za PresentationLayer
+
+[![PresentationLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis1.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis1.png)
+
+[![PresentationLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis2.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis2.png)
+
+[![PresentationLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis3.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis3.png)
+
+[![PresentationLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis4.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis4.png)
+
+[![PresentationLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis5.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/66a7a46f5407eb4102b4a438fe10fe7e714847b3/Documentation/ViktorPresentationLayerAnalysis5.png)
+
+</div>
+
+### Zaključak
+Sve "is null on at least one execution path" poruke upozorenja se događaju zbog korištenja metode FirstOrDefault u situacijama gdje je sigurno da će se pronaći željeni povratni podatak. Informacijske poruke su gotovo sve "naming rule violation" zbog konvencije imenovanja grafičkih elemenata koji počinju sa malim slovom poput "btn".
