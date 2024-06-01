@@ -130,7 +130,9 @@ RestoreMembership - 21 linija
 **DataAccesLayer**
 
 Posjeduje nekoliko rubnih slučajeva:
+
 EmployeeRepository -> Add 20 redova
+
 MemberRepository -> DeleteMember 18 redova
 
 **PresentationLayer**
@@ -138,8 +140,11 @@ MemberRepository -> DeleteMember 18 redova
 U ovom dijelu sustava ima par metoda koje imaju mrvicu više linija koda:
 
 Klasa `UcMemberMenagment` ima 266 linija koda, a `UcRegisterMember` 356. Razlog tome su i neke ugrađene klase koje se ne mogu refaktorirati. Od kritičnih metoda imamo:
+
 CheckUniqueConstraints -  23 (blizu granice)
+
 btnSave_Click - 29 redova, **Prelazi referentnu vrijednost** (potrebno refaktorirati)
+
 btn_DeleteMembeer_Click 20 redova
 
 Ima dosta metoda koje prelaze 15 linija koda pa bi se kod njih moglo razmotriti refaktoriranje.
