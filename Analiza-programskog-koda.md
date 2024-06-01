@@ -44,11 +44,27 @@ Vidljivo je kako metode u BookRepository klasi zahtjevaju refaktoriranje jer ima
 
 <div align="center">
 
+Rezultati za BussinesLogicLayer
+
+![AdminService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/3b10c80c-81c9-4872-affb-131ef18fa3e5)
+
 ![EmployeeService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/055a8655-26f8-4d86-a149-667af56f3cf7)
 
 ![MemberServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/037b5312-1a45-4569-9ad0-65aa3c52482d)
 
 ![NotificationServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/2ee07b18-3932-4a14-b2f8-cac152755915)
+
+Rezultati za DataAccesLayer
+
+![admin data acees metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/428f4a4c-b99b-43a7-860d-1fbcd38b19b9)
+
+![employee data metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/06a7c3a9-42b0-483e-9e32-c2d40e2d1151)
+
+![memeber and notif data metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/02e80dc5-d07a-4b82-9034-d76e376c1e27)
+
+Rezultati za PresentationLayer
+
+![presentation metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/c490b000-2688-4502-b505-9bf547030be6)
 
 
 </div>
