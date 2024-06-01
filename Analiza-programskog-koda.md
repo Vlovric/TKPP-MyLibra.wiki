@@ -44,6 +44,13 @@ Vidljivo je kako metode u BookRepository klasi zahtjevaju refaktoriranje jer ima
 
 <div align="center">
 
+![EmployeeService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/055a8655-26f8-4d86-a149-667af56f3cf7)
+
+![MemberServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/037b5312-1a45-4569-9ad0-65aa3c52482d)
+
+![NotificationServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/2ee07b18-3932-4a14-b2f8-cac152755915)
+
+
 </div>
 
 ### Indeks održavljivosti
@@ -61,6 +68,8 @@ Vidljivo je kako metode u BookRepository klasi zahtjevaju refaktoriranje jer ima
 <div align="center">
 
 ## F02, F06, F07
+
+
 
 </div>
 
