@@ -44,29 +44,6 @@ Vidljivo je kako metode u BookRepository klasi zahtjevaju refaktoriranje jer ima
 
 <div align="center">
 
-Rezultati za BussinesLogicLayer
-
-![AdminService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/3b10c80c-81c9-4872-affb-131ef18fa3e5)
-
-![EmployeeService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/055a8655-26f8-4d86-a149-667af56f3cf7)
-
-![MemberServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/037b5312-1a45-4569-9ad0-65aa3c52482d)
-
-![NotificationServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/2ee07b18-3932-4a14-b2f8-cac152755915)
-
-Rezultati za DataAccesLayer
-
-![admin data acees metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/428f4a4c-b99b-43a7-860d-1fbcd38b19b9)
-
-![employee data metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/06a7c3a9-42b0-483e-9e32-c2d40e2d1151)
-
-![memeber and notif data metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/02e80dc5-d07a-4b82-9034-d76e376c1e27)
-
-Rezultati za PresentationLayer
-
-![presentation metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/c490b000-2688-4502-b505-9bf547030be6)
-
-
 </div>
 
 ### Indeks održavljivosti
@@ -85,27 +62,91 @@ Rezultati za PresentationLayer
 
 ## F02, F06, F07
 
-
-
 </div>
 
 ### Slike rezultata za funkcionalnosti
 
 <div align="center">
 
+### Rezultati za BussinesLogicLayer
+
+![AdminService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/3b10c80c-81c9-4872-affb-131ef18fa3e5)
+
+![EmployeeService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/055a8655-26f8-4d86-a149-667af56f3cf7)
+
+![MemberServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/037b5312-1a45-4569-9ad0-65aa3c52482d)
+
+![NotificationServise](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/2ee07b18-3932-4a14-b2f8-cac152755915)
+
+### Rezultati za DataAccesLayer
+
+![admin data acees metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/428f4a4c-b99b-43a7-860d-1fbcd38b19b9)
+
+![employee data metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/06a7c3a9-42b0-483e-9e32-c2d40e2d1151)
+
+![memeber and notif data metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/02e80dc5-d07a-4b82-9034-d76e376c1e27)
+
+### Rezultati za PresentationLayer
+
+![presentation metrics](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/c490b000-2688-4502-b505-9bf547030be6)
+
+
 </div>
 
 ### Indeks održavljivosti
 
+Ne postoji klasa koja ima indeks ispod 60 što znači da su dobro održive.
+
 ### Ciklomatska složenost
+
+**BussinesLogicLayer**
+Najnižu ciklomatsku složenost ima AdministratorService sa rekordnih 2 boda razine složenosti, tako spada u ednostavan i lako razumljiv kôd. Isto takvu složenost dijeli NotificationService sa 7 bodova.
+Iza njega nalazi se EmployeeServise sa ukupno 16 bodova što je indikazija zaumjereno složeni kod. Najveći broj bodova nosu MemberService koji vidno ima najviše metoda (46), ali još uvjek ne izlazi iz granica prihvatlivosti, time spada u složeni kod s potencijalom za večiku količinu grešaka. Najveća složenost koje metode imaju je 4.
+
+**PresentationLayer**
+Ovdje postoje neke metode ugrađene metode koje su složenije, ali se na njih ne može utjecati.
 
 ### Dubina nasljeđivanja
 
+Ne postoji niti jedna klasa koja ima dubinu povezivanja veću od 1 tako je i sama dubina nasljeđivanja optimalna.
+
 ### Povezanost klasa
+
+**BussinesLogicLayer**
+U EmployeeService servisu niti jedna metoda ne izlazi iz referentnih vrijednosti. postoje neke sa umjerenom razinom povezanosti, ali niti jedna ne prelazi preko 9. Pošto je takvih metoda dosta, trebalo bi se razmotriti refaktoriranje nekih od njih.
+MemberService ima dosta metoda sa umjerenom razinom povezanosti te jednu koja prelazi u visokoj razini. Metoda CheckMembershipDateLogin ima 11 pozevanosti u klasama, izlazi iz referentnog razreda i bilo bi dobro refaktorirati ju.
+Kod NotificationService ne sadrži metodu koja ima više og 6 povezano sti među klasama i to samo kod jedne metode. Tu se čak nebi trebalo puno razmišljati o refaktoriranj, jedino ako nam je cilj imati ne više od 5 povezanosti po metodi.
+AdministratorService se u ovom kontekstu ne treba ni spominjati jer je najmanja.
+
+U ostalim razinama (layer-ima) nema vidno većih povezanosti.
 
 ### Broj linija izvornog koda i broj linija izvršnog koda
 
+**BussinesLogicLayer**
+
+Klasa `MemberService` ima 241 liniju koda. od toga je rubna klasa:
+RestoreMembership - 21 linija
+
+**DataAccesLayer**
+
+Posjeduje nekoliko rubnih slučajeva:
+EmployeeRepository -> Add 20 redova
+MemberRepository -> DeleteMember 18 redova
+
+**PresentationLayer**
+
+U ovom dijelu sustava ima par metoda koje imaju mrvicu više linija koda:
+
+Klasa `UcMemberMenagment` ima 266 linija koda, a `UcRegisterMember` 356. Razlog tome su i neke ugrađene klase koje se ne mogu refaktorirati. Od kritičnih metoda imamo:
+CheckUniqueConstraints -  23 (blizu granice)
+btnSave_Click - 29 redova, **Prelazi referentnu vrijednost** (potrebno refaktorirati)
+btn_DeleteMembeer_Click 20 redova
+
+Ima dosta metoda koje prelaze 15 linija koda pa bi se kod njih moglo razmotriti refaktoriranje.
+
 ### Zaključak
+
+Prema prethodnim podacima vidljivo je da je kod relativno dobro strukturiran, razumljiv i lagan za održavati. Svakako bi se trebalo pobrinuti za one metode koje prelaze referentne razrede, ali je dobro pto ih za sada nema puno. Klase i metode na rubnim slučajevima bi trebalo malo bolje razmotirti. Najveći teret koda je na prezentacijskom sloju i sloju logike.
 
 <div align="center">
 
