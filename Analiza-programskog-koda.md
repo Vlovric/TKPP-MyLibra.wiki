@@ -1,3 +1,34 @@
 # Izračun metrika programskog koda
 
+## F03, F08, F09
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+[![BusinessLogicLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/ba0363fd0526ac2e8e136b7d065f04ad13323022/Documentation/ViktorBLLMetrics.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/ba0363fd0526ac2e8e136b7d065f04ad13323022/Documentation/ViktorBLLMetrics.png)
+
+[![DataAccessLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/ba0363fd0526ac2e8e136b7d065f04ad13323022/Documentation/ViktorDALMetrics.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/ba0363fd0526ac2e8e136b7d065f04ad13323022/Documentation/ViktorDALMetrics.png)
+
+</div>
+
+### Indeks održavljivosti
+Nijedan dio koda ne izlazi iz opsega referentnih vrijednosti za dobru održavljiovost programskog koda, no metode sa najnižim indeksom održavljivosti su BookRepository metode Add sa 55 i Update sa 50.
+
+### Ciklomatska složenost
+Nijedan dio koda ne iskače iz referentnih vrijednosti.
+
+### Dubina nasljeđivanja
+Nijedan dio koda ne iskače iz referentnih vrijednosti.
+
+### Povezanost klasa
+DataAccessLayer BookRepository metode GetArchive, GetBooksByGenre, GetBooksByAuthor, GetBooksByYear i GetMostPopularBooks imaju vrijednost 13, a GetWishlistBooksForMember ima 17 kao vrijednost povezanosti klasa čime te metode iskaču iz referentnih vrijednosti i imaju visoku razinu povezanosti.
+
+### Broj linija izvornog koda i broj linija izvršnog koda
+Metode koje svojim brojem linija izvornog koda iskaču iz referentnih vrijednosti su DataAccessLayer BookRepository metode InsertNewCopies sa 30 linija, Update sa 32 linije, GetBooksByGenre 27 linija, GetBooksByAuthor 29 linija i GetWishlistBooksForMember sa 26 linija.
+
+### Zaključak
+Vidljivo je kako metode u BookRepository klasi zahtjevaju refaktoriranje jer imaju mali indeks održavljivosti, veliku povezanost klasa i velik broj linija. To je iz razloga jer su u tim klasama odvija poslovna logika koja bi se trebala odvijati u Service klasama BusinessLogicLayer-a. Nakon refaktoriranja ovih metoda i prebacivanja logike u BusinessLogicLayer Service klase, kod bi trebao postati lakše održiv i čišći.
+
+
 # Automatizirana recenzija programskog koda
