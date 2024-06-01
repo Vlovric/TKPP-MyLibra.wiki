@@ -1,6 +1,10 @@
 # Izračun metrika programskog koda
 
+<div align="center">
+
 ## F03, F08, F09
+
+</div>
 
 ### Slike rezultata za funkcionalnosti
 
@@ -30,10 +34,88 @@ Metode koje svojim brojem linija izvornog koda iskaču iz referentnih vrijednost
 ### Zaključak
 Vidljivo je kako metode u BookRepository klasi zahtjevaju refaktoriranje jer imaju mali indeks održavljivosti, veliku povezanost klasa i velik broj linija. To je iz razloga jer su u tim klasama odvija poslovna logika koja bi se trebala odvijati u Service klasama BusinessLogicLayer-a. Nakon refaktoriranja ovih metoda i prebacivanja logike u BusinessLogicLayer Service klase, kod bi trebao postati lakše održiv i čišći.
 
+<div align="center">
+
+## F01, F04, F05
+
+</div>
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+</div>
+
+### Indeks održavljivosti
+
+### Ciklomatska složenost
+
+### Dubina nasljeđivanja
+
+### Povezanost klasa
+
+### Broj linija izvornog koda i broj linija izvršnog koda
+
+### Zaključak
+
+<div align="center">
+
+## F02, F06, F07
+
+</div>
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+</div>
+
+### Indeks održavljivosti
+
+### Ciklomatska složenost
+
+### Dubina nasljeđivanja
+
+### Povezanost klasa
+
+### Broj linija izvornog koda i broj linija izvršnog koda
+
+### Zaključak
+
+<div align="center">
+
+## F10, F11, F12
+
+</div>
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+</div>
+
+### Indeks održavljivosti
+
+### Ciklomatska složenost
+
+### Dubina nasljeđivanja
+
+### Povezanost klasa
+
+### Broj linija izvornog koda i broj linija izvršnog koda
+
+### Zaključak
+
+
+
 
 # Automatizirana recenzija programskog koda
 
+<div align="center">
+
 ## F03, F08, F09
+
+</div>
 
 ### Slike rezultata za funkcionalnosti
 
@@ -59,3 +141,46 @@ Rezultati za PresentationLayer
 
 ### Zaključak
 Sve "is null on at least one execution path" poruke upozorenja se događaju zbog korištenja metode FirstOrDefault u situacijama gdje je sigurno da će se pronaći željeni povratni podatak. Informacijske poruke su gotovo sve "naming rule violation" zbog konvencije imenovanja grafičkih elemenata koji počinju sa malim slovom poput "btn".
+
+
+<div align="center">
+
+## F01, F04, F05
+
+</div>
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+</div>
+
+### Zaključak
+
+<div align="center">
+
+## F02, F06, F07
+
+</div>
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+</div>
+
+### Zaključak
+
+<div align="center">
+
+## F10, F11, F12
+
+</div>
+
+### Slike rezultata za funkcionalnosti
+
+<div align="center">
+
+</div>
+
+### Zaključak
