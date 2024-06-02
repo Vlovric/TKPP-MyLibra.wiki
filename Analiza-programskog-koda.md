@@ -268,7 +268,7 @@ Niska kritičnost:
 Upozorenja o beskorisnim samododjelama (S1656), nekorištenim privatnim metodama (S1144) i postavljanju polja samo za čitanje (S2933) manje su kritična, ali bi ih ipak trebalo popraviti kako bi se poboljšala čitljivost koda, lakoća održavanja i pouzdanost.
 
 
-Rješavanje ovih problema poboljšat će ukupnu kvalitetu, izvedbu i mogućnost održavanja vašeg koda.
+Rješavanje ovih problema poboljšat će ukupnu kvalitetu, izvedbu i mogućnost održavanja koda.
 
 <div align="center">
 
