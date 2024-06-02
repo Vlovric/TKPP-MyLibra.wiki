@@ -236,6 +236,20 @@ Sve "is null on at least one execution path" poruke upozorenja se događaju zbog
 
 ### Slike rezultata za funkcionalnosti
 
+Rezultati za DataAccessLayer
+
+![DataAcces layer errors](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/e17ac0c3-45fe-4214-ae96-d8b72bc63721)
+
+Rezultati za BussinesLogicLayer
+
+![Bussines loggic errors](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/81fac02a-140c-4927-bf56-4e5778c94daa)
+
+Rezultati za PresentationLayer
+
+![Pesentation layer warnings 1](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/dd41847f-785a-4070-859b-6ab34b690318)
+
+![presentation layer warningss 2](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/423b2176-f2fe-4ce4-8766-17bb9046ebb5)
+
 <div align="center">
 
 </div>
