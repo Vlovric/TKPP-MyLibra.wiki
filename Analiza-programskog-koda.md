@@ -256,6 +256,20 @@ Rezultati za PresentationLayer
 
 ### Zaključak
 
+Ova upozorenja možemo svrstati u tri kategorije:
+
+Visoka kritičnost:
+Upozorenja o mogućim nultim referencama (S2259) u DataAccessLayer i BussinessLogicLayer kritična su i moraju se popraviti kako bi se spriječile pogreške tijekom izvođenja i osigurala stabilnost programa.
+
+Umjerena kritičnost:
+Upozorenja u vezi s upotrebom metode Find (S6602), svojstva Count (S2971), određivanja DateTimeKind (S6562) i izbjegavanja beskorisnih ToList poziva (S2971) važna su za optimiziranje performansi i sprječavanje potencijalnih grešaka, pa ih treba odmah riješiti.
+
+Niska kritičnost:
+Upozorenja o beskorisnim samododjelama (S1656), nekorištenim privatnim metodama (S1144) i postavljanju polja samo za čitanje (S2933) manje su kritična, ali bi ih ipak trebalo popraviti kako bi se poboljšala čitljivost koda, lakoća održavanja i pouzdanost.
+
+
+Rješavanje ovih problema poboljšat će ukupnu kvalitetu, izvedbu i mogućnost održavanja vašeg koda.
+
 <div align="center">
 
 ## F10, F11, F12
