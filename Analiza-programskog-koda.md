@@ -108,10 +108,12 @@ Ne postoji klasa koja ima indeks ispod 60 što znači da su dobro održive.
 ### Ciklomatska složenost
 
 **BussinesLogicLayer**
+
 Najnižu ciklomatsku složenost ima AdministratorService s rekordnih 2 boda razine složenosti, tako spada u jednostavan i lako razumljiv kôd. Isto takvu složenost dijeli NotificationService sa 7 bodova.
 Iza njega nalazi se EmployeeServise s ukupno 16 bodova što je indikacija za umjereno složeni kod. Najveći broj bodova nosu MemberService koji vidno ima najviše metoda (46), ali još uvjek ne izlazi iz granica prihvatljivosti, time spada u složeni kod s potencijalom za veliku količinu grešaka. Najveća složenost koje metode imaju je 4.
 
 **PresentationLayer**
+
 Ovdje postoje neke metode ugrađene metode koje su složenije, ali se na njih ne može utjecati.
 
 ### Dubina nasljeđivanja
@@ -121,6 +123,7 @@ Ne postoji niti jedna klasa koja ima dubinu povezivanja veću od 1 tako je i sam
 ### Povezanost klasa
 
 **BussinesLogicLayer**
+
 U EmployeeService servisu niti jedna metoda ne izlazi iz referentnih vrijednosti. postoje neke s umjerenom razinom povezanosti, ali niti jedna ne prelazi preko 9. Pošto je takvih metoda dosta, trebalo bi se razmotriti refaktoriranje nekih od njih.
 MemberService ima dosta metoda s umjerenom razinom povezanosti te jednu koja prelazi u visokoj razini. Metoda CheckMembershipDateLogin ima 11 povezanosti u klasama, izlazi iz referentnog razreda i bilo bi dobro refaktorirati ju.
 Kod NotificationService ne sadrži metodu koja ima više og 6 povezanosti među klasama i to samo kod jedne metode. Tu se čak ne bi trebalo puno razmišljati o refaktoriranju, jedino ako nam je cilj imati ne više od 5 povezanosti po metodi.
