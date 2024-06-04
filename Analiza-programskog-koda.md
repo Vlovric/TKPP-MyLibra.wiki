@@ -40,7 +40,7 @@ DataAccessLayer `BookRepository` metode `GetArchive`, `GetBooksByGenre`, `GetBoo
 Metode koje svojim brojem linija izvornog koda iskaču iz referentnih vrijednosti su DataAccessLayer `BookRepository` metode `InsertNewCopies` sa 30 linija, `Update` sa 32 linije, `GetBooksByGenre` 27 linija, `GetBooksByAuthor` 29 linija i `GetWishlistBooksForMember` sa 26 linija. PresentationLayer `UcAddBook` metoda `btnSave_Click` ima 75 linija koda čime daleko premašuje referentnu vrijednost. 
 
 ### Zaključak
-Vidljivo je kako metode u `BookRepository` klasi zahtjevaju refaktoriranje jer imaju mali indeks održavljivosti, veliku povezanost klasa i velik broj linija. To je iz razloga jer su u tim klasama odvija poslovna logika koja bi se trebala odvijati u Service klasama BusinessLogicLayer-a. Nakon refaktoriranja ovih metoda i prebacivanja logike u BusinessLogicLayer `Service` klase, kod bi trebao postati lakše održiv i čišći. Jedina PresentationLayer metoda koja zahtijeva refaktoriranje je `UcAddBook` metoda `btnSave_Click` zbog svog velikog broja linija koda i povezanosti klasa.
+Vidljivo je kako metode u `BookRepository` klasi zahtjevaju refaktoriranje jer imaju mali indeks održavljivosti, veliku povezanost klasa i velik broj linija. To je iz razloga jer su u tim klasama odvija poslovna logika koja bi se trebala odvijati u Service klasama BusinessLogicLayer-a. Nakon refaktoriranja ovih metoda i prebacivanja logike u BusinessLogicLayer `Service` klase, kod bi trebao postati lakše održiv i čišći. Jedina PresentationLayer metoda koja zahtijeva refaktoriranje je `UcAddNewBook` metoda `btnSave_Click` zbog svog velikog broja linija koda i povezanosti klasa.
 
 <div align="center">
 
