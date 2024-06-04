@@ -34,7 +34,7 @@ Nijedan dio koda ne iskače iz referentnih vrijednosti.
 Nijedan dio koda ne iskače iz referentnih vrijednosti.
 
 ### Povezanost klasa
-DataAccessLayer `BookRepository` metode `GetArchive`, `GetBooksByGenre`, `GetBooksByAuthor`, `GetBooksByYear` i `GetMostPopularBooks` imaju vrijednost 13, a `GetWishlistBooksForMember` ima 17 kao vrijednost povezanosti klasa čime te metode iskaču iz referentnih vrijednosti i imaju visoku razinu povezanosti. PresentationLayer `UcAddBook` metoda `btnSave_Click`ima vrijednost 18 što upućuje da ju treba refaktorirati.
+DataAccessLayer `BookRepository` metode `GetArchive`, `GetBooksByGenre`, `GetBooksByAuthor`, `GetBooksByYear` i `GetMostPopularBooks` imaju vrijednost 13, a `GetWishlistBooksForMember` ima 17 kao vrijednost povezanosti klasa čime te metode iskaču iz referentnih vrijednosti i imaju visoku razinu povezanosti. PresentationLayer `UcAddNewBook` metoda `btnSave_Click`ima vrijednost 18 što upućuje da ju treba refaktorirati.
 
 ### Broj linija izvornog koda i broj linija izvršnog koda
 Metode koje svojim brojem linija izvornog koda iskaču iz referentnih vrijednosti su DataAccessLayer `BookRepository` metode `InsertNewCopies` sa 30 linija, `Update` sa 32 linije, `GetBooksByGenre` 27 linija, `GetBooksByAuthor` 29 linija i `GetWishlistBooksForMember` sa 26 linija. PresentationLayer `UcAddBook` metoda `btnSave_Click` ima 75 linija koda čime daleko premašuje referentnu vrijednost. 
