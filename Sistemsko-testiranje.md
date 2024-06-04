@@ -8456,7 +8456,7 @@ Nije bilo odstupanja od plana.
         <tr>
             <td>#22</td>
             <td>F03_S01_C06</td>
-            <td>Prihvaća se negativan broj kao unos broja stranica a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
+            <td>Prihvaća se negativan broj kao unos broja primjeraka a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
             <td>
                 <ol>
                     <li>Zaposlenik se prijavi sa "mmarkic" i "12345"</li>
