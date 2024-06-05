@@ -172,7 +172,18 @@ Prema prethodnim podacima vidljivo je da je kod relativno dobro strukturiran, ra
 
 ### Slike rezultata za funkcionalnosti
 
-<div align="center">
+Rezultati za BussinesLogicLayer
+
+[![BusinessLogicLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/8dab053198b63c925b1fe7c4d343d8b2e0dd9c90/Documentation/MA_BussinessLayer.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/8dab053198b63c925b1fe7c4d343d8b2e0dd9c90/Documentation/MA_BussinessLayer.png)
+
+Rezultati za DataAccessLayer 
+
+[![DataAccessLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/8dab053198b63c925b1fe7c4d343d8b2e0dd9c90/Documentation/MA_DataAccessLayer.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/8dab053198b63c925b1fe7c4d343d8b2e0dd9c90/Documentation/MA_DataAccessLayer.png)
+
+Rezultati za PresentationLayer
+
+[![PresentationLayer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/8dab053198b63c925b1fe7c4d343d8b2e0dd9c90/Documentation/MA_PresentationLayer.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/8dab053198b63c925b1fe7c4d343d8b2e0dd9c90/Documentation/MA_PresentationLayer.png)
+
 
 </div>
 
