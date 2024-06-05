@@ -107,7 +107,11 @@ Većina metoda su unutar referentne vrijednost od <=15 linija koda. Neke od krit
 
 Te metode će se svakako refaktorirati, a metode između 15 i 25 samo ako je potrebno. Zadnje 3 metode također su spomenute kod povezanosti klasa, tako da bi se oba problema mogla riješiti u isto vrijeme.
 
+Neke klase imaju više od 200 linija koda, no to se neće refaktorirati jer bi zahtjevalo puno veću i jaču koordinaciju više članova tima, a ovo je samo okvirno pravilo.
+
 ### Zaključak
+
+Iz rezultata analize koda vidljivo je kako je većinom dobro strukturiran, no postoje metode koje će se trebati refaktorirati. Većinom su to metode klase `BorrowRepository` te pojedine iz drugih klasa, što i ima smisla jer je logika oko posudbi kompleksna. Najjednostavnije rješenje za neke od ovih problema je izdvojiti neku internu logiku metoda u zasebne "pomoćne" metode. To će smanjiti broj linija koda po metodi i povezanost klasa za svaku od gore navedenih metoda.
 
 <div align="center">
 
