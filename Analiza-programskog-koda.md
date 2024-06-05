@@ -64,21 +64,38 @@ Rezultati za PresentationLayer
 
 ### Indeks održavljivosti
 
-Indeks održavljivosti za svaku metodu unutar je referentnih vrijednosti (dobra održavljivost od 20 do 100). Najmanji indeks održavljivosti, 50, imaju metode Add() i Update() klase BorrowRepository. Metode su sljedeće:
+Indeks održavljivosti za svaku metodu unutar je referentnih vrijednosti (dobra održavljivost od 20 do 100). Najmanji indeks održavljivosti, 50, imaju metode `Add` i `Update` klase `BorrowRepository`. Metode su sljedeće:
 
 ![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/146dcf76-c388-43cb-bf5a-e08cbdfc9377)
 ![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/d22ae9a3-17f5-478a-a428-44d5552c70f3)
 
 ### Ciklomatska složenost
 
-Ciklomatska složenost ne iskače iz referentnih vrijednosti (<10), što znači da je kod jednostavan i lako razumljiv. Najveću ciklomatsku složenost imaju metode UpdateBorrowStatus() i UpdateBorrowStatusAsync() klase BorrowRepository, sa ciklomatskom složenosti od 8. Metode i izgledaju kompleksno:
+Ciklomatska složenost ne iskače iz referentnih vrijednosti (<10), što znači da je kod jednostavan i lako razumljiv. Najveću ciklomatsku složenost imaju metode `UpdateBorrowStatus` i `UpdateBorrowStatusAsync` klase `BorrowRepository`, sa ciklomatskom složenosti od 8. Metode i izgledaju kompleksno:
 
 ![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/68f7cc2a-9c03-4252-a8c2-35f41c7bec99)
 ![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/a3a33204-7068-4616-9107-a05db83680bb)
 
 ### Dubina nasljeđivanja
 
+Dubina nasljeđivanja uvijek je u referentnim vrijednostima (od 0 do 3), što znači da je optimalna.
+
 ### Povezanost klasa
+
+Povezanost klasa većinom je ispod 10, što znači da je niska ili umjerena, no imaju neke metode koje prelaze tu granicu:
+- Metoda `AddNewBorrow` klase `BorrowService` sa povezanosti 10
+- Metoda `DeleteLibrary` klase `LibraryService` sa povezanosti 15
+- Metoda `CheckMembershipDateLogin` klase `MemberService` sa povezanosti 11
+- Metoda `GetAllBorrowsForLibraryAsync(Library)` klase `BorrowRepository` sa povezanosti 13
+- Metoda `GetAllBorrowsForLibraryAsync(int)` klase `BorrowRepository` sa povezanosti 12
+- Metoda `GetBorrowsForLibraryByStatusAsync(Library, BorrowStatus)` klase `BorrowRepository` sa povezanosti 14
+- Metoda `GetBorrowsForLibraryByStatusAsync(int, BorrowStatus)` klase `BorrowRepository` sa povezanosti 13
+- Metoda `UpdateBorrowStatusAsync` klase `BorrowRepository` sa povezanosti 13
+- Metoda `UpdateBorrowStatus` klase `BorrowRepository` sa povezanosti 12
+- Metoda `Add` klase `BorrowRepository` sa povezanosti 12
+- Metoda `Update` klase `BorrowRepository` sa povezanosti 12
+
+Ove metode svakako će trebati refaktorirati i popraviti.
 
 ### Broj linija izvornog koda i broj linija izvršnog koda
 
