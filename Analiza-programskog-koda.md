@@ -99,6 +99,14 @@ Ove metode svakako će trebati refaktorirati i popraviti.
 
 ### Broj linija izvornog koda i broj linija izvršnog koda
 
+Većina metoda su unutar referentne vrijednost od <=15 linija koda. Neke od kritičnih koji ispadaju izvan vrijednosti od <=25 linija koda:
+- Metoda `AddNewBorrow` klase `BorrowService` s 26 linija koda
+- Metoda `UpdateBorrowStatusAsync` klase `BorrowRepository` sa 35 linija koda
+- Metoda `UpdateBorrowStatus` klase `BorrowRepository` sa 33 linije koda
+- Metoda `Add` klase `BorrowRepository` sa povezanosti 32 linije koda
+
+Te metode će se svakako refaktorirati, a metode između 15 i 25 samo ako je potrebno. Zadnje 3 metode također su spomenute kod povezanosti klasa, tako da bi se oba problema mogla riješiti u isto vrijeme.
+
 ### Zaključak
 
 <div align="center">
