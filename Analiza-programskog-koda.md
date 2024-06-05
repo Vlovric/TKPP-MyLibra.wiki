@@ -46,11 +46,19 @@ Vidljivo je kako metode u `BookRepository` klasi zahtjevaju refaktoriranje jer i
 
 ## F01, F04, F05
 
-</div>
-
 ### Slike rezultata za funkcionalnosti
 
-<div align="center">
+Rezultati za BusinessLogicLayer
+
+![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/ba562995-932b-402d-bd52-3d2f4f492c15)
+
+Rezultati za DataAccessLayer
+
+![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/a454e706-2ddb-4ad0-839c-93d2688db57f)
+
+Rezultati za PresentationLayer
+
+![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/9a83f391-5c10-4887-905c-5bf2bffc193c)
 
 </div>
 
