@@ -298,6 +298,18 @@ Sve "is null on at least one execution path" poruke upozorenja se događaju zbog
 
 ## F01, F04, F05
 
+Rezultati za DataAccessLayer
+
+
+
+Rezultati za BusinessLogicLayer
+
+
+
+Rezultati za PresentationLayer
+
+
+
 </div>
 
 ### Slike rezultata za funkcionalnosti
