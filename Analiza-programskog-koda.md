@@ -314,6 +314,8 @@ Rezultati za PresentationLayer
 
 ### Zaključak
 
+Postoji dosta grešaka oblika "_nešto_ is null on at least one execution path", što znači da metode nekad vraćaju null vrijednost. Dosta tih vraćanje je namjerno napravljeno, odnosno kod samog poziva te metode se provjerava je li null. To bi se potencijalno moglo zamijeniti da te metode bacaju iznimku, no za sada će fokus biti na popravljanju ostalih javljenih grešaka dobivenih SonarLint analzom.
+
 <div align="center">
 
 ## F02, F06, F07
