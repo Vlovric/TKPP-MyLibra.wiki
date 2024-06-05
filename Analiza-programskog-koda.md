@@ -189,16 +189,27 @@ Rezultati za PresentationLayer
 
 ### Indeks održavljivosti
 
+Skoro sve klase imaju indeks održavljivosti oko 80, osim `ucStatistics` koja ima najmanji indeks, a to je 53, međutim to je još uvijek u rangu indeksa dobre održivosti.
+
 ### Ciklomatska složenost
+
+`ReviewRepository` klasa ima ciklomatsku složenost 15 što nam govori da je klasa umjereno složena. Pod umjerenu složenost još spadaju i `ucNewReview` te `ucReviewsList`. Nijedna druga klasa ne prelazi umjerenu složenost osim `ucStatistics` koja ima vrijednost 41, ali to je zato što se većina elemenata na toj formi generira programatski, a ne u dizajneru. Ovo je indikacija za složeni kod s potencijalno velikim brojem grešaka, međutim s obzirom da je to samo programatsko generiranje elemenata na formi te nije povezano s nikakvim drugim dijelovima koda, smatram da ne bi trebalo biti problema.
 
 ### Dubina nasljeđivanja
 
+Dubina nasljeđivanja je optimalna za sve klase.
+
 ### Povezanost klasa
+
+Postoje neke metode koje imaju umjerenu razinu povezanosti, a to su `GetMostPopularGenres` (6), `GetReviewsForMemberAndBook` (6), `GetReviewsForBook` (9) za koje bi trebalo razmisliti o refaktoriranju. Jedna metoda koja odstupa je `GetReviewCount` koja ima vrijednost 12 i za koju bi svakako trebalo smanjiti povezanost.
 
 ### Broj linija izvornog koda i broj linija izvršnog koda
 
+Jedina klasa koja odstupa od referentne vrijednosti je `ucStatistics` sa 363 linije koda, ali opet napominjem da je to zato što se elementi na formi generiraju programatski te nisu povezani ni s jednim drugim dijelovima sustava pa smatram da refaktoriranje nije potrebno.
+
 ### Zaključak
 
+Iz analize je vidljivo da je kod relativno dobro strukturiran, iako neke klase i metode zahtijevaju refaktoriranje. Jedina klasa koja ispada iz većine referentnih vrijednosti je `ucStatistics` klasa zbog ugrađenih metoda koje mogu biti složenije, međutim logika koda nije teška za shvatiti. Unatoč tomu, svejedno treba razmisliti o refaktoriranju te klase i metoda unutar nje.
 
 
 
