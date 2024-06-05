@@ -8353,36 +8353,7 @@ Nije bilo odstupanja od plana.
             <td>Visoka</td>
             <td>Srednji</td>
         </tr>
-        <tr>
             <td>#15</td>
-            <td>F02_S01_C01</td>
-            <td>Na skočnom prozoru se ne prijavljuje odgoarajuća poruka. Ispisuje se "Unešeni krivi korisnički podaci" umjesto "Unijeli ste krivo korisničko ime!"</td>
-            <td>
-                <ol>
-                    <li>Uneseno "noUsername" u polje za unos korisničkog imena</li>
-                    <li>Uneseno "cindricka123" u polje za unos lozinke.</li>
-                    <li>Pritisnut gumb "Prijava"</li>
-                </ol>
-            </td>
-            <td>Magdalena Markovinović</td>
-            <td>Niska</td>
-            <td>Nizak</td>
-        </tr>
-        <tr>
-            <td>#16</td>
-            <td>F04_S01_C01</td>
-            <td>Kod pregleda posudbi, sustav bi trebao prikazati "loader", ili poruku o učitavanju, dok se podaci o posudbama čitaju iz baze kako bi korisnik znao što se događa. Trenutno, sustav ne prikazuje ništa.</td>
-            <td><ol>
-                <li>Korisnik je prijavljen u sustav kao zaposlenik knjižnice 456 - Gradska knjižnica Slatina</li>
-                <li>Zaposlenik na lijevom izborniku odabire opciju "Posudbe"</li>
-                <li>U bazi mora postojati barem jedna posudba</li>
-            </ol></td>
-            <td>David Matijanić</td>
-            <td>Niska</td>
-            <td>Srednji</td>
-        </tr>
-        <tr>
-            <td>#17</td>
             <td>F04_S01_C02</td>
             <td>Sustav bi pri nepostojanju posudbi za knjižnicu prijavljenog zaposlenika trebao prikazati informaciju o tome da nema posudbi. U protivnom, korisnik bi mogao misliti da je nešto pošlo po zlu sa učitavanjem posudbi. Umjesto toga, sustav ne ispisuje ništa, nit prikazuje "loader" kod učitavanja posudbi.</td>
             <td><ol>
@@ -8395,7 +8366,7 @@ Nije bilo odstupanja od plana.
             <td>Srednji</td>
         </tr>
 <tr>
-            <td>#18</td>
+            <td>#16</td>
             <td>F06_S01_C01</td>
             <td>Umjesto da se prikaže ispravan član s tim imenom nakon pritiska gumba filtiriaj ,prikazuje se drugačiji</td>
             <td>
@@ -8410,7 +8381,7 @@ Nije bilo odstupanja od plana.
         </tr>
         <tbody>
         <tr>
-            <td>#19</td>
+            <td>#17</td>
             <td>F06_S01_C02</td>
             <td>Umjesto da se prikaže ispravan član s tim prezimenom nakon pritiska gumba filtiriaj ,prikazuje se drugačiji</td>
             <td>
@@ -8424,7 +8395,7 @@ Nije bilo odstupanja od plana.
             <td>Visoki</td>
         </tr>
         <tr>
-            <td>#20</td>
+            <td>#18</td>
             <td>F12_S01_C04</td>
             <td>Ukoliko je link online knjige nevažeći, umjesto da se ispiše poruka "Link knjige je nevažeći", aplikacija se ruši.</td>
             <td>
@@ -8438,7 +8409,7 @@ Nije bilo odstupanja od plana.
             <td>Visoki</td>
         </tr>
         <tr>
-            <td>#21</td>
+            <td>#19</td>
             <td>F03_S01_C03</td>
             <td>Prihvaća se negativan broj kao unos broja stranica a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
             <td>
@@ -8454,7 +8425,7 @@ Nije bilo odstupanja od plana.
             <td>Srednji</td>
         </tr>
         <tr>
-            <td>#22</td>
+            <td>#20</td>
             <td>F03_S01_C06</td>
             <td>Prihvaća se negativan broj kao unos broja primjeraka a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
             <td>
@@ -8470,7 +8441,7 @@ Nije bilo odstupanja od plana.
             <td>Srednji</td>
         </tr>
         <tr>
-            <td>#23</td>
+            <td>#21</td>
             <td>F03_S01_C10</td>
             <td>Na poruci za upozorenje korisnika piše "ime knjige" umjesto "ime autora".</td>
             <td>
@@ -8486,7 +8457,7 @@ Nije bilo odstupanja od plana.
             <td>Nizak</td>
         </tr>
         <tr>
-            <td>#24</td>
+            <td>#22</td>
             <td>F03_S02_C02</td>
             <td>Prihvaća se negativan broj kao unos novih primjeraka a trebalo bi se onemogućiti unos i upozoriti korisnika.</td>
             <td>
@@ -8502,7 +8473,7 @@ Nije bilo odstupanja od plana.
             <td>Srednji</td>
         </tr>
         <tr>
-            <td>#25</td>
+            <td>#23</td>
             <td>F03_S03_C04</td>
             <td>Ako se arhivira knjiga sa istim imenom kao već arhivirana knjiga, aplikacija se ruši.</td>
             <td>
@@ -8518,7 +8489,7 @@ Nije bilo odstupanja od plana.
             <td>Visoki</td>
         </tr>
         <tr>
-            <td>#26</td>
+            <td>#24</td>
             <td>F09_S01_C12</td>
             <td>Uklanjanje nepotvrđene rezervacije ne povećava broj dostupnih knjiga</td>
             <td>
