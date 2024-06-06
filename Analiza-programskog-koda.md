@@ -364,9 +364,11 @@ Pregledom koda i povezanih metoda, došla sam do zaključka da se `null referenc
 </div>
 
 ### Slike rezultata za funkcionalnosti
+![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126573471/47afd7cc-7749-4009-bfaa-290f12f3374e)
 
 <div align="center">
 
 </div>
 
 ### Zaključak
+Jedini problem koji se javlja je _Fix this implementation of 'IDisposable' to conform to the dispose pattern_. Ovo bi se trebalo riješiti kako bi aplikacija ispravno rukovala resursima i kako ne bi izazvali probleme u vezi efikasnosti izvođenja aplikacije u budućnosti.
