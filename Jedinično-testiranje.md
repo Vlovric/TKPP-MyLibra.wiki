@@ -77,6 +77,17 @@ Prije pisanja samih testova, bilo je potrebno sljedeće:
 
 ### Test Explorer
 
+![employeeService test explorer 1](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/e3c3ae40-5049-4709-9339-7b84d402abbe)
+
+![memberService test explorer 1](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/0180b271-af9c-4343-b815-bdabd4cc6cd9)
+
+
+![memberService test explorer 2](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/6cd8fb59-5dd6-4958-ae1f-46a868f39338)
+
+![memberService test explorer 3](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/7b5f5dfd-ca9d-41f8-a897-eac25faefbb5)
+
+![notificationService test explorer](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/aa886a8d-ccf3-468d-8e8e-f9d15d64c8b4)
+
 <div align="center">
 
 ## F10, F11, F12
