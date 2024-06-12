@@ -64,6 +64,21 @@ Prije pisanja samih testova, bilo je potrebno sljedeće:
 
 <div align="center">
 
+## F02, F06, F07
+
+</div>
+
+### Fine Code Coverage
+![EmployeeService code coverage](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/ef8997d1-b6fa-4fb2-b5e4-afccf3e7b93a)
+
+![MemberService code coverage](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/085a8d3e-6d15-4167-bddd-250eed1d059e)
+
+![NotificationService code coverage](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/94416f48-eaf3-4da6-b9db-ad9f30cf8de9)
+
+### Test Explorer
+
+<div align="center">
+
 ## F10, F11, F12
 
 </div>
