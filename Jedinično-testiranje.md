@@ -4,6 +4,9 @@ Prije pisanja samih testova, bilo je potrebno sljedeće:
 - Koristeći _dependency injection_, napraviti da se servisnim klasama može proslijediti (lažan) repozitorij, kako bi se mogla testirati: pogledati #22
 - Pošto se više ne koristi _using_ za repozitorije u servisnim klasama, potrebno je DbContext disposati iz sučelja, tako da se disposaju servisi te oni disposaju korištene repozitorije: pogledati #30
 
+**Rezultat pokrivenosti _BusinessLogicLayer_ sloja:**
+[![BusinessLogicLayer pokrivenost](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/9355ea033c1b64026a46c020310da02aa01fdecb/Documentation/BLLCoverage.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/9355ea033c1b64026a46c020310da02aa01fdecb/Documentation/BLLCoverage.png)
+
 **Rezultati jediničnih testova su sljedeći:**
 
 <div align="center">
