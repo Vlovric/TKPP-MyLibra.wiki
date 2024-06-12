@@ -1,5 +1,32 @@
 <div align="center">
 
+## F01, F04 i F05
+
+</div>
+
+### Fine Code Coverage
+
+DOPISATI fine code coverage!
+
+
+### Test Explorer
+
+![AdministratorService_unitTest_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/bffbff53-3a9c-43d8-8ac7-ffeed5425de7)
+
+![BookService_unitTest_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/7682721b-a09b-438c-a1e6-6e6fd668ec3a)
+
+![BorrowService_unitTest_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/e0dd74a5-3fa9-4c6c-adba-d10b38f8a48f)
+
+![EmployeeService_unitTest_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/ed3d01b1-10bc-4d6c-b91e-e350d4549e8f)
+
+![LibraryService_unitTest_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/d17d69c1-d5af-457a-9cc8-e64f482e0d9d)
+
+![MemberService_unitTest_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/10579032-5146-4496-b172-cb0686beaa51)
+
+
+
+<div align="center">
+
 ## F03, F08, F09
 
 </div>
