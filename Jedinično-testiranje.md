@@ -1,3 +1,11 @@
+Pošto se poslovna logika nalazi u _BusinessLogicLayer_, klase tog sloja su testirane jediničnim testovima, koristeći lažne repozitorije. Repozitoriji nisu testirani jer su samo poveznica s bazom podataka.
+
+Prije pisanja samih testova, bilo je potrebno sljedeće:
+- Koristeći _dependency injection_, napraviti da se servisnim klasama može proslijediti (lažan) repozitorij, kako bi se mogla testirati: pogledati #22
+- Pošto se više ne koristi _using_ za repozitorije u servisnim klasama, potrebno je DbContext disposati iz sučelja, tako da se disposaju servisi te oni disposaju korištene repozitorije: pogledati #30
+
+**Rezultati jediničnih testova su sljedeći:**
+
 <div align="center">
 
 ## F01, F04 i F05
