@@ -16,9 +16,9 @@ Prije pisanja samih testova, bilo je potrebno sljedeće:
 </div>
 
 ### Fine Code Coverage
-
-DOPISATI fine code coverage!
-
+![AdministratorService_CodeCoverage_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/af52e62c-f7ae-4e03-9b9d-f7be760f2a77)
+![AdministratorService_BorrowService_EmployeeService_CodeCoverage_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/c2b3801b-dfda-42c0-8650-d337f559e7d6)
+![LibraryService_MemberService_CodeCoverage_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/352e7f88-d57d-46bb-bde6-f9c07e5413ae)
 
 ### Test Explorer
 
