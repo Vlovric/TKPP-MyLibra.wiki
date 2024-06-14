@@ -18,6 +18,24 @@
 
 <div align="center">
 
+## F03, F08 i F09
+
+</div>
+
+### Test Explorer
+
+[![ArchiveService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/ArchiveIntegration.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/ArchiveIntegration.png)
+
+[![AuthorService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/AuthorIntegration.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/AuthorIntegration.png)
+
+[![GenreService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/GenreIntegration.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/GenreIntegration.png)
+
+[![BookService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/BookIntegration.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/BookIntegration.png)
+
+[![ReservationService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/ReservationIntegration.png)](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/blob/89d22e561d28a3b6b4e9c756340864d7f24e8335/Documentation/ReservationIntegration.png)
+
+<div align="center">
+
 ## F02, F06 i F07
 
 </div>
