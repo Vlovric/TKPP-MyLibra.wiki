@@ -16,4 +16,12 @@
 
 ![LibraryService_integrationTest_David](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/c5a754df-3bc1-4983-86e7-30f3fe2bfa73)
 
+<div align="center">
+
+## F02, F06 i F07
+
+</div>
+
+### Test Explorer
+
 
