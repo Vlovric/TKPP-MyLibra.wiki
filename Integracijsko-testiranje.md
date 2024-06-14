@@ -42,4 +42,19 @@
 
 ### Test Explorer
 
+**NotificationService**
+
+![integracijska NotificationService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/24dedeb7-f611-486b-98eb-956439455086)
+
+**MemberService**
+
+![integracijski MemberService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/e53ff327-cde5-4275-9a23-5b11c8e214b4)
+
+**EmployeeService**
+
+![integracijski EmployeeService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/c634ac9e-5d5c-4bb3-be5a-a468b848d69b)
+
+**ReservationService**
+
+![integracijski ReservationService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/690ed3af-707f-4670-abc3-2cfccf282dd2)
 
