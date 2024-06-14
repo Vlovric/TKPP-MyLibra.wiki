@@ -1,4 +1,4 @@
-# F13 - Ime funkcionalnosti
+# F13 - Pretraživanje autora i žanra pri dodavanju nove knjige
 ### Iskustvo sa TDD/TED/kombinacijom pristupom
 ### Github Copilot
 ### ChatGPT/Drugi AI
