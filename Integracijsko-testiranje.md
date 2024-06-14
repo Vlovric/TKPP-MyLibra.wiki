@@ -50,3 +50,15 @@
 | ------------- | ------------- |
 | ![integracijski EmployeeService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/c634ac9e-5d5c-4bb3-be5a-a468b848d69b) | ![integracijski ReservationService](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/690ed3af-707f-4670-abc3-2cfccf282dd2) |
 
+
+<div align="center">
+
+## F10, F11 i F12
+
+</div>
+
+### Test Explorer
+
+![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126573471/6c15d244-2ba7-49b1-85a9-a84566ba18c1)
+
+![image](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126573471/afd7b1d0-6960-4eb3-a6cd-0dba421b01ed)
