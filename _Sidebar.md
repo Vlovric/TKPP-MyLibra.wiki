@@ -51,4 +51,4 @@
 ### [2. Automatizirana recenzija programskog koda](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Analiza-programskog-koda#automatizirana-recenzija-programskog-koda)
 # [Jedinično testiranje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Jedini%C4%8Dno-testiranje)
 # [Integracijsko testiranje](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Integracijsko-testiranje)
-# [Implementacija nova funkcionalnosti](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Implementacija-nove-funkcionalnosti)
+# [Implementacija nove funkcionalnosti](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/wiki/Implementacija-nove-funkcionalnosti)
