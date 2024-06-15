@@ -42,33 +42,33 @@ Također sam mu dao moj produkcijski kod i pitao ga može li se nekako refaktori
 # F14 - Upozoravanje članova o isteku članstva
 
 
-### Iskustvo sa TDD/TED/kombinacijom pristupom
+### Iskustvo s TDD/TED/kombinacijom pristupom
 
-U procesu implementacije nove funkcionalnosti, koristila sam TDD pristup ikao smatram da ga nisam baš najbolje primijenila. Počela sam implementacijom jediničnog testa i produkcijskog koda koji će učiniti da test prođe ([56192680f68004dfa5023c883771910cdebadf25](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/56192680f68004dfa5023c883771910cdebadf25)). 
+U procesu implementacije nove funkcionalnosti, koristila sam TDD pristup iakao smatram da ga nisam baš najbolje primijenila. Počela sam implementacijom jediničnog testa i produkcijskog koda koji će učiniti da test prođe ([56192680f68004dfa5023c883771910cdebadf25](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/56192680f68004dfa5023c883771910cdebadf25)). 
 
-Nastavila sam sa nadogradnjom testne klase sa početnom logikom za dohvaćanje nepostojećeg korisnika ([85477b0ed852447cb958d036880d0913fca0627c](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/85477b0ed852447cb958d036880d0913fca0627c)) što je popratila minimalna logika da taj test prođe ([b283806a86db03dd0098e0fe8251033644b7b935](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/b283806a86db03dd0098e0fe8251033644b7b935)). 
+Nastavila sam s nadogradnjom testne klase s početnom logikom za dohvaćanje nepostojećeg korisnika ([85477b0ed852447cb958d036880d0913fca0627c](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/85477b0ed852447cb958d036880d0913fca0627c)) što je popratila minimalna logika da taj test prođe ([b283806a86db03dd0098e0fe8251033644b7b935](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/b283806a86db03dd0098e0fe8251033644b7b935)). 
 
 Usliejdili su testovi za provjeru ispisa broja dana do isteka članstva ([b8eaf0fa6b6c9beb239a1000816dd709eaf76f06](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/b8eaf0fa6b6c9beb239a1000816dd709eaf76f06)) popratno s kodom koji je omogućio prolazak testa ([1f41dac528c6abe946754ad87fa17d40e0a81370](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/1f41dac528c6abe946754ad87fa17d40e0a81370)). 
 
-U procesu se mjenjao produkcijski kod kao i kod početnih testova. Nakon što su svi jedinični testovi prolazili, napravila sam poziv funkcije na sučelju i potrebnu logiku za otvaranje prozora uopzorenja ([eb89622de3871d6a2346554198da3f8ad1ac115b](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/eb89622de3871d6a2346554198da3f8ad1ac115b)). 
+U procesu se mijenjao produkcijski kod kao i kod početnih testova. Nakon što su svi jedinični testovi prolazili, napravila sam poziv funkcije na sučelju i potrebnu logiku za otvaranje prozora upozorenja ([eb89622de3871d6a2346554198da3f8ad1ac115b](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/eb89622de3871d6a2346554198da3f8ad1ac115b)). 
 
-Poslje toga sam se pozabavila tek integracijskim testovima ([0796c6fcc1bbaaa59044a4552785df7ea472d729](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/0796c6fcc1bbaaa59044a4552785df7ea472d729)) što sam možda trebala prije povezicanja sučelja, pa ovo možemo nazvati jednim mješanim tipom razvoja.
+Poslije toga sam se pozabavila tek integracijskim testovima ([0796c6fcc1bbaaa59044a4552785df7ea472d729](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/commit/0796c6fcc1bbaaa59044a4552785df7ea472d729)) što sam možda trebala prije povezivanja sučelja, pa ovo možemo nazvati jednim miješanim tipom razvoja.
 
 
 ### Github Copilot
 
-Osobno mi se jako svidjelo korištenje Github Copilota u svrhu razvijanja nove funkcionalnosti. Odličan je za automatsko generiranje koda radi korištenja konteksta iz ostalih naših datoteka. osobno mi je znao dati sugestije sijelih klasa za testove, radi prije implementiranih testova za ovu fuk+nkcionalnost. Primjer jedne dobre sugestije:
+Osobno mi se jako svidjelo korištenje Github Copilota u svrhu razvijanja nove funkcionalnosti. Odličan je za automatsko generiranje koda radi korištenja konteksta iz ostalih naših datoteka. osobno mi je znao dati sugestije cijelih klasa za testove, radi prije implementiranih testova za ovu funkcionalnost. Primjer jedne dobre sugestije:
 
 ![primjena copilot sugestija](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/69bfef3b-f176-442c-aabf-29586bb0d5dd)
 
-Bio je dobar učitelj i znala sam ga pitati da mi objasni neke metode koje sam davno napisala izaboravila logiku:
+Bio je dobar učitelj i znala sam ga pitati da mi objasni neke metode koje sam davno napisala i zaboravila logiku:
 
 ![objašnjavanje koda](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/91f66588-13fa-476b-b371-322ba0d7bce5)
 
-Puno mi je koristio u generiranju SQL naredbi za postavljanje objekata u bazu iako je imao dosta grešaka radi toga što nezna kako baza izgleda. Ako sam mu ponudila kontekst baze, bez problema je generirao skripte.
-Također, bio je velika pomoć u  ispravljanju grešaka u kodu. Često sam mu znala dati da ispravi sintaktičke greške jer nisam baš razumjela što kompajler želi reći i on mi je sugerirao dobre promjene. Isto tako, vjrštoje ispravljao logičke greške u kodu.
+Puno mi je koristio u generiranju SQL naredbi za postavljanje objekata u bazu iako je imao dosta grešaka radi toga što ne zna kako baza izgleda. Ako sam mu ponudila kontekst baze, bez problema je generirao skripte.
+Također, bio je velika pomoć u  ispravljanju grešaka u kodu. Često sam mu znala dati da ispravi sintaktičke greške jer nisam baš razumjela što kompajler želi reći i on mi je sugerirao dobre promjene. Isto tako, vješto je ispravljao logičke greške u kodu.
 
-Prijeri ispravljanja grešaka:
+Primjer ispravljanja grešaka:
 
 ![copilot ispravljanje grešaka](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/9868ff84-d788-48bc-a322-236b47fec510)
 
