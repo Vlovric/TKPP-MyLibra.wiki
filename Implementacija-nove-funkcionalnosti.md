@@ -92,7 +92,32 @@ Od drugih AI alata koristila sam samo ChatGPT i to samo ako mi Copilot nije dava
 ### Github Copilot
 ### ChatGPT/Drugi AI
 
-# F16 - Ime funkcionalnosti
-### Iskustvo sa TDD/TED/kombinacijom pristupom
+# F16 - LibrAI Chatbot
+### Iskustvo sa TDD i kombinacijom pristupa
+
+Koristio sam TDD za razvoj klase GPTService. Pristup, po meni, ima neke prednosti i nedostatke. Prednosti su što me od početka tjerao da razmišljam o arhitekturi i kodu te kako ću struktuirati rješenje, također sam imao osjećaj da stvari koje bih jako brzo napisao traju puno duže jer trebam prvo napisati razne testove za sve slučajeve.
+Sljedeća slika prikazuje određene commitove za TDD (odozdo prema gore):
+![TDD slika](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/a01f1a64-0565-4c37-9e1d-9d53d3cf4315)
+
+Što se tiče TED, napisao sam i integracijska testiranja, no nisam mogao testirati puno, jer nisam koristio lažan API, nego pravi OpenAI API, a on uvijek šalje druge odgovore, pa nisam mogao uspoređivati konkretnu vraćenu vrijednost. Integracijska testiranja su mi dobro došla uz _debugger_ da ih pokrenem i provjeravam vrijednosti određenih varijabli nakon što API vrati odgovor, bez da sam morao raditi grafičko sučelje unaprijed.
+
 ### Github Copilot
-### ChatGPT/Drugi AI
+
+Koristio sam ga, najviše kod izrade XAML i kod testova, a za konkretnu implementaciju i nisam toliko. Nekada zna pogoditi što želim napisati, ali nekada napiše nešto nasumično, što se ne može iskoristiti, ili nema smisla u vezi sa kontekstom projekta. Neki primjeri kako sam ga koristio:
+![1 - Koristenje copilota za pisanje testa](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/9cb4203b-72cd-432d-b77a-40d5851e19c0)
+![3 - Koristenje copilota za pitanje u vezi API kljuca](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/888ada2b-06a9-42ff-ac31-5a3d62b8fbac)
+
+Kasnije nije fukcionirao u kodu i javljala mi se sljedeća greška:
+
+![5 - Koristenje copilota za druga pitanja](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/8faf5646-d8c9-406c-b259-d2b2e77bfc0a)
+
+### ChatGPT
+
+Koristio sam ChatGPT i verzija 4o je jako pouzdana i daje dobre rezultate. Najviše sam ga koristio za refaktorizaciju:
+![4 - Refaktorizacija putem ChatGPT](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/942f2bf0-7498-4d59-a6e8-4aa8d68bec73)
+
+Također sam ga koristio za pitanja u vezi XAML, ili neka u vezi parsiranja dobivenog JSON stringa od API-ja.
+Neke mane su što zna stati na pola koda:
+![2 - ChatGPT zna ne dovrsiti kod nekad](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497251/9f19a0be-5b2d-4654-b34e-8055feddbef9)
+
+Još jedna mana je što GPT 4o ima određene tokene, tj. ne može ga se skroz koristiti, a stariji model, 3.5-turbo, nije baš najbolji.
