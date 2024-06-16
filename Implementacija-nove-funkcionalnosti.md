@@ -87,10 +87,26 @@ Od drugih AI alata koristila sam samo ChatGPT i to samo ako mi Copilot nije dava
 
 ![ispravljanje koda chat 3](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126497369/213cde77-edf6-4672-9572-cccc42c191d8)
 
-# F15 - Ime funkcionalnosti
-### Iskustvo sa TDD/TED/kombinacijom pristupom
-### Github Copilot
-### ChatGPT/Drugi AI
+# F15 - Prikaz Top 10 najčitanijih knjiga
+### Iskustvo sa TED pristupom
+Za implementiranje nove funkcionalnosti koristio sam pristup jer mi je bio više poznat te smatram da je bio više primjenjiv na ovu aplikaciju. Stvorio sam novi ViewModel u koji ću spremiti podatke koji će se prikazivati u DataGridu. Nakon toga sam napravio metodu u repository klasi koja će vraćati ime knjige, autora i broj posudbi te knjige iz knjižnice koja joj je proslijeđena. Metoda uzima samo 10 najposuđenijih knjiga i sprema ih silaznim redom (Od najposuđenije do najmanje posuđene). Nakon toga sam u service klasi pozvao tu metodu te dodao redni broj svakoj knjizi koja će služiti kao ,,Rank" knjige. Sve sam to prikazao u novom UserControl-u nazvanom UcTopBooks. Kada sam napisao sam kod, upalio sam aplikaciju kako se uvjerio da sve radi. S obzirom da se podaci isprva nisu prikazivali, napravio sam neke male promijene u kodu te je sada sve radilo. Onda sam prešao na pisanje Unit i Integracijskih testova koje sam napisao relativno brzo jer smo baš nedavno obradili taj dio projekta. TDD ovdje ne bih primjenio jer je funkcionalnost dosta mala te ni nema baš mnogo stvari za testiranje.
+
+### Github Copilot i drugi AI alati
+Nažalost, nemam mogućnost korištenja Copilota iz nekog nepoznatog razloga. Pokušavao sam ga osposobiti kroz više dana, međutim nikako mi nije davao pristup.
+Stoga sam kroz cijeli proces implementacije koristio ChatGPT.
+Prvo što sam pitao ChatGPT (Napominjem da imam pretplatu na gpt 4o) je da mi generira neke nove ideje za funkcionalnosti za našu aplikaciju. Potrebno je napomenuti da sam mu dao kontekst, napisao mu koje trenutne funkcionalnosti aplikacija ima i da ne tražimo nešto što bi se razvijalo kroz više tjedana. Nakon što sam mu to napisao, generirao mi je neke dosta komplicirane funkcionalnosti koje sigurno nitko od nas ne bi stigao implementirati. Chat je generirao po 10 funkcionalnosti, pa sam mu nekoliko puta morao napisati "Generiraj mi još"... "Generiraj mi još" itd. Nakon cca 30 funkcionalnosti, naišao sam na funkcionalnost "Top 10 najposuđenijih knjiga" koju sam odlučio implementirati jer je dosta korisna i stigao bih ju napraviti u vremenskom okviru koji smo zadali unutar tima. Nakon početnog setupa i stvaranja klasa, poslao sam mu sliku baze (ERA modela) te sam mu poslao ViewModel koji sam kreirao (Gdje postoje atributi ime knjige, autor, broj posudbi i ,,Rank" knjige) i pitao ga može li mi napisati funkciju za moju Repository klasu koja će vraćati potrebne podatke i stavljati ih u taj viewmodel. ChatGPT je više-manje generirao dobru metodu, međutim bile su potrebne male izmijene u imenima atributa i slično. Ovo bih shvatio kao uspješno generiranje metode jer iako su trebale neke izmijene u toj metodi, ChatGPT je puno pomogao jer mi je generirao kostur metode.
+Poslije toga sam ga pitao da mi generira običan datagrid u xaml-u i naveo mu koje stupce želim te je to uspješno napravio, jedino što je stavio da su svi stupci iste širine pa sam to morao malo urediti.
+Kada sam sam napisao kod u PresentationLayer-u, pronašao sam se u situaciji gdje mi se podaci nisu prikazivali u DataGridu. Nakon par minuta neuspješnog pokušaja pronalaženja buga, odlučio sam pitati ChatGPT koji mi je dao par prijedloga za debuganje kao što su da provjerim dohvaćaju li se podaci uspješno, jesam li dobro ,,Bindao" podatke i slično. Od svih predloženih metoda odabrao sam metodu da pokušam stvoriti testne podatke i staviti ih u ViewModel te da vidim hoće li se oni prikazati. Nakon što su se prikazali, shvatio sam da je problem bio u Data Bindingu, jer kada sam poslao Chatu da mi generira kod za formu sa DataGridom, on je stavio imena atributa koja je poslao u svojoj metodi za Repository, međutim ja sam ta imena bio promijenio. Kada sam sve popravio i kada je sve radilo, odlučio sam malo urediti DataGrid kako bi bio ljepši. Ovo sam radio isključivo pomoću Chata. Nakon što sam ga pitao da mi uredi DataGrid i opisao mu što želim, on je uspješno generirao kod te sam tako u nekoliko navrata provjeravao je li mi se dovoljno sviđa dizajn, i ako mi se ne sviđa dodavao sam mu neke zahtijeve kao što su npr. "Malo povećaj slova", "centriraj mi sav tekst" i slično. 
+
+![1](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126573471/c31b0fc8-af00-42b4-bb21-e0f74bf61738)
+
+![2](https://github.com/foivz/tkipp24-projects-dmatijani-vlovric-dhegedusi-mmarkovin/assets/126573471/4042fd54-130d-45e6-bfae-61ba826db5e7)
+
+ChatGPT je ovdje bio jako uspješan te sam na kraju imao prelijep dizajn za ovu formu koji su i kolege pohvalili. Nakon svega toga, poslao sam Chatu klase koje imaju metode dodane za ovu funkcionalnost te ga pitao mogu li ih nekako refaktorirati. Dao mi je neke male prijedloge kao što su imena varijabli, brisanja nekih praznih redova i slično. Sve sam to primjenio te sam prešao na pisanje testova. ChatGPT mi nije mogao automatski izgenerirati testove, čak ni nakon što sam mu poslao metode koje sam koristio. Međutim, ono u čemu je poslužio je generiranje ideja što bih mogao testirati. S obzirom da je funkcionalnost dosta jednostavna napisao je samo jednu ideju, ali da sam imao neku složeniju funkcionalnost mislim da bi uspješno generirao više ideja.
+
+Nažalost, pošto mi je istekla pretplata na ChatGPT, obrisali su mi se chatovi koji su bili dio pretplate te jedino što imam su slike kada sam dizajnirao DataGrid. 
+Iako nisam mogao koristiti Copilot, smatram da je ChatGPT 4o bolji od Copilota u svakom smislu, međutim Copilot je lakši jer već ima sav kontekst koji mu je potreban, dok ChatGPT-u moramo sami pružiti kontekst te uploadati neke datoteke kako bi mogao dobro raditi.
+
 
 # F16 - LibrAI Chatbot
 ### Iskustvo sa TDD i kombinacijom pristupa
